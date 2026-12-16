@@ -1,0 +1,726 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25.4mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor,fancyhdr,titlesec}
+
+% Classic academic color palette: black typography + muted Oxford navy links + neutral hairline callouts
+\definecolor{ink}{HTML}{000000}
+\definecolor{linkblue}{HTML}{1B4378}
+\definecolor{muted}{HTML}{4A4A4A}
+\definecolor{boxbg}{HTML}{F7F8FA}
+\definecolor{boxborder}{HTML}{C6CDD6}
+
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,bookmarksnumbered=true,pdfauthor={Henry He},pdftitle={Strict half-entropy and sparse reachability for the binary rumor sequence}]{hyperref}
+\usepackage{bookmark}
+
+% Standard journal-style running headers and centered page number
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape\color{muted}Strict half-entropy and sparse reachability for A177356}
+\fancyhead[R]{\footnotesize\scshape\color{muted}Henry He}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{boxborder}\hrule height \headrulewidth width \headwidth \vskip-\headrulewidth}}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% Classic serif section typography (AMS / JNT style)
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{18pt plus 4pt minus 2pt}{7pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{13pt plus 3pt minus 2pt}{4pt plus 1pt}
+
+% Standard mathematical paragraphing and spacing
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt}
+\setlist{leftmargin=1.8em,topsep=4pt,itemsep=2.5pt,parsep=0pt}
+\linespread{1.08}
+\setlength{\emergencystretch}{2em}
+
+% Standard amsthm styling (black bold headers, italic body)
+\newtheoremstyle{main}{8pt plus 2pt minus 1pt}{6pt plus 2pt minus 1pt}{\itshape}{}{\bfseries}{.}{0.5em}{}
+\theoremstyle{main}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\lgx}{\log_2}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+
+% Restrained academic callout box (neutral gray hairline frame)
+\newcommand{\note}[1]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxrule}{0.45pt}%
+  \setlength{\fboxsep}{8.5pt}%
+  \fcolorbox{boxborder}{boxbg}{\parbox{\dimexpr\linewidth-17pt-0.9pt\relax}{#1}}%
+  \endgroup\par\medskip}
+
+% Classic run-in bold serif paragraph heading
+\newcommand{\topic}[1]{\par\medskip\noindent\textbf{#1}\enspace}
+
+% Continuous academic sectioning (no forced blank half-pages)
+\newcommand{\page}[1]{\section{#1}}
+\newcommand{\cont}[1]{\subsection{#1}}
+
+\newcommand{\st}{\mathcal S}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cW}{\mathcal W}
+
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[1]{Abstract and reading guide}{title}
+
+% Standard centered academic title block
+\begin{center}
+  {\LARGE\bfseries Strict half-entropy and sparse reachability\\[3pt]
+  for the binary rumor sequence\par}
+  \vspace{4.5mm}
+  {\large Henry He}\\[3pt]
+  {\small\itshape Beijing Institute of Technology, Beijing, China}\\[2pt]
+  {\small\href{mailto:1120242239@bit.edu.cn}{\texttt{1120242239@bit.edu.cn}}
+  \enspace$\cdot$\enspace
+  \href{https://orcid.org/0009-0002-4021-070X}{ORCID: 0009-0002-4021-070X}}\\[4pt]
+  {\small 16 December 2026\enspace (Revision 2)}
+\end{center}
+\vspace{3mm}
+
+\begin{quote}\small
+\noindent\textbf{Abstract.}
+For integers $u\ge1$ and $1\le x\le u$, put $z_0=x$ and let $z_{i+1}$ be the least nonnegative residue of $2z_i$ modulo $u+i+1$. Does every such orbit reach zero? We study what an infinite positive orbit would have to do, both along its sequence of quotient bits and among the states reachable at each layer.
+
+A second-difference argument bounds every overlap of length $L$ at lag $p$ by $L\le p+\ceil{\lgx(u+L)}$ at the initial layer. A counting inequality for repeated words gives $P(v)^2>2^v$ at every length $v$ on a surviving orbit. We also obtain a lower bound of half a bit on limiting empirical entropy per symbol, an asymptotic prediction error bounded below by $p_*\simeq 11.0028\%$ for each fixed finite-state predictor, and a quantitative bound on the coverage of biased intervals.
+
+For reverse histories of length $h$, at most an $O((\log(2+h)/h)^{43/171})$ fraction of the residue classes modulo $2^h$ are attainable. This estimate gives an exact reduction to formal small hits at sparse observation layers and termination from units with long histories. A surviving rational orbit starting at $1/3$ satisfies the same entropy bounds and the modular history constraint. This comparison identifies a limitation of using these two tests together. We also give an explicit paired Cantor family of dimension $1/3$ containing no integer seeds.
+
+\end{quote}
+\vspace{1mm}
+\note{\textbf{Status of H1.} The termination conjecture remains unresolved here. Sections~\ref{sec:count}--\ref{sec:entropy} give one proof of both entropy results. Sections~\ref{sec:screen} and~\ref{sec:outlook} identify the two remaining tasks and the exact quantifiers needed for each.}
+
+\noindent\textbf{Reading guide}\par
+\smallskip
+\noindent\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+\textbf{Sections}&\textbf{Question}&\textbf{Page}\\\midrule
+1--3 & What prevents a quotient word from repeating indefinitely? & \pageref{sec:intro}\\
+4 & How much can a finite word say about termination? & \pageref{sec:formal}\\
+5--6 & How often can one orbit admit short descriptions? & \pageref{sec:count}\\
+7--8 & Which residues and unit layers remain possible? & \pageref{sec:density}\\
+9--10 & Which tests survive a change of arithmetic domain? & \pageref{sec:examples}\\
+Appendix & Correspondence with the earlier report and evidence scope & \pageref{sec:scope}\\
+\bottomrule
+\end{tabularx}
+\par\medskip\noindent{\small\textbf{MSC 2020}\quad 11B37, 11B83, 37B10, 11A63.\quad
+\textbf{Keywords}\quad Running modulus, factor complexity, empirical entropy, binary subset sums, 2-adic valuation.}
+
+
+\page{The question and the main results}\label{sec:intro}
+At layer $u+i$, the state $z_i$ produces one quotient bit $b_i$. We use the conventions
+\begin{equation}\label{eq:rec}
+ z_0=x,\qquad 2z_i=(u+i+1)b_i+z_{i+1},\qquad
+ 0\le z_{i+1}<u+i+1,\qquad b_i\in\{0,1\}.
+\end{equation}
+The range $1\le x\le u$ ensures the binary alphabet. Once zero occurs, every later state and bit is zero. We call an orbit \emph{surviving} if all its states are positive. A restart at time $i$ changes the initial layer to $u+i$.
+
+\note{\textbf{Conjecture H1.} For every integer $u\ge1$ and every integer $x\in[1,u]$, there is an $i\ge1$ with $z_i=0$.}
+
+For $x=1$ the first such $i$, when finite, is the entry $a(u)$ of OEIS A177356~\cite{oeis}. For example, at $u=15$ the states are $1,2,4,8,16,12,3,6,12,0$. H1 quantifies over every initial state. A shift of the layer alone does not identify first hitting times for different seeds.
+
+Dearden and Metzger~\cite[Theorem 2]{dm} showed that an integer orbit with eventually periodic quotient digits terminates. The digit function studied by Dearden, Iiams and Metzger~\cite{dim} describes the initial state from its entire quotient sequence. Related arrays were studied in~\cite{arrays}. We use the digit representation to extract a \emph{finite} obstruction, then count where finite words can recur.
+
+\subsection{Two counts with different quantifiers}
+Write $w_i(d)=b_i\cdots b_{i+d-1}$ and $P(d)=\#\{w_i(d):i\ge0\}$. Logs in entropy formulas are to base two. Positions are zero based and intervals of integers are half open.
+\begin{enumerate}[label=\textbf{\Alph*.}]
+\item \textbf{Overlaps.} On an integer orbit with $x>0$, equality $w_0(L)=w_p(L)$ implies $L\le p+\ceil{\lgx(u+L)}$. For $p$ a power of two a separate bound uses the distance to the two boundaries (Section~\ref{sec:lag}).
+\item \textbf{Words.} Survival forces $P(v)^2>2^v$ for every $v\ge1$. Conversely, across different units every target word occurs after arbitrarily long incoming histories and before another small hit (Sections~\ref{sec:formal}--\ref{sec:count}).
+\item \textbf{Frequencies.} On a surviving orbit, intervals of length at least $10\lgx N$ with one symbol at frequency at least $95\%$ cover only $O(N(\lgx N)^{-1/5})$ positions of $[0,N)$. The finite-state version is in Section~\ref{sec:entropy}.
+\item \textbf{Histories.} For a fixed final layer, reverse histories occupy a vanishing fraction of the classes modulo $2^h$. A second count fixes a terminal state and varies the layer (Sections~\ref{sec:density}--\ref{sec:screen}).
+\item \textbf{Arithmetic tests.} Sections~\ref{sec:examples}--\ref{sec:outlook} separate periodic digits, coalescence and termination. In particular, the rational comparison tests the scope of B--D.
+\end{enumerate}
+The complexity and entropy estimates in B and C concern many positions on \emph{one} orbit. D counts states from \emph{many} histories at one layer. An implication between these counts would require additional information on which history occurs at each position.
+
+
+\page{A finite obstruction to periodicity}\label{sec:affine}
+For a word $w=c_0\cdots c_{d-1}$ put
+\[
+ C(w)=\sum_{r<d}2^{d-1-r}c_r,\qquad
+ D(w)=\sum_{r<d}(r+1)2^{d-1-r}c_r.
+\]
+Then $0\le C(w)\le 2^d-1$ and $0\le D(w)\le 2^{d+1}-d-2$. Iterating \eqref{eq:rec} from layer $T=u+i$ gives
+\begin{equation}\label{eq:aff}
+ 2^d z_i=z_{i+d}+T C(w_i(d))+D(w_i(d)).
+\end{equation}
+For any infinite bit sequence $c$ define its value at layer $T$ by
+\begin{equation}\label{eq:series}
+ F_T(c)=\sum_{r\ge0}(T+r+1)c_r2^{-r-1}=T\alpha(c)+\rho(c),
+\end{equation}
+where $\alpha=\sum c_r2^{-r-1}$ and $\rho=\sum(r+1)c_r2^{-r-1}\in[0,2]$. The digits specify the expansion even at dyadic arguments. Dividing \eqref{eq:aff} by $2^d$ and passing to the limit gives $z_i=F_T((b_{i+r})_{r\ge0})$. Conversely, prescribed tails give an actual orbit when their values lie in the allowed ranges, by subtracting the first summand.
+
+\begin{lem}[Denominator of a periodic reference value]\label{lem:den}
+Let $c$ be purely periodic and nonconstant, with $\alpha(c)=v/B$ in lowest terms. Let $\ell$ be the largest prime divisor of $B$ and $\ell^e\parallel B$. For integer $T$, the reduced denominator of $F_T(c)$ is divisible by $\ell^{e+1}$.
+\end{lem}
+\begin{proof}
+The denominator $B$ is odd and $B\ge3$. The least period $d$ is $\ord_B(2)$, since a return of the binary tail means $2^d v\equiv v\bmod B$. For the minimal block $w$, let $s=2^d-1$, so $C(w)=sv/B$. Splitting off one period in \eqref{eq:series} gives $sF_T=TC(w)+D(w)+dv/B$. Thus
+\[
+ F_T(c)=\frac{B(TC(w)+D(w))+dv}{Bs}.
+\]
+As $\ell$ is the largest prime factor, no prime $r\mid B$ has $\ell\mid r-1$. Hence $\nu_\ell(d)\le\nu_\ell(\varphi(B))=e-1$. The first numerator term is divisible by $\ell^e$ and the second has valuation $\nu_\ell(d)<e$. The denominator has valuation at least $2e$ since $B\mid s$. Cancellation leaves at least $e+1$ powers of $\ell$.
+\end{proof}
+
+\begin{cor}[Finite non-vanishing]\label{cor:ew}
+Suppose $z_i>0$ and $Qz_i\in\Z$ for a squarefree $Q\ge1$. For $p\ge1$, $w=w_i(p)$ and $h=2^p-1$,
+\begin{equation}\label{eq:ew}
+ h(z_{i+p}-z_i)-p C(w)\ne0.
+\end{equation}
+In particular, a surviving orbit with such a seed cannot have eventually periodic quotient bits.
+\end{cor}
+\begin{proof}
+Equality and \eqref{eq:aff} would give $h z_i=T C(w)+D(w)+p C(w)/h$. This says exactly $z_i=F_T(w^\infty)$, irrespective of the digits after the first block. Constant blocks give $0$ or $T+2$, both impossible. Otherwise Lemma~\ref{lem:den} contradicts the denominator hypothesis. Every later state still lies in $Q^{-1}\Z$, so the same argument excludes a periodic tail by \eqref{eq:series}.
+\end{proof}
+
+\page{Quantitative overlap bounds}\label{sec:lag}
+\begin{thm}[Arbitrary lag]\label{thm:lag}
+Let $x$ be an integer in $[1,u]$. If $w_0(L)=w_p(L)$ with $p\ge1$ and $L>p$, then $2^{L-p-1}\le u+L-1$. For any $L\ge1$ with this match,
+\[
+ L\le p+\ceil{\lgx(u+L)}.
+\]
+\end{thm}
+\begin{proof}
+Set $\Delta_j=z_{p+j}-z_j$ for $0\le j\le L$ and $\delta_j=\Delta_{p+j}-\Delta_j$ for $0\le j\le L-p$. Matching bits give $\Delta_{j+1}=2\Delta_j-pb_j$ and hence $\delta_{j+1}=2\delta_j$ in the respective ranges. At $j=0$, applying \eqref{eq:aff} to two successive blocks gives $\delta_0=(2^p-1)(z_p-z_0)-pC(w_0(p))$. This is a nonzero integer by Corollary~\ref{cor:ew}. The three final indices are positive, so
+\[
+ 2^{L-p}\le|\delta_{L-p}|=|z_{L+p}-2z_L+z_{L-p}|\le2(u+L-1).
+\]
+For $k=\ceil{\lgx(u+L)}$ we have $2^{L-p-1}<2^k$. The case $L\le p$ is immediate.
+\end{proof}
+\noindent For example, $u=65484$, $x=12675$, $p=5$ give $z_5=12676$, $z_{10}=12678$. The length-20 words at offsets zero and five are both $(00110)^4$ and the bound is 21.
+
+\subsection{A power-of-two lag}
+\begin{thm}\label{thm:dy}
+Let $p=2^a$, $a\ge0$. Two integer seeds $0\le x\le u$, $0\le y\le u+p$ at layers $u,u+p$ have matching length-$L$ words. Assume $u+p+L\le2^{h_0}$, $L>h_0$ and put $m=L-h_0$, $X=z_a$. Then
+\[
+ 2^m\min(X,u+a+2-X)\le u+a+m+1.
+\]
+If $X>0$ and $u+L\le2^{h_1}$ then $m<h_1$. If $y=z_p>0$ then $m<\min(p,h_1)$ for any such $h_1$.
+\end{thm}
+\begin{proof}
+Write $z'_j$ for the second orbit, $r=h_0-a\ge1$. By subtraction in \eqref{eq:aff} the differences at $a,a+m$ are $pK,pJ$, where
+\[
+ K=y-x-C(w_0(a)),\qquad J=2^mK-C(w_a(m)).
+\]
+At $L$ the difference is $p(2^rJ-C(w_{a+m}(r)))$ of absolute value $<2^{h_0}=p2^r$, so $J=0$ or $1$. If $J=0$ then $K=0$, the middle bits are zeros and $2^mX=z_{a+m}<u+a+m$. If $J=1$ then $K=1$, the bits are ones and
+\[
+ 2^m(u+a+2-X)=u+a+m+2-z_{a+m}.
+\]
+Here $z_{a+m}=0$ would force $r$ final zeros, giving $z'_L=p2^r$, impossible. Thus $z_{a+m}\ge1$. For $X>0$ the zero branch gives $2^m<u+L$, and the one branch gives $2^{m+1}\le u+L$. In a single orbit $a<p$, so $z_p>0$ implies $X>0$. If $m\ge p$, the zero branch gives $z_{a+p}=X=2^pX$, and the one branch gives $z_{a+p}=X+p$, forcing $u+a+2-X=2^p(u+a+2-X)$. Both are impossible.
+\end{proof}
+
+\page{Formal hits and arbitrary finite words}\label{sec:formal}
+Fix a valid integer state $y$ at layer $T$. A \emph{formal hit} of $r$ in $h\ge1$ steps means there exists a binary word $w$ of length $h$ with
+\begin{equation}\label{eq:raw}
+ 2^h y=T C(w)+D(w)+r.
+\end{equation}
+The word need not agree with the greedy quotients. A \emph{small hit} means $r=0$ or $1$.
+
+\begin{lem}[Small-hit forcing]\label{lem:hit}
+A formal small hit in $h$ steps implies an actual visit to $\{0,1\}$ at a positive time at most $h$.
+\end{lem}
+\begin{proof}
+Read the word forward by $s_0=y$, $s_{j+1}=2s_j-(T+j+1)c_j$. Its endpoint is $r$. Reading backward gives $0\le s_j\le T+j+1$ by induction, since $s_j$ is an integer and $2s_j\le 2(T+j)+3$. If every step agrees with the greedy choice, we are done. At the first disagreement put $V=T+j+1$. Subtracting $V$ too early gives a negative value and is excluded. Omitting a required subtraction gives $s_{j+1}\in\{V,V+1\}$, so the greedy state there is $0$ or $1$.
+\end{proof}
+\noindent For example, take $(T,y)=(2,2)$. The formal word $0111$ gives $2,4,4,3,0$, whereas the greedy states are $2,1,2,4,2$. The lemma controls the first small visit, which may differ from the formal endpoint.
+
+\subsection{The positive representative and folding}
+Let $p_0=y$ and at step $j$ write $V=T+j+1$. Define $p_{j+1}=2p_j$ if $2p_j\le V$, and $2p_j-V$ otherwise. Then $1\le p_j\le T+j$.
+\begin{prop}\label{prop:fold}
+The positive formal endpoints at time $h$ in $[1,T+h+1]$ are $p_h$ and, if $p_i=1$ at some $1\le i\le h$, also $T+h+2-p_h$. H1 is equivalent to every positive-representative orbit visiting its upper boundary $p_j=T+j$ infinitely often.
+\end{prop}
+\begin{proof}
+A positive endpoint forces positive predecessors, by the same backward calculation. From $p_j$ the possible next values in $[1,V+1]$ consist of $p_{j+1}$ alone except when $2p_j=V+1$. Then $1$ and $V+1$ are both possible. The map $s\mapsto V+1-s$ at the current layer interchanges the two digits and reflects a child $s'$ to $V+2-s'$. This proves the endpoint description by induction, including any merger of reflected values.
+
+Before the first positive-time boundary visit, the greedy and positive representatives agree. Such a visit occurs exactly when the greedy orbit first reaches zero. If H1 holds, restart from the positive boundary after each visit to get another one. Conversely, one positive-time visit suffices for termination.
+\end{proof}
+
+\topic{The exceptional endpoint.} Suppose a formal hit of zero ends in a one. Its penultimate formal value must be $(T+h)/2$. If the greedy path has already hit zero it stays there. Otherwise its penultimate value is $p_{h-1}$, and Proposition~\ref{prop:fold} makes this either $(T+h)/2$ or $(T+h+2)/2$. The second case requires an earlier unit visit and gives greedy endpoint two. This accounts for the example above and explains why replacing a formal zero by a greedy zero would lose a case.
+
+\cont{A prescribed history length and a target word}\label{sec:word}
+\begin{thm}\label{thm:word}
+Fix a binary word $w$ of length $n$, a history parameter $h\ge0$ and $m\ge h+2n+10$. Some layer $T\ge2^m$, $T\equiv-1\bmod 2^{h+1}$, admits a valid seed at $T-h-1$ that reaches $1$ in $h+1$ steps. From $(T,1)$ the word begins with $0^m1w1$, and there is no formal small hit at any time $1\le i\le m+n+1$.
+\end{thm}
+\begin{proof}
+Set $d=n+2$, $v=1w1$, $C=C(v)$ and $D=D(v)$. Let $M=2^{h+1}$. Choose the largest $T\equiv-1\bmod M$ with
+\[
+ R=2^{m+d}-(T+m)C-D\ge0.
+\]
+This exists with $T\ge2^m$. Indeed $T_0=2^m+M-1$ is admissible since $2^d-C\ge1$, $D<2^{d+1}$ and
+\[
+ (M+m+2)2^d<2^m.
+\]
+For the last inequality, at $m=h+2n+10$ use $2^{h+n+8}>2^{h+1}+h+2n+12$ and then increase $m$ one at a time. Maximality gives $0\le R<MC<M2^d$.
+
+
+The first $m$ bits are zero, with $z_m=2^m$ since $T\ge2^m$. Put $U=T+m$. Run the affine recursion on $v$ from $2^m$. At the end the state is $R$. With $l$ digits remaining, $0\le l<d$, the state is nonnegative by backward substitution and at most
+\[
+ 2^{-l}R+(1-2^{-l})(U+d)<U+d-l.
+\]
+Indeed $R+l2^l<(M+d)2^d<2^m\le U$. Every produced state is therefore in the greedy range, which verifies the prescribed block.
+
+If $1\le i\le m$ and $z_i\le1$, then $z_m\le2^{m-i}<2^m$. If $m<i\le m+d-1$ and $z_i\le1$, then $2z_{m+d-1}\le2^{d-1}<T$, contrary to the last bit being one. Lemma~\ref{lem:hit} now excludes every formal small hit in the stated range.
+
+Finally put $y=(T+1)/M$ at layer $T-h-1$. This is a positive integer and $2^h y=(T+1)/2<T-h-1$ by the size of $T$. Thus the incoming word is $0^h1$ and the last step gives $2^{h+1}y-T=1$.
+\end{proof}
+
+\topic{What is prescribed.} The incoming length is arbitrary. The last incoming digit must be one since $2z=Tb+1$ has no integer solution with $b=0$. For $h=3$, $m=21$ and $w=0101$, a direct example is $T=3\,121\,295$, $y=195\,081$. The incoming word is $0001$, and the unit produces $0^{21}101011$.
+
+\topic{A sharp common-prefix scale.} The factor two in $L<2h_0$ for two positive seeds in Theorem~\ref{thm:dy} is asymptotically attained. Take $u=3\cdot2^t-t$, $x=y=1$, $p=1$. After $t$ zero bits both states equal $2^t$. In the next $j$ steps compare with doubling modulo $3\cdot2^t$, alternating between $2^t$ and $2^{t+1}$. The candidate state error along those bits is at most $\sum_{i=1}^j2^{j-i}(i+1)<3\cdot2^j$. For $j\le t-3$ this is below the distance $2^t$ to either boundary, so the candidate bits are greedy. Take $L=2t-3$ and $h_0=t+2$ for large $t$. This example compares two seeds.
+
+\page{A counting inequality for repeated words}\label{sec:count}
+Throughout Sections~\ref{sec:count}--\ref{sec:entropy} assume survival and $Qx\in\Z$ for a fixed squarefree integer $Q\ge1$ and $0<x\le u$. Then $Qz_i\in\Z$ for all $i$. The integer case takes $Q=1$. The factor $Q$ will enter both the precision needed to identify an intercept and the spacing between equal intercepts.
+
+Take $N$ starting positions and integer parameters $H,J,D_0,L$ satisfying
+\begin{equation}\label{eq:pars}
+ H\ge u+N+L,\quad 2^J>5Q^2H,\quad D_0\ge4,\quad L\ge D_0+2J,\quad 2^L>4Q^2H^2 .
+\end{equation}
+For $i<j<N$ with $w_i(L)=w_j(L)$ write the fraction $(z_j-z_i)/(j-i)=p/q$ in lowest terms, $q>0$. Then $q\le Q(j-i)$. Define
+\[
+ E_i(k;p,q)=2^k p-qC(w_i(k)),\qquad I_i(p,q)=qz_i-(u+i)p.
+\]
+We often suppress $p,q$. Subtraction in \eqref{eq:aff} gives $(j-i)E_i(k)=q(z_{j+k}-z_{i+k})$ and $|E_i(k)|\le QH$ for $0\le k\le L$. Two useful shift identities are
+\begin{align}
+ E_i(k+l)&=E_{i+k}(l;E_i(k),q),\label{eq:E}\\
+ I_{i+k}(E_i(k),q)&=2^kI_i(p,q)-qD(w_i(k))-kE_i(k).\label{eq:I}
+\end{align}
+In particular $|E_i(k+J)|\le QH$ forces $0\le E_i(k)\le q$. Indeed an integer outside this range would give absolute value at least $2^J$ after the shift.
+
+\begin{lem}[Intercept uniqueness]\label{lem:I}
+For the same integers $p,q$, $1\le q\le QH$, suppose $u+t+2J\le H$ and $|E_t(2J)|\le QH$ at $t=i,a$. If $\ind_{\{E_i(J)=0\}}=\ind_{\{E_a(J)=0\}}$, then $I_i(p,q)=I_a(p,q)$.
+\end{lem}
+\begin{proof}
+Both values at $J$ lie in $[0,q]$ and agree modulo $q$. The indicator distinguishes the endpoints, so they equal some $v$ and the two $J$-bit words agree. For $t=i,a$ let $s=t+J$. Applying \eqref{eq:aff} once more yields
+\[
+ 2^J I_s(v,q)=qz_{s+J}-(u+s)E_t(2J)+qD(w_s(J)).
+\]
+The first two terms have absolute values at most $QH^2$ each. The last lies in $[0,2^{J+1}QH]$. Hence $-QH\le I_s(v,q)\le4QH$. Subtract \eqref{eq:I} at $i,a$ to obtain $2^J|I_i-I_a|\le5QH$. The difference lies in $Q^{-1}\Z$ and $2^J>5Q^2H$, forcing equality.
+\end{proof}
+
+\begin{lem}[Denominator bound]\label{lem:q}
+Every matching pair above satisfies $D_0<2(q+1)$.
+\end{lem}
+\begin{proof}
+Assign to $0\le k\le D_0$ the pair $(E_i(k),\ind_{\{E_i(k+J)=0\}})$. There are at most $2(q+1)$ pairs. If two coincide at $a<b$, let $f=i+a$, $d=b-a$ and $v=E_i(a)=E_i(b)$. By \eqref{eq:E} and Lemma~\ref{lem:I} at $f,f+d$ with numerator $v$, the intercepts agree. Thus
+\[
+ q(z_{f+d}-z_f)=dv,\qquad (2^d-1)v=qC(w_f(d)).
+\]
+Elimination contradicts \eqref{eq:ew}. The bounds needed by Lemma~\ref{lem:I} hold because $b+2J\le L$.
+\end{proof}
+
+\cont{Counting by denominator and a strict complexity bound}
+Let $G\subseteq[0,N)$ and suppose $K_d$ words cover the length-$d$ prefixes at all positions of $G$. Write $n=\ceil{\lgx(QN)}$ and assume $2n+1\le L$.
+\begin{prop}[Selective counting]\label{prop:price}
+Under \eqref{eq:pars},
+\begin{equation}\label{eq:price}
+ |G|\le K_L+2\!\!\!\!\sum_{\substack{1\le r\le n\\2(2^r+1)>D_0}}
+ \left(\floor{\frac{QN}{2^{r-1}}}+1\right)K_{2r+1}.
+\end{equation}
+\end{prop}
+\begin{proof}
+Remove the final occurrence in $G$ of each length-$L$ word. Each remaining position has a later match. Choose one and group by $2^{r-1}<q\le2^r$. Lemma~\ref{lem:q} excludes $q=1$ and gives the cutoff. Suppose two positions in a group have the same first $d=2r+1$ bits and slopes $p/q,p'/q'$. The two length-$L$ values of $C$ differ by less than $2^{L-d}$. Using the bounds on $E(L)$,
+\[
+ 2^L|q'p-qp'|\le(q+q')QH+qq'2^{L-d}
+ \le2Q^2H^2+2^{L-1}<2^L.
+\]
+Thus the reduced fractions coincide. One extra bit, $\ind_{\{E(J)=0\}}$, makes the intercepts equal by Lemma~\ref{lem:I}. We get $q(z_a-z_i)=(a-i)p$ and hence $q\mid Q(a-i)$. Distinct positions in this class are spaced by at least $q/Q$. Counting the possible positions, words and extra bits gives \eqref{eq:price}.
+\end{proof}
+\noindent In applications take $H=3N$, $J=\ceil{\lgx(6Q^2H)}$, $D_0=\floor{\varepsilon\lgx N}$ and $L=2J+D_0$ for fixed $\varepsilon>0$. All conditions hold for large $N$. If $K_d\le C(d+1)^c2^{\beta d}$ with $\beta<1/2$ and $\beta(2+\varepsilon)<1$, then
+\begin{equation}\label{eq:tail}
+ \frac{|G|}{N}\ll (\log N)^cN^{\beta(2+\varepsilon)-1}
+ +\sum_{2^r>D_0/2-1,\ r\ge1}(2r+2)^c2^{-(1-2\beta)r}=o(1).
+\end{equation}
+Here $2^r\le2QN$ on the original bands. The infinite sum is a tail of a convergent series. Constants can depend on the fixed seed, $Q$ and the displayed parameters.
+
+\begin{thm}[Strict half-entropy]\label{thm:strict}
+Every surviving orbit under the stated denominator hypothesis has $P(v)^2>2^v$ for every $v\ge1$. For these seeds termination is equivalent to $P(v)^2\le2^v$ for some $v$.
+\end{thm}
+\begin{proof}
+If $P(v)<2^{v/2}$, splitting into blocks gives $P(d)\le P(v)^{\ceil{d/v}}$. Apply \eqref{eq:tail} to $G=[0,N)$ with $\beta=\lgx P(v)/v$ and sufficiently small $\varepsilon$. This contradicts $|G|/N=1$.
+
+If equality holds, $2^v\le P(2v)\le P(v)^2=2^v$. Every ordered pair of observed $v$-words therefore occurs concatenated. Both symbols occur arbitrarily late by the non-strict inequality at length one on each restarted orbit. If $w$ occurs and $|w|<v$, choose an occurring $v$-word beginning with $w$ and another ending in a desired bit $b$. Concatenate the latter with the former to obtain $bw$ as a factor. Starting with the empty word gives $P(v)=2^v$, a contradiction. After termination at $k$, $P(v)\le k+1$ for all $v$, proving the converse.
+\end{proof}
+
+\page{Entropy on intervals and finite-state prediction}\label{sec:entropy}
+For fixed $s\ge1$, a predictor has $s$ states, an initial state, a transition function of the state and the observed bit, and an output bit chosen before observing that bit. We allow a different machine and starting state on each interval. For a run on $m$ bits, let $n_{ab}$ count observations of bit $b$ in state $a$, and $n_a=n_{a0}+n_{a1}$. Put
+\[
+ h_2(t)=-t\lgx t-(1-t)\lgx(1-t),\qquad
+ H(b\mid S)=\frac1m\sum_{a:n_a>0}n_a h_2(n_{a1}/n_a)
+\]
+with $0\log 0=0$. The denominator assumptions of Section~\ref{sec:count} remain in force.
+
+\begin{thm}[Local empirical entropy]\label{thm:local}
+Fix $0\le\alpha<1/2$ and $A>2/(1-2\alpha)$. Among intervals in $[0,N)$ of length at least $A\lgx N$, those admitting an $s$-state run with $H(b\mid S)\le\alpha$ have union of size $o(N)$.
+\end{thm}
+\begin{proof}
+Choose $\alpha<\beta<1/2$ sufficiently near $1/2$ and then $\varepsilon>0$ sufficiently small that
+\[
+ \beta(2+\varepsilon)<1,\qquad A(1-\alpha/\beta)>2+\varepsilon.
+\]
+Use the parameters of \eqref{eq:tail}. We need positions whose every prefix up to $L$ has low cost.
+
+
+\emph{Selecting positions.} For nonnegative costs $c_i$ on an interval of length $m$ with average at most $\alpha$, set $U(j)=\sum_{i<j}c_i-\beta j$ in local coordinates. A strict suffix maximum is an $i<m$ with $U(i)>U(j)$ for every $i<j\le m$. Scanning from right to left, the running maximum increases by at most $\beta$ at a step, and by at least $(\beta-\alpha)m$ in total. Thus at least $(1-\alpha/\beta)m-L$ positions have $L$ bits available and satisfy $\sum_{k=i}^{i+d-1} c_k<\beta d$ for every $1\le d\le L$.
+
+\emph{Counting their words.} On a qualifying interval assign probabilities $n_{ab}/n_a$ in each visited state, and fair probabilities elsewhere. The costs $-\lgx\Pr(b\mid a)$ on observed steps have average $H(b\mid S)$. Re-estimating on any subword starting in its actual state can only lower its cost, by maximizing the product of the observed probabilities in each state. There are at most $s^{2s+1}$ choices of transition table and initial state and $(d+1)^{2s}$ count vectors. Each fixed model gives total probability one over all length-$d$ words. Its words of cost $<\beta d$ have probabilities $>2^{-\beta d}$, so
+\[
+ K_d\le s^{2s+1}(d+1)^{2s}2^{\beta d}.
+\]
+Take $G$ to be the positions whose prefixes of every length up to $L$ belong to these respective dictionaries. By \eqref{eq:tail}, $|G|=o(N)$.
+
+\emph{Covering.} Since $L=(2+\varepsilon)\lgx N+O(1)$, each qualifying interval contains at least $\eta m$ elements of $G$ for some fixed $\eta>0$ and large $N$. Repeatedly select a longest interval and remove all intervals meeting it. Each removed interval lies in the concentric triple of the selected one. The selected intervals are disjoint, so the entire union has size at most $3|G|/\eta=o(N)$.
+\end{proof}
+
+\cont{A rate for biased intervals and two global consequences}
+\begin{cor}[Biased intervals]\label{cor:bias}
+Let $B_N$ be the union of intervals in $[0,N)$ of length at least $10\lgx N$ on which either symbol has frequency at least $95\%$. Then
+\[
+ |B_N|/N=O((\lgx N)^{-1/5}).
+\]
+\end{cor}
+\begin{proof}
+Use the two independent bit models with probabilities $19/20$ and $1/20$ interchanged. The cheaper model on a qualifying interval has mean cost at most $h_2(1/20)<0.29$, the latter inequality following from $20^{100}<2^{29}19^{95}$. Take $\beta=2/5$, $\varepsilon=1/4$ and $K_d\le2\cdot2^{2d/5}$. Equation~\eqref{eq:tail} gives
+\[
+ |G|/N\ll N^{-1/10}+\sum_{2^r>D_0/2-1,\ r\ge1}2^{-r/5}
+ \ll(\lgx N)^{-1/5}.
+\]
+The selection step leaves at least $0.275m-L\ge m/25$ positions since $L/m\le0.225+o(1)$. The covering step gives $|B_N|\le75|G|$.
+\end{proof}
+
+\begin{cor}[Block entropy and prediction]\label{cor:predict}
+For fixed $v\ge1$ let $H_N(v)$ be the Shannon entropy of $w_i(v)$ for a uniformly chosen $i\in[0,N)$. For any fixed finite-state predictor let $e_N$ be its proportion of errors on the first $N$ digits. Then
+\[
+ \liminf_{N\to\infty}\frac{H_N(v)}v\ge\frac12,\qquad
+ \liminf_{N\to\infty}e_N\ge p_*,\qquad h_2(p_*)=\tfrac12,\quad 0<p_*<\tfrac12 .
+\]
+\end{cor}
+\begin{proof}
+On a full prefix every fixed machine has $\liminf H(b\mid S)\ge1/2$. Otherwise the whole prefix is a qualifying interval for some fixed $\alpha<1/2$ along a subsequence, contradicting Theorem~\ref{thm:local}. The same applies to $[j,N+j)$ for fixed $j$, using the ambient prefix $[0,N+j)$.
+
+With $i$ uniform, the chain rule expresses $H_N(v)$ as the sum over $0\le j<v$ of $H(b_{i+j}\mid b_i,\ldots,b_{i+j-1})$. Each term is realized on $[j,N+j)$ by a shift register with $2^j$ states, initialized with the preceding $j$ bits. Taking the lower limit of the finite sum proves the first assertion. For prediction, the error bit in each state is the observed bit or its complement. Symmetry and concavity of $h_2$ give $H(b\mid S)\le h_2(e_N)$. Continuity and strict increase on $[0,1/2]$ give the second assertion, with $p_*\simeq0.1100278644$.
+\end{proof}
+
+\topic{An independent check on the square bound.} Since $H_N(v)\le\lgx P(v)$, the first conclusion again gives $P(v)^2\ge2^v$. The concatenation argument in Theorem~\ref{thm:strict} then gives strictness. Both routes start from \eqref{eq:price}. Neither uses any distributional conclusion about residues across different starting states.
+
+\topic{Scope.} The lower bound $\inf_{v\ge1}v^{-1}\lgx P(v)\ge1/2$ follows. Strictness at each finite $v$ does not by itself give a strict inequality for this infimum. Likewise the interval theorem allows isolated, arbitrarily long biased segments.
+
+\page{How many reverse histories are possible?}\label{sec:density}
+At final layer $S\ge h\ge1$ reverse the last $h$ bits, $c_j=b_{h-1-j}$ in local coordinates. The affine formula for a run from $x$ to $r$ becomes
+\begin{equation}\label{eq:reverse}
+ 2^h x=r+F_{S,h}(c),\qquad F_{S,h}(c)=\sum_{j<h}2^j(S-j)c_j.
+\end{equation}
+Write $\cR(S,h)$ for the set of classes $-F_{S,h}(c)\bmod2^h$ over all binary words and $D(S,h)=|\cR(S,h)|$. This set allows all formal words. Every integer endpoint of a true $h$-step run belongs to it modulo $2^h$.
+
+\begin{lem}[Flat distributions]\label{lem:flat}
+Let $X$ be a finite multiset of integers and let $w_0,\ldots,w_{k-1}$ be integer weights. Among $0,\ldots,k-1$ suppose $d$ levels are absent from the valuations $\nu_2(w_j)$, with $\nu_2(0)=\infty$. If the multiset of sums $x+\sum_{j<k}w_jc_j$ over $X$ and all binary choices has constant multiplicity modulo $2^k$, then $2^d$ divides $|X|$.
+\end{lem}
+\begin{proof}
+At a missing level $i$, let $a_Y(t)$ be multiplicity modulo $2^{i+1}$ and $\delta_Y(t)=a_Y(t)-a_Y(t+2^i)$. Call $Y$ balanced if $\delta_Y=0$ at this level. If adding the two choices $0,w$ makes a multiset balanced, then $\delta_Y(t)=-\delta_Y(t-w)$. For $\nu_2(w)>i$ this forces $\delta_Y=0$. For $\nu_2(w)<i$, iterate $2^{i-\nu_2(w)}$ times. This even number of steps shifts by $2^i$ modulo $2^{i+1}$, once again giving $\delta_Y=-\delta_Y$.
+
+Flatness implies balance at every missing level. Removing the weights one at a time preserves all these balances. Merge the multiplicities of $X$ from modulus $2^k$ down to modulus one. Each merge preserves the common power of two dividing the counts. At each balanced level the paired counts are equal, giving one extra factor of two. The final count is $|X|$.
+\end{proof}
+
+\begin{lem}[A linear number of missing levels]\label{lem:loss}
+For $w_j=2^j(S-j)$, $0\le j<k\le S$, one has $128d\ge43k-512$.
+\end{lem}
+\begin{proof}
+Delete the indices in the following four disjoint classes. Whenever their level $i<k$, a retained index $j'<k$ attains it.
+\[
+\begin{array}{ccccc}
+\toprule
+ \nu_2(S-j)&i&j'&\nu_2(S-j')&\text{frequency per period}\\\midrule
+ 1&j+1&j+1&0&1/4\\
+ 3&j+3&j+3&0&1/16\\
+ 5&j+5&j+5&0&1/64\\
+ 6&j+6&j+4&2&1/128\\\bottomrule
+\end{array}
+\]
+In the last row $S-j$ is a multiple of 64 and $S-j-4$ has valuation two. Each class contributes at least its stated fraction of $k$ minus one. The number of distinct levels below $k$ is at most the number of retained indices, proving the claim.
+\end{proof}
+
+\cont{A finite loss estimate and the density exponent}
+\begin{thm}[Uniform support bound]\label{thm:support}
+For $S\ge h\ge1$ and integers $B\ge1$,
+\[
+ 2^{25} B^4\le h\ \Longrightarrow\ B D(S,h)\le2\cdot2^h,
+ \qquad
+ \frac{D(S,h)}{2^h}\ll\left(\frac{\log(2+h)}{h}\right)^{43/171}.
+\]
+\end{thm}
+\begin{proof}
+For $1\le m<B$ set $k_m=\ceil{(128\nu_2(m)+640)/43}$, and let $K$ be their maximum, or zero for $B=1$. To avoid a terminal boundary, replace $S$ temporarily by $\widetilde S\equiv S\bmod 2^h$ with $\widetilde S\ge h+K$. This leaves the first $h$ levels unchanged. Take $R$ uniform modulo $2^{h+K}$. Let $M_j$ count length-$j$ words with $F_{\widetilde S,j}(c)+R\equiv0\bmod 2^j$, starting with $M_0=1$.
+
+At a node $R\bmod 2^j$, each compatible word has two extensions. Each extension determines one next bit of $R$, and both may determine the same bit. Thus the two child counts \emph{sum} to $2M_j$. Conditional averaging gives a nonnegative martingale of mean one with $\Prob(M_h>0)=2^{-h}D(S,h)$.
+
+At a node with $M_j=m$ and representative $r$, form the multiset $X$ of the $m$ integers $(F_{\widetilde S,j}(c)+r)/2^j$. Descendant counts at depth $k_m$ form, up to a permutation, the histogram of $X$ with weights $2^l(\widetilde S-j-l)$ modulo $2^{k_m}$. Lemma~\ref{lem:loss} gives at least $\nu_2(m)+1$ missing levels. Lemma~\ref{lem:flat} precludes a constant histogram. Its mean is $m$, so some count is at most $m-1$.
+
+
+Put $a_j=\E\min(M_j,m)$. By concavity $a_j$ is nonincreasing. The deficient descendant gives $a_j-a_{j+k_m}\ge2^{-k_m}\Prob(M_j=m)$ for $j<h$. Summing cancels all but at most $k_m$ initial positive terms, each at most one. Hence $\sum_{j<h}\Prob(M_j=m)\le k_m2^{k_m}$. Zero is absorbing and $B\ind_{\{x>0\}}\le x+B\ind_{\{1\le x<B\}}$ for integers $x\ge0$. Consequently
+\begin{equation}\label{eq:potential}
+ hB\,2^{-h}D(S,h)\le B\sum_{j<h}\Prob(M_j>0)
+ \le h+B\sum_{m<B,\ m\ge1} k_m2^{k_m}.
+\end{equation}
+
+For the explicit bound write $v=\nu_2(m)$ and $a=\floor{v/43}$. Then $k_m+a\le3v+15$ and $k_m\le256(a+1)\le256\cdot2^a$. Thus $k_m2^{k_m}\le2^{23}2^{3v}$. For $E(n)=\sum_{m=1}^n2^{3\nu_2(m)}$, $E(2n)=8E(n)+n$ and $E(2n+1)=E(2n)+1$. Induction gives $E(n)+n\le2n^3$ for $n\ge1$, starting with equality at one. This bounds the second term in \eqref{eq:potential} by $2^{24}B^4$, sufficient for the stated constant.
+
+For $\gamma=128/43$, $k_m\le\gamma v+16$ and at most $B/2^v$ integers contribute at $v$. Hence
+\[
+ \sum_{1\le m<B} k_m2^{k_m}\ll B\sum_{0\le v\le\lgx B}(v+1)2^{(\gamma-1)v}
+ \ll B^\gamma\log(2B).
+\]
+In \eqref{eq:potential} choose $B\asymp(h/\log(2+h))^{1/(1+\gamma)}$. Now $1/(1+\gamma)=43/171>1/4$.
+\end{proof}
+
+\page{Two sparse sets and an exact reduction}\label{sec:screen}
+Set $\rho_h=\sup_{S\ge h}D(S,h)/2^h$. In particular $\rho_h=O(h^{-1/4})$. The sharper estimate in Theorem~\ref{thm:support} applies throughout as well.
+
+\subsection{Fixed layer, varying state}
+At layer $S$ take $h=\floor{\lgx S}$. Every state with at least $h$ incoming steps is in $\cR(S,h)$ modulo $2^h$. Each class has at most two representatives in $[0,S)$, so there are at most $2^{h+1}\rho_h$ such states.
+
+For a dyadic $N=2^n$, $n\ge1$, define the finite set
+\[
+ \cK_N=\{r>0:\text{some integer seed }1\le y\le N
+             \text{ at layer }N\text{ reaches }r\text{ at layer }2N\}.
+\]
+Coincident endpoints are counted once. Since $N\ge\floor{\lgx(2N)}$, the preceding bound gives $|\cK_N|\ll N/(\lgx N)^{1/4}$. The definition uses only finite histories. At successive observations evolve from $2N$ to $4N$. This sends $\cK_N$ into $\cK_{2N}\cup\{0\}$, so a surviving trajectory gives consistent nonzero states through all sufficiently late observations.
+
+\subsection{Fixed state, varying layer}
+Call $S\ge16$ a \emph{long-history unit layer} if some valid seed at $t\le S/2$ reaches one at $S$. Define a long-history first-zero layer similarly, requiring positivity until the last step. Write $\cU$ for the unit layers.
+\begin{prop}\label{prop:layers}
+Each of these sets has $O(N/(\lgx N)^{1/4})$ elements in $[N,2N)$.
+\end{prop}
+\begin{proof}
+Fix the endpoint $r=1$ or $0$. For large $N$ put $h=\floor{(\lgx N)/2}$, so at least $2h$ incoming steps are available. At layer $A=S-h$ write the state as $x$. The last $h$ steps give
+\[
+ 2^h x=r+Ac+e,\qquad
+ c=\sum_{j<h}2^jc_j,\qquad e=\sum_{j<h}2^j(h-j)c_j.
+\]
+In both cases $c$ is odd, since the last step must subtract the modulus. Label $S$ by $\floor{c/2}$ and the rank of $x\bmod 2^h$ in the increasing list of representatives of $\cR(A,h)$, using the preceding $h$ steps. Choose one witness per layer.
+
+Equal labels force equal $c$, hence equal $e$, and $2^h(x'-x)=c(A'-A)$. Oddness yields $2^h\mid A'-A$. Thus the two lists agree, because all their weights agree modulo $2^h$. Equal ranks give $2^h\mid x'-x$ and then $2^{2h}\mid S'-S$. There are at most $2^{h-1}\cdot 2^h\rho_h$ labels, each occurring at most four times since $2^{2h}\le N<4\cdot2^{2h}$. This proves the bound.
+\end{proof}
+
+\topic{A small congruence check.} Every $S\in\cU$ satisfies $S\equiv11,15\bmod16$. In \eqref{eq:reverse} take $h=4$, $r=1$ and $c_0=1$. First $S$ is odd, then $S\equiv3\bmod4$. The remaining terms modulo 16 are $2(S-1)c_1+4c_2$. For $S=3,7$ modulo 16 the required values $12,8$ respectively are unavailable. Both remaining classes pass this necessary test.
+
+\cont{Separating escape from recurrent unit visits}
+Consider the following two statements, each referring only to the explicit sets just defined.
+\begin{description}[style=nextline,leftmargin=0pt,labelsep=0pt,labelwidth=0pt,font=\normalfont\bfseries\color{ink}]
+\item[W. Formal small hits at observations.]
+For every dyadic $N\ge2$ and every $r\in\cK_N$, some positive length $d$ and some binary word $w$ of length $d$ satisfy
+\[
+          2^dr-2N C(w)-D(w)\in\{0,1\}.
+\]
+\item[U. Termination from long-history units.]
+For every $S\in\cU$ the orbit starting at $(S,1)$ reaches zero.
+\end{description}
+
+\begin{thm}[Observation reduction]\label{thm:reduce}
+H1 holds if and only if both W and U hold. In W one may equivalently, for the purpose of this conjunction, require the assertion only for an unbounded collection of dyadic $N$.
+\end{thm}
+\begin{proof}
+If H1 holds, take the actual word ending in zero for each state in W. U follows immediately. Conversely, suppose a surviving orbit starts at $(u,x)$. Choose an observation scale satisfying W with $N\ge\max(u,8)$. This orbit passes through a valid state at $N$, hence its state at $2N$ lies in $\cK_N$. Lemma~\ref{lem:hit} applied to W gives a later visit to zero or one. Survival excludes zero. At that visit the layer $S>2N$ satisfies $S\ge16$ and the original history starts at $u\le S/2$. Hence $S\in\cU$ and U contradicts survival.
+\end{proof}
+
+\subsection{A version using only the first return to a unit}
+For a layer $S$, follow $(S,1)$ up to its first positive-time visit to $\{0,1\}$. If the visit is at one, draw an edge from $S$ to its layer $S'$. If it is at zero or there is no visit, draw no edge. This is a partial function with $S'>S$ wherever defined. An edge from a layer in $\cU$ stays in $\cU$, by extending the witnessing history.
+\begin{cor}\label{cor:chain}
+H1 is equivalent to W together with the absence of an infinite chain of edges in $\cU$.
+\end{cor}
+\begin{proof}
+H1 precludes such a chain. Under W, a surviving orbit has unit visits arbitrarily far out by applying the proof of Theorem~\ref{thm:reduce} at arbitrarily large scales. Consecutive visits, beginning with any sufficiently late one, form the required infinite chain.
+\end{proof}
+
+\note{\textbf{Why the two conditions matter.} A global count of admissible unit layers can tend to zero in density while still allowing infinitely many returns of a single orbit. Conversely, excluding an infinite chain leaves open the possibility of a surviving orbit with a last small visit. W excludes that second possibility.}
+
+\noindent \textbf{Example.} At $N=4$ the states $1,2,3,4$ give the rows $(2,4,1,3)$, $(4,2,2,0)$, $(1,4,4,0)$ and $(2,0,0,0)$ at layers 5 through 8. Thus $\cK_4=\{2\}$. This last state evolves through $4,8,5,10,7,0$ by layer 14. With only one state left, a merger between two positive states can no longer help.
+
+\medskip\noindent The observation set $\cK_N$ replaces the earlier manuscript's choice of source representatives. Its role is specified here by the two finite layers $N,2N$. No identification with a separate implementation of a pruning rule is required.
+
+\page{Arithmetic examples and tests of the hypotheses}\label{sec:examples}
+For real seeds use \eqref{eq:rec} with the floor quotient. Two orbits at the same layer \emph{coalesce} if their states ever agree. An integer initial difference remains integral because each subtraction changes the difference by an integer. The common fractional part at time $j$ is $\{2^jx\}$ and may vary with $j$.
+
+\subsection{Two rational pairs with periodic quotient bits}
+Take the following four seeds, with $W_j=Qz_j$ and $T$ the initial layer. The last column gives the scaled state at the start of every six-step block.
+\[
+\begin{array}{rrrrcr}
+\toprule
+ Q&T&W_0&\text{fractional part of }z_0&\text{quotient block}&W_{6n}\\\midrule
+ 49&21&228&32/49&001100&228+56n\\
+ 49&21&571&32/49&100001&571+154n\\
+ 27&13&53&26/27&000111&53+18n\\
+ 27&13&188&26/27&011100&188+72n\\\bottomrule
+\end{array}
+\]
+For completeness the following table gives $(A,B)$ for $W_{6n+j}=A+Bn$, in the same row order.
+\[
+\begin{array}{c|rrrrrr}
+\toprule
+ &j=1&2&3&4&5&6\\\midrule
+ 1&(456,112)&(912,224)&(648,154)&(71,14)&(142,28)&(284,56)\\
+ 2&(64,14)&(128,28)&(256,56)&(512,112)&(1024,224)&(725,154)\\
+ 3&(106,36)&(212,72)&(424,144)&(389,126)&(292,90)&(71,18)\\
+ 4&(376,144)&(347,126)&(262,90)&(65,18)&(130,36)&(260,72)\\
+\bottomrule
+\end{array}
+\]
+Indeed each step doubles the preceding pair and subtracts $(Q(T+j),6Q)$ when the corresponding digit is one. All entries satisfy $0<A<Q(T+j)$ and $0\le B\le6Q$, so the proposed digits are greedy for every $n\ge0$. The last column restarts the induction. The within-pair separations at time $6n$ are $7+2n$ and $5+2n$, respectively. Coalescence would persist, which these separations exclude. The displayed increasing states explain why periodicity refers to the digits.
+
+
+\subsection{A surviving rational orbit passing the entropy tests}
+\begin{prop}\label{prop:third}
+For every integer $u\ge1$, the seed $1/3$ survives, has aperiodic quotient digits, satisfies Theorem~\ref{thm:strict}, Theorem~\ref{thm:local} and Corollaries~\ref{cor:bias}--\ref{cor:predict}, and satisfies the same necessary reverse congruences as integer seeds when rational residues are read modulo $2^h$.
+\end{prop}
+\begin{proof}
+$3z_j\equiv2^j\bmod3$, so no state is zero. Apply Corollary~\ref{cor:ew} and Sections~\ref{sec:count}--\ref{sec:entropy} with $Q=3$. As 3 is invertible modulo $2^h$, reduce \eqref{eq:reverse} with each $a/3$ interpreted as $a\,3^{-1}\bmod2^h$. This places the endpoint in exactly the same formal support $\cR(S,h)$.
+\end{proof}
+\noindent This congruence does not put a fractional state in the integer observation set $\cK_N$. It explains why testing admissibility modulo powers of two alone can lose essential information.
+
+\cont{Which overlap bounds transfer to the rational example?}
+At even lag $p$, $z_{p+j}-z_j$ is integral for the seed $1/3$. If $L>p$ and $w_0(L)=w_p(L)$, the initial second difference is a nonzero integer by \eqref{eq:ew}. The final bound is now $|\delta_{L-p}|<2(u+L)$, since real states satisfy strict upper bounds. Thus $2^{L-p-1}<u+L$, which again gives the integer lag estimate of Theorem~\ref{thm:lag}.
+
+For $p=2^a$ with $a\ge1$, suppose $L>h_0$, $u+p+L\le2^{h_0}$ and $u+L\le2^{h_1}$. Use the notation of Theorem~\ref{thm:dy} with $y=z_p$. The quantities $K,J$ are still integers. In the zero branch $2^m X<u+a+m$ with $X\ge1/3$. In the one branch $z_{a+m}\ge1/3$ and $u+a+2-X\ge2$. Consequently
+\[
+ 2^m\min(X,u+a+2-X)\le u+a+m+5/3,\qquad
+ L<h_0+\min(p,h_1+2).
+\]
+Indeed the zero branch gives $2^m<3\cdot2^{h_1}$ and the one branch gives $2^{m+1}<u+L+1$. The argument excluding $m\ge p$ uses only positivity and still applies. The unmodified integer small-residue estimate would require an additional argument.
+
+\subsection{A Cantor family of separated pairs}
+Fix $T=3k\ge42$. For an infinite sequence $\omega=(a_0,b_0,a_1,b_1,\ldots)$ form two digit sequences by concatenating the blocks
+\[
+ c_m=(0,a_m,1,1,b_m,0),\qquad c'_m=(1,a_m,0,0,b_m,1).
+\]
+Write $c,c'$ for their concatenations, $x=F_T(c)$, $x'=F_T(c')$ and $K_T=\{F_T(c):\omega\in\{0,1\}^{\N}\}$.
+\begin{thm}\label{thm:cantor}
+These seeds generate surviving, non-coalescing orbits with $x'-x=k$. The digits of each are aperiodic when $\omega$ is not eventually periodic. The set $K_T$ is a Cantor set of Hausdorff dimension exactly $1/3$. Neither $K_T$ nor $K_T+k$ contains an integer.
+\end{thm}
+\begin{proof}
+\emph{Greedy validity.} Set all free digits to zero to minimize a tail and to one to maximize it. The minimum blocks $001100,100001$ are rotations of each other. Their minimum rotation is $000011$ of binary value $3/63$ when repeated. Complementation interchanges the two families, giving the upper bound $60/63$. Thus every tail has $1/21\le\alpha\le20/21$. At layers $U=T+j$ with $j\ge1$, \eqref{eq:series} gives $0<F_U\le20U/21+2<U$. At $j=0$ the bound is at most $T$, with strict inequality since $\rho<2$. Hence all digits are greedy.
+
+\emph{Separation of each pair.} The difference block $e=(1,0,-1,-1,0,1)$ has $C(e)=21$ and $D(e)=-2$. By linearity and summing the repeated block, its value at layer $U$ is
+\[
+ \frac{21U-2+6\cdot21/63}{63}=U/3.
+\]
+Thus at times $6m$ the state difference is $k+2m$. This excludes coalescence and proves the initial coset assertion. Eventual periodicity of either digit string would imply eventual periodicity of its free subsequence, by sampling every third bit.
+
+\par\medskip
+\noindent\emph{Separation of different codes.} Free positions in $c$ are exactly $n=1+3j$ for $j\ge0$. If two codes first differ at position $n$, the leading term in \eqref{eq:series} dominates the sum of possible later cancellations. In detail,
+\begin{align*}
+ |x(\omega)-x(\eta)|
+ &\ge 2^{-n-1}\left(T+n+1-\sum_{l\ge1}\frac{T+n+3l+1}{8^l}\right)\\
+ &=2^{-n-1}\left(\frac67(T+n+1)-\frac{24}{49}\right).
+\end{align*}
+This is bounded below by $c_T8^{-j}$ for a constant $c_T>0$. Fixing the first $m$ free digits leaves a tail with diameter at most $C_T(m+1)8^{-m}$, by summing the same series with all positive signs. The coding map is therefore continuous and injective from a compact binary sequence space, and its image is a Cantor set.
+
+\emph{Dimension.} The $2^m$ sets obtained by fixing $m$ free digits cover $K_T$. For any $s>1/3$ their total $s$-cost is bounded by
+\[
+ 2^m\big(C_T(m+1)8^{-m}\big)^s\longrightarrow0.
+\]
+For the lower bound give equal, independent weights to free digits and let $\mu$ be the resulting probability measure on $K_T$. Two distinct depth-$m$ sets are separated by at least $c_T8^{-(m-1)}$. Given a sufficiently small interval $I$, choose $m$ with $c_T8^{-m}\le |I|<c_T8^{-(m-1)}$. It meets at most one depth-$m$ set, whence
+\[
+ \mu(I)\le 2^{-m}\le c_T^{-1/3}|I|^{1/3}.
+\]
+Summing over any sufficiently fine interval cover proves the lower bound $1/3$.
+
+\emph{Integer exclusion.} In a window of 18 digits exactly six are free. For each of the six phases the other twelve are fixed. In either family,
+\[
+ P(18)\le6\cdot2^6=384,\qquad P(18)^2\le147456<262144=2^{18}.
+\]
+Theorem~\ref{thm:strict} excludes every integer seed in either family.
+\end{proof}
+
+\topic{A stronger exclusion.} The same argument excludes every rational seed with squarefree reduced denominator. This uses the $Q$-dependent proof of Theorem~\ref{thm:strict}. It also illustrates the different roles of the examples. The Cantor construction violates the entropy test, while the $1/3$ orbit satisfies it.
+
+\topic{Periodic members.} The whole Cantor set includes eventually periodic codes. The set of such codes is countable and has Hausdorff dimension zero. Removing it leaves an uncountable family of pairs with aperiodic quotient sequences, still of dimension $1/3$ in the first coordinate. The earlier $Q=49$ example uses the same all-zero free code at $T=21$. Its validity at this smaller layer follows from the explicit six-step table, independently of the uniform $T\ge42$ estimate.
+
+\page{A starting point for the next stage}\label{sec:outlook}
+A candidate counterexample must follow an infinite sequence of \emph{compatible} choices. Taking a union over words, or taking a projection to one modulus, can discard this compatibility. Three formulations below specify what remains to be controlled.
+
+\subsection{Extinction of a fixed cohort}
+Let $\Phi_{A,B}$ carry a state at layer $A$ to its greedy descendant at $B\ge A$. For a fixed dyadic $N$ set
+\[
+ \cD_{N,j}=\Phi_{2N,\,2^{j+1}N}(\cK_N)\setminus\{0\},\qquad j\ge0.
+\]
+Then $\cD_{N,0}=\cK_N$, the cardinalities are nonincreasing and $\cD_{N,j}\subseteq\cK_{2^jN}$. In particular
+\[
+ \boxed{\quad \mathrm{H1}\quad\Longleftrightarrow\quad
+ \text{for every dyadic }N\ge2\text{ there exists }j\ge0
+ \text{ with }\cD_{N,j}=\varnothing.\quad}
+\]
+For the forward implication take the maximum of the finitely many termination times. Conversely any surviving orbit reaches a member of $\cK_N$ at $2N$ for large $N$ and would keep this cohort nonempty forever. A sufficient intermediate goal is a strict drop after some finite number of observations whenever a fixed cohort is nonempty. An estimate on $|\cK_{2^jN}|$ alone grows with $j$ and does not supply that drop.
+
+\subsection{An exact lift of the reverse congruence}
+For a proposed terminal state $r\in[0,S)$, a length-$h$ reverse word and a candidate starting state $y$ at $S-h$, define
+\[
+ L_\ell=\frac{r+\sum_{j<\ell}2^j(S-j)c_j}{2^\ell},\qquad 0\le\ell\le h .
+\]
+For positive integer seeds, this is an exact test. One needs $L_h=y$, every $L_\ell$ integral and $0\le L_\ell<S-\ell$ for $0\le\ell<h$. Indeed $2L_{\ell+1}=L_\ell+(S-\ell)c_\ell$ then recovers each greedy step. The full congruence enforces integrality for integer $r$, but it does not enforce all the range conditions or attach the word to a specific starting seed. One possible next estimate is to count only words satisfying these range conditions with $L_h$ in one fixed cohort. The $1/3$ example shows exactly where to check that the integer condition has been used.
+
+
+\subsection{A return problem with a precise stopping condition}
+Corollary~\ref{cor:chain} separates two cases. A survivor with finitely many small visits violates W at all sufficiently late observations along its path. A survivor with infinitely many small visits produces a chain inside $\cU$. To exclude the latter it would suffice to construct a nonnegative integer rank decreasing at every defined first-return edge in $\cU$. The layer itself increases along edges, so sparsity alone supplies no such rank.
+
+\note{\textbf{Proposed first target.} Fix $N$ before varying the observation depth. Look for a forced merger or a zero among the descendants of that fixed cohort, including the singleton case. A proof restricted to cohorts of size at least two would still leave one possible surviving trajectory.}
+
+\appendix
+\page{Relation to the earlier report}\label{sec:scope}
+The earlier manuscript~\cite{prior} organized its results into five theorem groups. The correspondence below identifies what is proved here and where the formulation changes. The letter labels refer to that manuscript.
+
+\smallskip
+{\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\linewidth}{@{}p{.16\linewidth}p{.20\linewidth}X@{}}
+\toprule
+\textbf{Group}&\textbf{Present location}&\textbf{Scope of the argument}\\\midrule
+A\enspace Overlap & Sections~\ref{sec:affine}--\ref{sec:lag}, \ref{sec:word} &
+The periodic reference value gives the finite obstruction. The sharp scale example compares two seeds.\\
+B\enspace Words & Theorems~\ref{thm:word}, \ref{thm:strict} &
+An explicit construction prescribes the history length. The counting proof uses both slope and intercept.\\
+C\enspace Entropy & Section~\ref{sec:entropy} &
+One finite counting inequality supplies both the complexity and the empirical results, including fixed squarefree denominators.\\
+D\enspace Support & Sections~\ref{sec:density}--\ref{sec:screen} &
+A finite extension removes the terminal correction in the loss argument. Observation sets replace the earlier source selection.\\
+E\enspace Examples & Section~\ref{sec:examples} &
+The periodic objects are quotient words. The rational dyadic bound includes a denominator allowance. The Cantor dimension follows from separation and a covering estimate.\\
+\bottomrule
+\end{tabularx}}
+
+\subsection*{Evidence and provenance}
+The proofs here are mathematical arguments intended to be checked from the text. The earlier report describes a companion Lean development and finite numerical experiments. Its implementation identifiers and timings belong to that version. No new formal verification is claimed for this revision, its reformulated reduction, or the extensions to squarefree denominators. The numerical examples used in the proofs reduce to the explicit identities or finite substitutions shown above. No conclusion depends on a large search.
+
+The original work used AI assistance for proof exploration, literature review, experimental scripts and formalization. This revision also used AI assistance in restructuring the arguments and developing the extensions. Priority claims and an independent certification of the revised proofs lie outside the scope of this report.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{dm} B. Dearden and J. Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Dearden/dearden3.pdf}{Running modulus recursions}, \emph{Journal of Integer Sequences} \textbf{13} (2010), Article 10.1.6.
+\bibitem{dim} B. Dearden, J. Iiams and J. Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL14/Dearden/dearden3r.pdf}{A function related to the rumor sequence conjecture}, \emph{Journal of Integer Sequences} \textbf{14} (2011), Article 11.2.3.
+\bibitem{arrays} B. Dearden, J. Iiams and J. Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL16/Dearden/dearden4.pdf}{Rumor arrays}, \emph{Journal of Integer Sequences} \textbf{16} (2013), Article 13.9.3.
+\bibitem{oeis} OEIS Foundation Inc., \href{https://oeis.org/A177356}{A177356}, \emph{The On-Line Encyclopedia of Integer Sequences}, entry for the first zero with initial term one.
+\bibitem{prior} H. He, \emph{Strict Half-Entropy, 2-Adic Missing-Level Density, and Quantitative Aperiodicity for the Rumor Sequence (OEIS A177356)}, earlier research manuscript, 16 December 2026. \href{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}{Companion project cited in that manuscript}.
+\end{thebibliography}
+\endgroup
+\end{document}
+

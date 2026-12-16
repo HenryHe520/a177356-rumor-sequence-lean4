@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository or preprint, please cite it as below."
+type: software
+title: "Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/HenryHe520/a177356-rumor-sequence-lean4"
+authors:
+  - family-names: He
+    given-names: Henry
+    affiliation: "Beijing Institute of Technology"
+    orcid: "https://orcid.org/0009-0002-4021-070X"
+    email: "1120242239@bit.edu.cn"

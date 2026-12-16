@@ -1,0 +1,139 @@
+H1 release_bundle clean audit
+Started (UTC): 2026-12-16T14:19:10+00:00
+Lean executable: C:\Users\何如\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Scanned Lean modules: 52
+
+=== STATIC SOURCE CHECKS ===
+STATIC PASS H1Bands.lean
+STATIC PASS H1BinaryCost.lean
+STATIC PASS H1Bits.lean
+STATIC PASS H1Block.lean
+STATIC PASS H1Branch.lean
+STATIC PASS H1Coalesce27.lean
+STATIC PASS H1CoalesceCounterexample.lean
+STATIC PASS H1Complexity.lean
+STATIC PASS H1Core.lean
+STATIC PASS H1Cutoff.lean
+STATIC PASS H1Distinct.lean
+STATIC PASS H1Dyadic.lean
+STATIC PASS H1Entropy.lean
+STATIC PASS H1Excursion.lean
+STATIC PASS H1ExitGraph.lean
+STATIC PASS H1ExitRecurrence.lean
+STATIC PASS H1ExitSieve.lean
+STATIC PASS H1ExitTransition.lean
+STATIC PASS H1FirstHit.lean
+STATIC PASS H1Fold.lean
+STATIC PASS H1Four.lean
+STATIC PASS H1Grid.lean
+STATIC PASS H1Half.lean
+STATIC PASS H1InverseExit.lean
+STATIC PASS H1LayerPack.lean
+STATIC PASS H1MatchBounds.lean
+STATIC PASS H1Missing.lean
+STATIC PASS H1Observe.lean
+STATIC PASS H1Potential.lean
+STATIC PASS H1Prices.lean
+STATIC PASS H1Quarter.lean
+STATIC PASS H1ResiduePack.lean
+STATIC PASS H1Return.lean
+STATIC PASS H1ReturnGap.lean
+STATIC PASS H1ReturnTriple.lean
+STATIC PASS H1Rounding.lean
+STATIC PASS H1SecondDiff.lean
+STATIC PASS H1Sharp.lean
+STATIC PASS H1Six.lean
+STATIC PASS H1Slope.lean
+STATIC PASS H1SmallHit.lean
+STATIC PASS H1SmallResidue.lean
+STATIC PASS H1Spacing.lean
+STATIC PASS H1Squarefree.lean
+STATIC PASS H1Strict.lean
+STATIC PASS H1Support.lean
+STATIC PASS H1Synthesis.lean
+STATIC PASS H1TripleLag.lean
+STATIC PASS H1UnitChain.lean
+STATIC PASS H1Universal.lean
+STATIC PASS H1WeightLoss.lean
+STATIC PASS H1Window.lean
+Static summary: modules=52, forbidden_token_hits=0, line_start_debug_directive_hits=0, failing_files=0
+Topological build order: H1Coalesce27 -> H1CoalesceCounterexample -> H1Core -> H1Missing -> H1WeightLoss -> H1Branch -> H1Potential -> H1Quarter -> H1Window -> H1Return -> H1Block -> H1Four -> H1Bits -> H1Dyadic -> H1Sharp -> H1MatchBounds -> H1SmallResidue -> H1SecondDiff -> H1Complexity -> H1ExitRecurrence -> H1ExitTransition -> H1InverseExit -> H1ExitGraph -> H1ExitSieve -> H1ResiduePack -> H1FirstHit -> H1SmallHit -> H1Squarefree -> H1Synthesis -> H1TripleLag -> H1UnitChain -> H1Fold -> H1ReturnGap -> H1ReturnTriple -> H1Six -> H1Slope -> H1Entropy -> H1Spacing -> H1Half -> H1Strict -> H1Support -> H1LayerPack -> H1Observe -> H1Universal -> H1Excursion -> H1Grid -> H1Bands -> H1Prices -> H1Rounding -> H1Distinct -> H1Cutoff -> H1BinaryCost
+Public theorem declarations discovered: 417 (unique: 417)
+Fresh temporary build directory: C:\Users\何如\AppData\Local\Temp\H1_release_v2qbqwo3
+
+=== CLEAN FROM-SCRATCH MODULE BUILD ===
+[01/52] H1Coalesce27: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.321s
+[02/52] H1CoalesceCounterexample: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.276s
+[03/52] H1Core: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.959s
+[04/52] H1Missing: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.226s
+[05/52] H1WeightLoss: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.084s
+[06/52] H1Branch: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.125s
+[07/52] H1Potential: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.268s
+[08/52] H1Quarter: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.072s
+[09/52] H1Window: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.232s
+[10/52] H1Return: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.084s
+[11/52] H1Block: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.995s
+[12/52] H1Four: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.106s
+[13/52] H1Bits: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.836s
+[14/52] H1Dyadic: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.790s
+[15/52] H1Sharp: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.356s
+[16/52] H1MatchBounds: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.821s
+[17/52] H1SmallResidue: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.243s
+[18/52] H1SecondDiff: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.299s
+[19/52] H1Complexity: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.456s
+[20/52] H1ExitRecurrence: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.461s
+[21/52] H1ExitTransition: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.104s
+[22/52] H1InverseExit: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.433s
+[23/52] H1ExitGraph: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.414s
+[24/52] H1ExitSieve: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.250s
+[25/52] H1ResiduePack: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.949s
+[26/52] H1FirstHit: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.931s
+[27/52] H1SmallHit: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.767s
+[28/52] H1Squarefree: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.944s
+[29/52] H1Synthesis: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.884s
+[30/52] H1TripleLag: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.811s
+[31/52] H1UnitChain: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.055s
+[32/52] H1Fold: returncode=0 warnings=0 stdout_bytes=0 elapsed=2.402s
+[33/52] H1ReturnGap: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.054s
+[34/52] H1ReturnTriple: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.929s
+[35/52] H1Six: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.402s
+[36/52] H1Slope: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.765s
+[37/52] H1Entropy: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.163s
+[38/52] H1Spacing: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.283s
+[39/52] H1Half: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.680s
+[40/52] H1Strict: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.933s
+[41/52] H1Support: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.004s
+[42/52] H1LayerPack: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.325s
+[43/52] H1Observe: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.120s
+[44/52] H1Universal: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.639s
+[45/52] H1Excursion: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.027s
+[46/52] H1Grid: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.695s
+[47/52] H1Bands: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.343s
+[48/52] H1Prices: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.019s
+[49/52] H1Rounding: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.246s
+[50/52] H1Distinct: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.184s
+[51/52] H1Cutoff: returncode=0 warnings=0 stdout_bytes=0 elapsed=0.990s
+[52/52] H1BinaryCost: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.031s
+
+=== AXIOM AUDIT ===
+Generated Audit.lean: 417 #print axioms queries over 52 imported modules
+Audit.lean: returncode=0 warnings=0 output_bytes=35327 elapsed=0.836s
+Axiom result summary: passed=417/417 missing=0 duplicates=0 unexpected_declarations=0 disallowed_axioms=0 unparsed_lines=0
+  [<no axioms>]: 9
+  [propext]: 15
+  [propext, Classical.choice, Quot.sound]: 280
+  [propext, Quot.sound]: 113
+
+=== RELEASE AUDIT SUMMARY ===
+Lean: Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Modules scanned: 52/52
+Static forbidden-token hits: 0
+Static line-start #check/#eval/#print hits: 0 in 0 modules
+Compiled with return code 0: 52/52
+Compiler warning total: 0
+Modules with non-empty compiler output: 0
+Public theorems queried: 417/417
+Axiom checks passed: 417/417
+Total elapsed: 77.819 s
+RESULT: PASS (52/52 clean modules, 0 warnings, 417/417 axiom checks)

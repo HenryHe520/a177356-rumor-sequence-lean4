@@ -1,0 +1,14 @@
+*.olean
+__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+!verify/Audit.log
+!verify/rebuild.log
+*.out
+*.toc
+.DS_Store
