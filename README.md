@@ -1,5 +1,13 @@
 # Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25295580.svg)](https://doi.org/10.5281/zenodo.25295580)
+[![Lean 4.33.1](https://img.shields.io/badge/Lean-4.33.1%20(Std%20only)-blue.svg)](verify/rebuild.log)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+- **Zenodo Preprint (DOI)**: [`10.5281/zenodo.25295580`](https://doi.org/10.5281/zenodo.25295580) ([https://zenodo.org/records/25295580](https://zenodo.org/records/25295580))
+- **Hexagon Preprint**: `hexagon:2612.02935`
+- **Author**: Henry He (Beijing Institute of Technology) · ORCID [`0009-0002-4021-070X`](https://orcid.org/0009-0002-4021-070X)
+
 This repository contains the Lean 4.33.1 formal verification bundle, reproducibility scripts, and companion mathematical preprints for the binary running-modulus ("rumor") sequence associated with OEIS A177356.
 
 > **Status: Conjecture H1 remains open.** Conjecture H1 asserts that every valid orbit $z_{i+1} = 2z_i \bmod (u+i+1)$ ($1 \le x \le u$) eventually reaches zero. This release does **not** prove H1; it establishes machine-verified structural constraints, equivalence reductions, and arithmetic barriers characterizing any surviving orbit.
