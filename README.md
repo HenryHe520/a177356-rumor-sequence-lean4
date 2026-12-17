@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 - **Zenodo Preprint (DOI)**: [`10.5281/zenodo.25295580`](https://doi.org/10.5281/zenodo.25295580) ([https://zenodo.org/records/25295580](https://zenodo.org/records/25295580))
-- **Hexagon Preprint**: `hexagon:2612.02935`
+- **Hexagon Preprint**: [`hexagon:2612.02935`](https://hexagonmath.org/2612.02935v1) ([https://hexagonmath.org/2612.02935v1](https://hexagonmath.org/2612.02935v1))
 - **Author**: Henry He (Beijing Institute of Technology) · ORCID [`0009-0002-4021-070X`](https://orcid.org/0009-0002-4021-070X)
 
 This repository contains the Lean 4.33.1 formal verification bundle, reproducibility scripts, and companion mathematical preprints for the binary running-modulus ("rumor") sequence associated with OEIS A177356.
