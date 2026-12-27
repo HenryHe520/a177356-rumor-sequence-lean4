@@ -1,0 +1,5 @@
+exact inversions 5957 zero first component 1989
+integer pairs, sums, max decompositions 112896 111974 3
+step 12 max error/r^2 108.994421
+step 16 max error/r^2 108.834089
+step 20 max error/r^2 108.824136

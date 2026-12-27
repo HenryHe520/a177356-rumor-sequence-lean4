@@ -1,0 +1,16 @@
+eligible horizon 1048576 history >=128, seeds Counter({'V': 41883, 'U': 22948}) distinct M 1148 both real 1
+distinct orientation counts Counter({('V',): 675, ('U',): 472, ('U', 'V'): 1})
+V next 0 or 1 Counter({'open': 22538, 'death': 16150, 'unit': 3195})
+ambiguous at h=4,8,16,32,64,128 [(4, 275), (8, 224), (16, 117), (32, 75), (64, 37), (128, 20)]
+examples [(4128, {'U': 3855}), (14784, {'U': 9135, 'V': 14555}), (22144, {'V': 21707}), (26080, {'U': 25915}), (31136, {'V': 30283}), (87008, {'U': 86443})]
+real overlaps [(14784, {'U': 9135, 'V': 14555})]
+all odd horizon 1048576 history >=128, seeds Counter({'V': 167577, 'U': 91629}) distinct M 2190 both real 1
+distinct orientation counts Counter({('V',): 1309, ('U',): 880, ('U', 'V'): 1})
+V next 0 or 1 Counter({'open': 90156, 'death': 64418, 'unit': 13003})
+ambiguous at h=4,8,16,32,64,128 [(4, 520), (8, 419), (16, 211), (32, 134), (64, 66), (128, 37)]
+examples [(4128, {'U': 3587}), (14784, {'U': 9089, 'V': 14555}), (22144, {'V': 21413}), (26080, {'U': 25915}), (31136, {'V': 29539}), (73728, {'U': 73413})]
+real overlaps [(14784, {'U': 9089, 'V': 14555})]
+first excluded depths 6114 320
+overlap 9135 [(9136, 2), (14783, 1), (14784, 2), (21166, 2), (29752, 2), (40030, 2), (155942, 2), (460536, 0)]
+overlap 14555 [(14556, 2), (14783, 7393), (14784, 2), (21166, 2), (29752, 2), (40030, 2), (155942, 2), (460536, 0)]
+PASS long-cell orientation and replay

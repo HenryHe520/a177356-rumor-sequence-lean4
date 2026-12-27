@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ReflectionSurvey.hit_iff_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorSurvey.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+complement checks 521731
+dyadic constructions (adjacent or two odd positions) 32766
+single carries checked 4094
+unit 207 complete segments 5 diagonal size 32 maximum nonempty row types 2
+PASS

@@ -1,0 +1,22 @@
+d 0 VV,VH,HV,HH 1 1/4 1/2 1/4
+d 1 VV,VH,HV,HH 3/2 1/2 1/2 1/4
+d 2 VV,VH,HV,HH 2 3/4 1/2 1/4
+d 3 VV,VH,HV,HH 5/2 1 1/2 1/4
+d 4 VV,VH,HV,HH 3 5/4 1/2 1/4
+d 5 VV,VH,HV,HH 7/2 3/2 1/2 1/4
+d 6 VV,VH,HV,HH 4 7/4 1/2 1/4
+d 7 VV,VH,HV,HH 9/2 2 1/2 1/4
+d 8 VV,VH,HV,HH 5 9/4 1/2 1/4
+d 9 VV,VH,HV,HH 11/2 5/2 1/2 1/4
+d 10 VV,VH,HV,HH 6 11/4 1/2 1/4
+n 48 k 28 width bits 28 nonmultiples 394 aligned 2606 second visits 2017
+n 120 k 72 width bits 72 nonmultiples 630 aligned 2370 second visits 1778
+n 360 k 48 width bits 48 nonmultiples 527 aligned 2473 second visits 1882
+n 480 k 450 width bits 450 nonmultiples 722 aligned 2278 second visits 1507
+n 1000 k 600 width bits 600 nonmultiples 745 aligned 2255 second visits 1521
+backwards n k t d u 64 32 15 0 -3 matrix twice 2 1 1 1
+backwards n k t d u 64 32 15 1 -2 matrix twice 4 2 2 1
+backwards n k t d u 64 32 15 2 -1 matrix twice 4 2 0 0
+backwards n k t d u 64 32 15 3 0 matrix twice 8 4 4 2
+backwards n k t d u 64 32 15 4 1 matrix twice 8 4 0 0
+backwards n k t d u 64 32 15 5 2 matrix twice 8 4 0 0

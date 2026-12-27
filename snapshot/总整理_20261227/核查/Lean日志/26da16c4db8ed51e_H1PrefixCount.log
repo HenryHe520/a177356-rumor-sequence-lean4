@@ -1,0 +1,62 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R27/H1PrefixCount.lean
+'RumorH1.PrefixCount.weight_append_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.weight_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.extendWords_length' depends on axioms: [propext, Quot.sound]
+'RumorH1.PrefixCount.words_length' depends on axioms: [propext, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.mem_extendWords' depends on axioms: [propext, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.split_last' depends on axioms: [propext]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.append_singleton_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.mem_words' depends on axioms: [propext, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.extendWords_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.words_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.valid_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.child_valid_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.child_valid_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.countP_extendWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.Mh_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.countP_splits_le' depends on axioms: [propext, Quot.sound]
+'RumorH1.PrefixCount.Mh_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.Mh_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.Mh_zero' depends on axioms: [propext]
+'RumorH1.PrefixCount.Mh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.greedy_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.unique_valid_before_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.countP_eq_one_of_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.Mh_eq_one_of_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.non_greedy_misses_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.first_small_from_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.two_le_Mh_iff_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PrefixCount.obsWord_iff_Mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.countP_extend_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.polyCoeff_eq_countP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.range_indicator_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.sum_zero_map' depends on axioms: [propext]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.countP_window_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.Mh_eq_polyWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1PrefixCount.0.RumorH1.PrefixCount.sum_interval_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.PrefixCount.total_window_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

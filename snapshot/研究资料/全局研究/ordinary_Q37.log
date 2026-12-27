@@ -1,0 +1,81 @@
+ordinary scalar comparisons 3360
+pairs of paths 4053 resume 0 batches 346 threads 4
+death 8221997617758 1305161500248 8222637803616 0 2055659450904
+done 2 seconds 6.42
+death 9239904866910 5284650707088 9242825947646 0 6932119460734
+death 19146964205568 8644570134616 19150097643616 0 4787524410904
+done 12 seconds 42.44
+death 19460496818176 12175654176802 19464741184734 0 14598555888550
+done 66 seconds 92.56
+done 186 seconds 154.95
+done 306 seconds 205.39
+done 426 seconds 252.73
+done 546 seconds 298.11
+done 666 seconds 356.1
+done 786 seconds 402.37
+done 906 seconds 446.4
+done 1026 seconds 491.86
+done 1146 seconds 552.89
+done 1266 seconds 598.18
+done 1386 seconds 643.65
+done 1506 seconds 692.63
+done 1626 seconds 751.19
+done 1746 seconds 797.77
+done 1866 seconds 844.47
+done 1986 seconds 891.13
+done 2106 seconds 953.49
+done 2226 seconds 1008.45
+done 2346 seconds 1060.57
+done 2466 seconds 1115.12
+done 2586 seconds 1174.02
+done 2706 seconds 1220.41
+done 2826 seconds 1265.16
+done 2946 seconds 1312.14
+done 3066 seconds 1369.97
+done 3186 seconds 1416.23
+done 3306 seconds 1461.68
+done 3426 seconds 1507.35
+done 3546 seconds 1567.55
+done 3666 seconds 1614.09
+done 3786 seconds 1660.53
+done 3906 seconds 1706.52
+done 4026 seconds 1766.98
+done 4146 seconds 1812.83
+done 4266 seconds 1857.67
+done 4386 seconds 1903.28
+done 4506 seconds 1960.23
+done 4626 seconds 2007.19
+done 4746 seconds 2052.9
+done 4866 seconds 2098.38
+done 4986 seconds 2157.02
+done 5106 seconds 2203.6
+done 5226 seconds 2248.74
+done 5346 seconds 2296.14
+done 5466 seconds 2355.34
+done 5586 seconds 2401.4
+done 5706 seconds 2446.41
+done 5826 seconds 2494.79
+done 5946 seconds 2552.36
+done 6066 seconds 2600.14
+done 6186 seconds 2646.13
+done 6306 seconds 2696.15
+done 6426 seconds 2753.48
+done 6546 seconds 2798.65
+done 6666 seconds 2843.46
+done 6786 seconds 2889.28
+done 6906 seconds 2949.45
+done 7026 seconds 2994.79
+done 7146 seconds 3039.65
+done 7266 seconds 3085.53
+done 7386 seconds 3144.54
+done 7506 seconds 3191.63
+done 7626 seconds 3237.48
+done 7746 seconds 3283.65
+done 7866 seconds 3343.24
+done 7986 seconds 3391.41
+done 8106 seconds 3433.84
+ordinary both orientations 8106 total steps 34786270400208
+a 2071605984629 17393135200105
+a 8222637803615 11242103381119
+a 9242825947645 10221915237089
+a 19150097643615 314643541119

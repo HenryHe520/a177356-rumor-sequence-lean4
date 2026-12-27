@@ -1,0 +1,19 @@
+case 14 5 suffix 11 odd classes 32 ends 64 missing 4 complete starts 262144
+case 32 5 suffix 13 odd classes 32 ends 64 missing 4 complete starts 0
+case 46 9 suffix 155 odd classes 512 ends 3072 missing 131 complete starts 0
+seed 8 last nonempty tree 178 odd entries 2027
+seed 32 last nonempty tree 1386 odd entries 97202
+missing [1360, 1361, 1369, 1370]
+a 20 D 137438953452 number 32 least for each seed [(8, 8589934599), (32, 8589934623)]
+a 21 D 137438953451 number 32 least for each seed [(8, 23823646721), (32, 23823646733)]
+a 22 D 137438953450 number 32 least for each seed [(8, 8589803521), (32, 8589803527)]
+a 23 D 137438953449 number 32 least for each seed [(8, 1), (32, 8002666499)]
+a 30 D 137438953442 number 40 least for each seed [(8, 5683675135), (32, 5843058687)]
+a 40 D 137438953432 number 29 least for each seed [(8, 2570584063), (32, 4150263807)]
+a 100 D 137438953372 number 68 least for each seed [(8, 1089871631), (32, 2972331737)]
+a 500 D 137438952972 number 104 least for each seed [(32, 23231605)]
+a 1000 D 137438952472 number 42 least for each seed [(32, 3238760629)]
+a 1359 D 137438952113 number 1 least for each seed [(32, 60644663879)]
+a 1386 D 137438952086 number 6 least for each seed [(32, 23150553819)]
+first continuous band 1359
+total checked witnesses 99229

@@ -1,0 +1,27 @@
+Centre returns and number of words from the recorded events
+2 2
+78 4
+234 8
+430 16
+1502 32
+2942 64
+6058 128
+6618 256
+18910 512
+54222 1024
+302467994 2048
+1772665630 4096
+2148845166 8192
+5145362666 16384
+129465909326 32768
+212089391806 65536
+Independent first million, witness contacts and recorded centre 129465909326
+Folded transitions, including wrong parity 181502
+Complete enumeration of signs vs. masks through 12 436 loops
+M 78 k=0..6 (masks, words) [(1, 4), (24, 212), (327, 2738), (3425, 28572), (28390, 227790), (196476, 1524798), (1157408, 8675570)]
+M 96 k=0..6 (masks, words) [(0, 0), (0, 0), (0, 0), (1, 8), (35, 476), (718, 8688), (10806, 120522)]
+M 160 k=0..6 (masks, words) [(0, 0), (0, 0), (0, 0), (3, 24), (189, 2044), (6416, 71184), (148806, 1627242)]
+Interval 100 205 minimum available steps 30 distinct adaptive choices 4060
+Interval 700 925 minimum available steps 58 distinct adaptive choices 4495
+Interval 512 850 minimum available steps 88 distinct adaptive choices 4495
+OK

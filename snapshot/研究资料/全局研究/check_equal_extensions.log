@@ -1,0 +1,10 @@
+exact shift checks 700
+positive greedy prefixes 22925 two candidates 154 example at (8,4,12) [(9, 10), (12, 12)]
+n 8 min and max relative to triangle (0.06493506493506493, 8) (1.0, 0)
+n 16 min and max relative to triangle (0.21231507397041183, 17) (1.0, 0)
+n 32 min and max relative to triangle (0.19858110292250247, 30) (1.0, 0)
+n 64 min and max relative to triangle (0.23925636708915748, 64) (1.0, 0)
+n 128 min and max relative to triangle (0.27998664864467987, 129) (1.0, 0)
+n 256 min and max relative to triangle (0.3174452657689419, 257) (1.0, 0)
+n 512 min and max relative to triangle (0.3309997970245459, 511) (1.0, 0)
+w(12->24) at 0,10,12 [4432, 1104, 104]

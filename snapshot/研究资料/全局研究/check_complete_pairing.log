@@ -1,0 +1,14 @@
+tested through 1048576 different 8-bit lists 512 different 16-bit checks 2223
+delayed 4015 max delayed classes in band 157
+direct checks 45672 remaining 34197
+first [(2, 1), (4, 3), (8, 10), (10, 1), (16, 43), (18, 1), (26, 1), (32, 37), (34, 1), (36, 3), (42, 3), (48, 43), (50, 1), (56, 59), (58, 1), (64, 37), (66, 1), (68, 3), (72, 23), (74, 1), (80, 43), (82, 15), (88, 61), (90, 9), (96, 37), (98, 1), (100, 3), (104, 29), (106, 3), (112, 43)]
+lengths 2137 patterns 40602
+max deficit (8, 5136)
+h 16 allowed even fraction times 10^18 floored 521804809570312500
+h 32 allowed even fraction times 10^18 floored 521800971357151865
+h 64 allowed even fraction times 10^18 floored 521800971254451859
+h 128 allowed even fraction times 10^18 floored 521800971254451859
+h 256 allowed even fraction times 10^18 floored 521800971254451859
+h 512 allowed even fraction times 10^18 floored 521800971254451859
+h 1024 allowed even fraction times 10^18 floored 521800971254451859
+h 8192 allowed even fraction times 10^18 floored 521800971254451859

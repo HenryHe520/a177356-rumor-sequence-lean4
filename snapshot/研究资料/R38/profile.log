@@ -1,0 +1,20 @@
+direct backwards check 7 2
+U oldAtU F fullLiveImages liveMass unitImage basin M 7 1 8 3 5 2 2 14
+direct backwards check 9 2
+U oldAtU F fullLiveImages liveMass unitImage basin M 9 1 14 3 6 6 2 32
+direct backwards check 23 6
+U oldAtU F fullLiveImages liveMass unitImage basin M 23 4 32 5 13 2 6 392
+direct backwards check 69 4
+U oldAtU F fullLiveImages liveMass unitImage basin M 69 8 392 1 4 2 4 12230
+direct backwards check 3303 132
+U oldAtU F fullLiveImages liveMass unitImage basin M 3303 77 12230 1 132 12070 132 29752
+direct backwards check 3801 56
+U oldAtU F fullLiveImages liveMass unitImage basin M 3801 89 29752 1 56 27770 56 155942
+direct backwards check 5311 24
+U oldAtU F fullLiveImages liveMass unitImage basin M 5311 95 155942 1 24 2 24 460536
+U oldAtU F fullLiveImages liveMass unitImage basin M 89097 400 460536 1 1020 2 1020 659488
+U oldAtU F fullLiveImages liveMass unitImage basin M 139161 530 659488 1 382 410784 382 3254286
+U oldAtU F fullLiveImages liveMass unitImage basin M 489625 994 3254286 1 2258 2 2258 3437088
+U oldAtU F fullLiveImages liveMass unitImage basin M 645037 1156 3437088 1 356 432600 356 5061760
+U oldAtU F fullLiveImages liveMass unitImage basin M 735977 1198 5061760 1 3020 2 3020 1449322158
+PASS 65 snapshots

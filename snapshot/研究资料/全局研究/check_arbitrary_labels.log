@@ -1,0 +1,14 @@
+integer diagonal and first-meeting identities 57
+interior word vs start-pair enumeration 342 tables 2887 unordered pairs
+N 96 h 8 raw pairs/N^2 [1.49479 2.23958 2.97396 3.71354 4.44271 5.17188 5.89062 6.59983 7.29948]
+largest eigenvalue, centered kernel/N [1.      1.18823 1.13823 1.1531  1.17449 1.1969  1.23704 1.2585  1.28128]
+masks at h [0.37658 0.27133 0.30229 0.45669 0.45669]
+abs first-meeting sum for final selected mask 0.086802
+TV for final selected mask 0.20859
+N 256 h 11 raw pairs/N^2 [1.49805 2.24609 2.99023 3.73633 4.47852 5.2207  5.95898 6.69873 7.43457
+ 8.18329 8.92798 9.65472]
+largest eigenvalue, centered kernel/N [1.      1.18905 1.13568 1.15742 1.165   1.18241 1.16058 1.17708 1.19206
+ 1.19856 1.20333 1.22201]
+masks at h [0.3816  0.26494 0.29279 0.44101 0.44101]
+abs first-meeting sum for final selected mask 0.067691
+TV for final selected mask 0.18403

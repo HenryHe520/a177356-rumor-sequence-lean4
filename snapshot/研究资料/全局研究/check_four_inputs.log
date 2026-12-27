@@ -1,0 +1,16 @@
+end padding 4559 balanced parameters 3929
+transport positions 779520 within corridor 740653 nontrivial 204141
+pair comparisons 351368 both in corridor until equal 348045
+singleton 26 lambda 25 successes 11
+singleton 64 lambda 63 successes 11
+singleton 126 lambda 125 successes 11
+singleton 256 lambda 255 successes 11
+singleton 512 lambda 511 successes 11
+singleton 1024 lambda 1023 successes 11
+whole 10 lambda 8 blocks 2 transported 1 end 46 first [-1, 1, 1, 1, 1, 0, 0, 1, 8, 9, 1, 9] tail [8, 8, 8, 8, 9, 8, 8, 8]
+whole 26 lambda 23 blocks 3 transported 3 end 86 first [-1, 0, 1, 0, 1, 0, 23, 24, 23, 24, 1, 0] tail [24, 0, 0, 0, 23, 0, 24, 24]
+whole 42 lambda 40 blocks 5 transported 2 end 156 first [-1, 1, 0, 0, 0, 0, 0, 40, 40, 1, 0, 40] tail [0, 0, 41, 1, 1, 40, 0, 40]
+whole 64 lambda 60 blocks 3 transported 0 end 148 first [-1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0] tail [61, 61, 61, 1, 61, 61, 60, 60]
+whole 96 lambda 90 blocks 4 transported 1 end 206 first [-1, 1, 0, 1, 0, 1, 1, 1, 0, 91, 91, 91] tail [0, 91, 0, 90, 91, 91, 1, 90]
+whole 128 lambda 126 blocks 8 transported 5 end 332 first [-1, 0, 0, 1, 1, 0, 1, 0, 127, 127, 1, 1] tail [0, 127, 127, 126, 1, 127, 127, 126]
+whole witnesses 6

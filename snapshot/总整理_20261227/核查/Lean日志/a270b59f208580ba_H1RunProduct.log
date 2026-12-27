@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R35/H1RunProduct.lean
+'RumorH1.RunProduct.bridge' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.merge' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.upper' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.copies' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.read' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.sieve' depends on axioms: [propext, Quot.sound]

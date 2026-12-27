@@ -1,0 +1,2 @@
+ordinary Counter({'pairs': 1992986, 'relations': 61081, 'masks': 2238})
+independent tables 701 records {2: 3, 3: 5, 4: 11, 5: 19, 6: 101, 7: 453} histogram Counter({5: 35422, 6: 27291, 4: 1406, 7: 1406, 3: 7, 2: 2}) total 2133835473 maximum table 144132

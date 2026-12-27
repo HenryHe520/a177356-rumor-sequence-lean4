@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Branch.lean | 历史存档/归档包/A177356_H1_density.zip!/H1Branch.lean | 历史存档/归档包/H1_331_Lean.zip!/H1Branch.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Branch.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1Branch.lean
+'RumorH1.Branch.halve_len' depends on axioms: [propext, Quot.sound]
+'RumorH1.Branch.kids' depends on axioms: [propext, Quot.sound]
+'_private.H1Branch.0.RumorH1.Branch.halve_append' depends on axioms: [propext]
+'_private.H1Branch.0.RumorH1.Branch.halve_shift' depends on axioms: [propext, Quot.sound]
+'_private.H1Branch.0.RumorH1.Branch.halve_sums' depends on axioms: [propext, Quot.sound]
+'_private.H1Branch.0.RumorH1.Branch.halve_mass' depends on axioms: [propext, Quot.sound]
+'RumorH1.Branch.weights_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Branch.freq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Branch.tree_le' depends on axioms: [propext, Quot.sound]
+'RumorH1.Branch.tree_const_bound' depends on axioms: [propext]
+'RumorH1.Branch.cap_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.Branch.cap_eq_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Branch.cap_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

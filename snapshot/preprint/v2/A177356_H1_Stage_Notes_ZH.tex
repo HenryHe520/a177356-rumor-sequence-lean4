@@ -1,0 +1,112 @@
+\documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}
+\usepackage[margin=23mm,top=26mm,bottom=24mm,headheight=16pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,fancyhdr,xcolor}
+\usepackage[unicode,hidelinks,pdftitle={H1 阶段总结与下一步研究问题},pdfauthor={Henry He}]{hyperref}
+\definecolor{navy}{HTML}{16324B}
+\definecolor{teal}{HTML}{006963}
+\definecolor{slate}{HTML}{465D6B}
+\definecolor{light}{HTML}{EDF6F4}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\linespread{1.17}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{slate}\sffamily OEIS A177356\quad / \quad H1 研究笔记}
+\fancyhead[R]{\small\color{teal}\sffamily Henry He\quad 2026.12.16}
+\fancyfoot[L]{\small\color{slate}阶段总结\quad $\cdot$\quad 对应英文研究报告第二版}
+\fancyfoot[R]{\color{teal}\sffamily\thepage\enspace / \enspace 3}
+\newcommand{\titlep}[2]{\pdfbookmark[1]{#2}{p#1}{\small\sffamily\bfseries\color{teal}#1\quad / \quad H1}\par{\color{navy}\sffamily\bfseries\fontsize{22}{29}\selectfont #2\par}\vspace{2mm}}
+\newcommand{\head}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1\par}\nopagebreak}
+\newcommand{\boxp}[1]{\par\smallskip\begingroup\setlength\fboxsep{10pt}\colorbox{light}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{navy}#1}}\endgroup\par\smallskip}
+\newcommand{\K}{\mathcal K}
+\newcommand{\U}{\mathcal U}
+\newcommand{\D}{\mathcal D}
+\begin{document}
+\titlep{01}{这一阶段，我们证明了什么}
+给定正整数 $u$ 和 $1\le x\le u$，取 $z_0=x$。每一步把当前状态加倍，再对下一层的层数取余，记录商比特 $b_i$。
+\[
+ 2z_i=(u+i+1)b_i+z_{i+1},\qquad 0\le z_{i+1}<u+i+1 .
+\]
+当 $x=1$ 时，首次出现零的下标对应 OEIS A177356。H1 进一步要求所有合法整数初值都在有限步内归零。
+
+\boxp{\textbf{H1 仍未解决。} 我们已经知道，一条永不归零的整数轨道必须产生足够多的不同商比特词。同时，在某一层上能由长历史到达的状态只占很小的比例。两条结论的计数对象不同，尚不能由此推出矛盾。}
+\head{沿着一条轨道看}
+\textbf{重复长度有上限。} 从正整数初值出发，如果起点与偏移 $p$ 处的前 $L$ 位商比特相同，则 $L\le p+\lceil\log_2(u+L)\rceil$。证明的关键是二阶差分一旦进入匹配区间就逐步加倍，而起始差分不可能为零。详见英文稿第 3—4 页。
+
+\textbf{每个有限长度都严格超过半熵门槛。} 设 $P(v)$ 是整条轨道中出现的不同长度 $v$ 词的数量。任何永不归零的整数轨道都满足
+\[
+ P(v)^2>2^v\quad(v\ge1),\qquad
+ \liminf_{N\to\infty}\frac{H_N(v)}{v}\ge\frac12 .
+\]
+$H_N(v)$ 是在前 $N$ 个起点均匀抽取长度 $v$ 词的经验熵。这里对每个固定 $v$ 取极限。对每个固定的有限状态预测器，错误率的下极限至少为 $p_*\approx11.0028\%$。详见第 7—10 页。
+
+\head{固定一层，回头看所有历史}
+设最终层为 $S$，回溯 $h$ 步。允许所有形式二进制词后，所得模 $2^h$ 的候选余数类数量记为 $D(S,h)$。修订稿保留了统一估计
+\[
+ \sup_{S\ge h}\frac{D(S,h)}{2^h}
+ =O\!\left(\left(\frac{\log(2+h)}{h}\right)^{43/171}\right).
+\]
+这给出了单层可能状态数的上界，也约束了哪些层能够以长历史到达余数 1。它没有给出某条固定轨道到达零的概率。详见第 11—13 页。
+
+\head{哪些局部现象不能用来排除轨道}
+即使要求初值 1 具有任意长的来历，在下一次小余数访问之前仍然可以出现任意给定的有限商比特词。这里允许随目标词改变起始层。因此，只找一个所有单位初值轨道都绝不会出现的有限词，这条思路行不通。详见第 6 页。
+
+\newpage
+\titlep{02}{为什么这些结果还不足以证明 H1}
+\head{一个可以反复使用的检验例}
+保持整数层数和相同的取余规则，只把初值换成 $z_0=1/3$。令 $W_i=3z_i$，则
+\[
+ W_{i+1}=2W_i-3(u+i+1)b_i,\qquad W_i\equiv2^i\pmod 3 .
+\]
+因此 $W_i$ 始终不为零。这个例子不满足 H1 的整数初值条件。它的价值在于，可以逐条检验一个论证究竟在哪一步使用了整数性。
+
+修订稿把斜率与截距计数推广到固定无平方因子分母 $Q$。在 $Q=3$ 时，上面的轨道也满足严格半熵和局部经验熵结论。又因为 3 在模 $2^h$ 下可逆，分数 $a/3$ 可解释为 $a\cdot3^{-1}\bmod 2^h$，因而这条轨道的终点也通过相同的逆向同余筛选。
+
+\boxp{\textbf{下一轮的检验问题}\quad 如果一个证明只用到了高熵和逆向模 $2^h$ 的可达性，把初值改为 $1/3$ 后，哪一步会失效？如果每一步仍然成立，就要查明它为什么会错误地排除这条已知存活轨道。}
+
+\head{本次大修改变了哪些论证}
+{\renewcommand\arraystretch{1.28}\small
+\begin{tabularx}{\linewidth}{@{}p{29mm}Xp{21mm}@{}}
+\toprule
+\textbf{主题}&\textbf{修订后可使用的结论}&\textbf{英文稿}\\\midrule
+严格半熵 & 先证明截距唯一性，再按分母分组计数。由此直接得到平方界，并用拼接排除等号。& 第 7—8 页\\
+历史与目标词 & 允许指定到达 1 之前的历史长度和之后的目标词。到达 1 的最后一位商必为 1。& 第 5—6 页\\
+缺失层与鞅 & 两个扩展可以落在同一子节点。两个子节点的计数之和等于父节点计数的两倍。& 第 11—12 页\\
+有理数轨道 & 区分商比特的周期与状态增长。对 $1/3$ 的二幂滞后界保留分母引入的余量。& 第 15—16 页\\
+Cantor 集 & 补足不同编码间的距离下界和覆盖上界，得到维数恰为 $1/3$。含最终周期编码，剔除它们后维数不变。& 第 16—17 页\\
+\bottomrule
+\end{tabularx}}
+
+\head{形式命中与实际归零的区别}
+从第 2 层的余数 2 出发，按指定商比特 $0111$ 计算会得到 $2,4,4,3,0$。实际按规则取余得到的是 $2,1,2,4,2$。因此，找到一个形式零词只能保证在对应时间内访问过 0 或 1。这个差别正是下一页需要单独考虑回返问题的原因。
+\head{研究记录的使用范围}
+本版保留旧稿和研究项目的出处。正文提供纸笔推导。新增的分母推广、观测集合归约和维数论证尚未经过独立形式化核验。旧版计算实验和编译统计没有作为本版新结论的依据。
+
+\newpage
+\titlep{03}{下一步，固定一批状态追踪到底}
+\head{先固定出发层，再增加观察时间}
+取 $N=2^n$，$n\ge1$。让第 $N$ 层所有合法整数初值同时演化到第 $2N$ 层，去掉零，合并相同余数，得到 $\K_N$。继续追踪这批状态，到第 $2^{j+1}N$ 层时，去零、去重后的集合记为 $\D_{N,j}$。从始至终不加入新的初值。
+
+\boxp{\textbf{与 H1 等价的目标}\quad 对每个固定的二幂 $N\ge2$，存在有限的 $j$ 使 $\D_{N,j}=\varnothing$。如果 H1 成立，有限多个状态的归零时间有最大值。反过来，任何永远存活的轨道都能进入某个足够晚的观测层，并使相应集合始终非空。}
+
+\head{一个小例子说明最后一步的困难}
+从第 4 层的四个初值出发。表中每一行沿同一条轨道计算，列名是层数。
+\begin{center}
+\begin{tabular*}{.82\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+初值 & 第 4 层 & 第 5 层 & 第 6 层 & 第 7 层 & 第 8 层\\\midrule
+1 &1&2&4&1&2\\
+2 &2&4&2&4&0\\
+3 &3&1&2&4&0\\
+4 &4&3&0&0&0\\\bottomrule
+\end{tabular*}
+\end{center}
+第 6 层时，初值 2 和 3 已经合流。第 8 层只剩 $\K_4=\{2\}$。这时没有另一条正轨道可以合并。剩下的状态依次为 $4,8,5,10,7,0$，到第 14 层才归零。因此 $\D_{4,1}=\varnothing$。若只证明了两个不同状态最终会合并，仍需解释最后一个正状态如何消失。
+
+\head{可以分别研究的两个子问题}
+\textbf{W．排除从此不再访问小余数的轨道。} 对每个 $r\in\K_N$，能否找到一个正长度的形式词，使从第 $2N$ 层出发的形式终点为 0 或 1？若能，实际轨道在该长度内必有一次小余数访问。只需在无界的一组观测尺度上做到这一点。
+
+\textbf{回返问题．排除无限次返回 1 的轨道。} 对那些满足 $S\ge16$ 且从 $t\le S/2$ 出发能到达 $(S,1)$ 的层，连接其下一次先于零出现的 1。能否证明这张有向图没有无限路径？英文稿第 14 页证明，这一条件与 W 合在一起等价于 H1。
+
+\boxp{\textbf{建议下一轮先做的事}\quad 对固定的 $N$，写出同一批后代在逆向展开中必须同时满足的整数、范围和起点条件。再检验这些条件能否迫使非空集合在有限次观测后严格缩小，尤其要单独处理只剩一个状态的情况。}
+\end{document}
+

@@ -1,0 +1,6 @@
+odd factors, a 256 cases 67 max extra 74 max correction length 170 min free bits 82
+odd factors, a 512 cases 67 max extra 76 max correction length 176 min free bits 332
+odd factors, a 1024 cases 67 max extra 88 max correction length 200 min free bits 820
+all cuts, a 512 bits 10 edges 1023 connected
+all cuts, a 1024 bits 8 edges 255 connected
+OK

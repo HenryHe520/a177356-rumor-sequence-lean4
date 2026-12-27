@@ -1,0 +1,16 @@
+h 13 total 24748 max excess 36 runs 1
+v2 -1 phases 13 minimum 0 zero 2
+v2 0 phases 1 minimum 576 zero 0
+v2 1 phases 1 minimum 416 zero 0
+v2 2 phases 1 minimum 13348 zero 0
+v2 3 phases 1 minimum 344 zero 0
+v2 4 phases 1 minimum 10488 zero 0
+v2 5 phases 1 minimum 1024 zero 0
+v2 6 phases 1 minimum 416 zero 0
+v2 7 phases 1 minimum 908 zero 0
+v2 8 phases 1 minimum 1936 zero 0
+v2 9 phases 1 minimum 0 zero 1
+v2 10 phases 1 minimum 84 zero 0
+v2 11 phases 1 minimum 0 zero 1
+v2 12 phases 1 minimum 8 zero 0
+done phase_13_1_selected

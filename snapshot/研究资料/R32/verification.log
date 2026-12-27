@@ -1,0 +1,87 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+Building H1KernelSplit
+Building H1Adjacent
+Building H1RecordChain
+Building H1RecordGain
+Building H1TailResidues
+Building H1SignedTail
+Building H1CarryBounds
+Building H1LayerCost
+Building H1MirrorCount
+Building H1ReturnRatio
+Building H1ZeroWindows
+Building H1SparseRefresh
+Building H1ReturnGap
+Building H1ReturnTriple
+Building H1MixedWindow
+Building H1Cells
+'RumorH1.ReturnRatio.unit_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnRatio.zero_column_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnRatio.shifted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnRatio.lattice_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnRatio.thin_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ZeroWindows.count_cons' depends on axioms: [propext, Quot.sound]
+'RumorH1.ZeroWindows.lead_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.ZeroWindows.price_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.ZeroWindows.price_floor' depends on axioms: [propext, Quot.sound]
+'RumorH1.ZeroWindows.refresh_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.ZeroWindows.real_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseRefresh.eventual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseRefresh.rare_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Cells.partition' depends on axioms: [propext, Quot.sound]
+'RumorH1.Cells.capacity' depends on axioms: [propext, Quot.sound]
+'RumorH1.Cells.real_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 56 modules, 16 public theorems audited
+price and positive carries 81920
+sharp sparse-mark example 465 marks 30 sum 2147483616
+unit average example 465 marks 30 price 2147483616
+dyadic window inequalities 47751
+real 75 digits [1, 0, 0, 0, 0]
+real 127 digits [2, 0, 0, 0]
+real 207 digits [0, 3, 0, 0, 0]
+real 1935 digits [0, 1, 0]
+real 17243 digits [1, 1]
+real 250907 digits [0, 0, 1, 0]
+real capacity checks 46116
+PASS zero windows, adjacent coefficients and real cells

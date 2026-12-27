@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R27/H1MirrorCohort.lean
+'RumorH1.MirrorCohort.mirrorAt_zero' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.mirror_step_trichotomy' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.first_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCohort.mirror_pair_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.two_bits_mod8' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.mirror_zero_pred_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCohort.mem_dedup' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.dedup_nodup' depends on axioms: [propext, Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.removeOne_len' depends on axioms: [propext]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.mem_removeOne_of_ne' depends on axioms: [propext]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.nodup_subset_len' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.cohort_card_drop_of_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCohort.dyadic_cohort_drop_of_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.dies_two_of_prev_unit' depends on axioms: [propext, Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.dies_two_of_odd_unit' depends on axioms: [propext, Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.dies_from_mirror_break' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1MirrorCohort.0.RumorH1.MirrorCohort.even_mod_of_double_mod_even' depends on axioms: [propext, Quot.sound]
+'RumorH1.MirrorCohort.allDie_iff_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCohort.allDie_iff_sparse_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCohort.allDie_iff_sparse_r5_five_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]

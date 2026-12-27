@@ -1,0 +1,16 @@
+interior states 131831 interior edges 132086
+rounding states 176872 consecutive valid pairs 86270
+ell 1 mismatch 1 of 16384
+ell 3 mismatch 11 of 16384
+B 1 F 0.999599 R 0.999600 digit 0.000000 boundary -0.000001
+B 2 F 0.999028 R 0.499787 digit 0.499242 boundary -0.000001
+B 4 F 0.997114 R 0.498513 digit 0.498597 boundary +0.000003
+B 8 F 0.988682 R 0.246368 digit 0.742305 boundary +0.000009
+B 16 F 0.963107 R 0.241543 digit 0.721525 boundary +0.000039
+B 32 F 0.849801 R 0.168120 digit 0.681656 boundary +0.000024
+B 64 F 0.552643 R 0.118216 digit 0.434427 boundary +0.000000
+B 128 F 0.228994 R 0.048462 digit 0.180410 boundary +0.000122
+B 256 F 0.071990 R 0.014835 digit 0.057155 boundary +0.000000
+ell 6 mismatch 59 of 16384
+ell 8 mismatch 211 of 16384
+entropy identities 108 max abs residual 0

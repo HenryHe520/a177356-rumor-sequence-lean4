@@ -1,0 +1,4 @@
+checked, z=0, z=P-1, x0 nonzero, truncation aligned [9600, 100, 103, 9592, 9307]
+failure if v*x0 omitted 8240
+kernel sums, max roundoff 1000 4.44e-14
+generator inequalities, branching subsets (exact rationals) 994 1764

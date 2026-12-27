@@ -1,0 +1,6 @@
+split identities, zeros, negative endpoints 122400 2848 21450
+unrestricted word splits 129024
+retained digits 50000, matching early bins 883
+lambda 1 rate 0.16620908722924238 strict upper 0.16621
+lambda 3 rate 0.18742681483124018 strict upper 0.187427
+marked finite covers 78125

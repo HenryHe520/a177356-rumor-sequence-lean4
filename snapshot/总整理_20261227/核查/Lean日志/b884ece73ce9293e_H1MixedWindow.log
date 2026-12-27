@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R31/H1MixedWindow.lean
+'_private.H1MixedWindow.0.RumorH1.MixedWindow.lower_three' depends on axioms: [propext, Quot.sound]
+'RumorH1.MixedWindow.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.suffix_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1MixedWindow.0.RumorH1.MixedWindow.pref_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1MixedWindow.0.RumorH1.MixedWindow.suffix_of_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.MixedWindow.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1MixedWindow.0.RumorH1.MixedWindow.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_six' depends on axioms: [propext, Classical.choice, Quot.sound]

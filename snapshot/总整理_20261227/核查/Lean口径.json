@@ -1,0 +1,66 @@
+{
+ "sums": {
+  "files": 121,
+  "public": 926,
+  "private": 296,
+  "other": 396
+ },
+ "sets": {
+  "发布": {
+   "files": 52,
+   "public": 417,
+   "private": 188,
+   "other": 179
+  },
+  "核查入口": {
+   "files": 5,
+   "public": 0,
+   "private": 0,
+   "other": 0
+  },
+  "压缩包版本": {
+   "files": 46,
+   "public": 309,
+   "private": 147,
+   "other": 128
+  },
+  "R25–35": {
+   "files": 49,
+   "public": 323,
+   "private": 105,
+   "other": 131
+  },
+  "R36–40": {
+   "files": 10,
+   "public": 71,
+   "private": 0,
+   "other": 15
+  },
+  "专题": {
+   "files": 2,
+   "public": 9,
+   "private": 0,
+   "other": 4
+  },
+  "全局": {
+   "files": 8,
+   "public": 106,
+   "private": 3,
+   "other": 67
+  }
+ },
+ "ax": {
+  "无公理依赖": 32,
+  "propext, Quot.sound": 404,
+  "propext": 79,
+  "propext, Classical.choice, Quot.sound": 707
+ },
+ "public_errors": [],
+ "units": 172,
+ "files": 347,
+ "active_theorems": 1222,
+ "all_theorems": 1678,
+ "warnings": 0,
+ "passed": 172,
+ "multinames": {}
+}

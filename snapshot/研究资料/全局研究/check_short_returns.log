@@ -1,0 +1,12 @@
+theta 0.442888325790903 quadratic exponent margin 0.003205710407501672
+even_grid 25150
+fourier_values 122820
+grid_crossings 9846
+odd_grid 23833
+positive_last_bits 112654
+prefix_equations 18813
+quadratic_remainders 8967
+signed_flips 6498
+max_float_error cos_factor 2.79e-13
+max_float_error grid_character 1.82e-12
+all checks passed

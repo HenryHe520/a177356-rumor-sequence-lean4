@@ -1,0 +1,8 @@
+10-bit upper product < 2^1171 verified with integer comparison
+log2(product)/2048 = 0.571674215702
+beta -0.000010 alpha 0.000070061 exponent -0.499919939
+beta 0.000000 alpha 0.000070061 exponent -0.499929939
+beta 0.214020 alpha 0.499883232 exponent -0.000116768
+length 11 positive words 88573 suffixes 1062876
+common inputs steps 2486860 meetings 50362
+OK

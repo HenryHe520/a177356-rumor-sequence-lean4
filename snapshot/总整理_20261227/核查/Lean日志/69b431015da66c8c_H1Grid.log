@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/H1_351_Lean.zip!/H1Grid.lean
+'RumorH1.Grid.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.shift_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.range_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.match_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.bound_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.same_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Grid.denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

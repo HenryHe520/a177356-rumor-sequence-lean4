@@ -1,0 +1,11 @@
+exhaustive 90112
+random 600
+phase lengths [1, 1, 6, 2, 20, 7, 42, 3, 72, 21, 110, 8, 156, 43, 210, 4, 272, 73, 342, 22, 420, 111, 506]
+one arc 1024 5 63 upper 63
+window 1024 10 {'cyc': 2778, 'rise9': 37, 'fall9': 38, 'P': 501}
+one arc 4096 6 127 upper 127
+window 4096 12 {'cyc': 13211, 'rise9': 195, 'fall9': 196, 'P': 2025}
+one arc 16384 7 255 upper 255
+window 16384 14 {'cyc': 61346, 'D8': 1021, 'rise9': 809, 'fall9': 808, 'P': 7974}
+one arc 65536 8 511 upper 511
+window 65536 16 {'cyc': 277908, 'rise9': 4419, 'fall9': 4419, 'D8': 4032, 'P': 32598}

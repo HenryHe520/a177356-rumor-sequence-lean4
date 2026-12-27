@@ -1,0 +1,8 @@
+Seeds: 12880 steps through first zero or horizon: 3388708
+Number of records before death or horizon -> seed count: {0: 12576, 1: 304}
+(207, 1) unit and record layers: [(219, 230)] last checked layer: 12230
+(75, 1) unit and record layers: [] last checked layer: 12230
+(32, 2) unit and record layers: [] last checked layer: 392
+(31, 1) unit and record layers: [] last checked layer: 392
+(4926, 2464) unit and record layers: [(4927, 5448), (5531, 6936)] last checked layer: 12230
+PASS record formula

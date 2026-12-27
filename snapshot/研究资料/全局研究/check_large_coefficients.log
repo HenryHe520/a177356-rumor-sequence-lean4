@@ -1,0 +1,4 @@
+low seven [('0100101', '1001100'), ('1011010', '0110011')]
+W jumps 65536
+threshold 897/77 b 6
+dyadic tails 4096

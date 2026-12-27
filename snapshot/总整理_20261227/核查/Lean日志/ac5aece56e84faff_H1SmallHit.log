@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1SmallHit.lean
+'RumorH1.SmallHit.realize_before_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SmallHit.raw_forces_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SmallHit.first_small_iff_min_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1SmallHit.0.RumorH1.SmallHit.bit_zero_one_small' depends on axioms: [propext]
+'_private.H1SmallHit.0.RumorH1.SmallHit.four_bits_residue' depends on axioms: [propext, Quot.sound]
+'_private.H1SmallHit.0.RumorH1.SmallHit.run_four_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SmallHit.unit_layer_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1SmallHit.0.RumorH1.SmallHit.dies_from_unit_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SmallHit.h1_iff_word_and_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1SmallHit.0.RumorH1.SmallHit.exists_minimal_le_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.SmallHit.unit_next_small_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SmallHit.first_small_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

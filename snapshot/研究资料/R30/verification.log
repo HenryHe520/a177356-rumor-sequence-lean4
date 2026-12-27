@@ -1,0 +1,98 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+Building H1KernelSplit
+Building H1Adjacent
+Building H1RecordChain
+Building H1RecordGain
+Building H1TailResidues
+'RumorH1.KernelSplit.wide_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.mirror_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.k1_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.split_at_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.first_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.edge_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.edge_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.before_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.edge_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.link_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.adjacent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.adjacent_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.chain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.rows_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.all_iff_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.exact_at' depends on axioms: [propext, Quot.sound]
+'RumorH1.RecordChain.monotone_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.monotone_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.often_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.all_iff_often' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.beat_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.mark_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.burst_of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.burst_no_best' does not depend on any axioms
+'RumorH1.RecordGain.all_iff_no_burst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.total_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.lift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.unique_tail' depends on axioms: [propext, Quot.sound]
+'RumorH1.TailResidues.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.no_cofinal_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TailResidues.all_iff_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 45 modules, 38 public theorems audited
+512 seeds x 512 steps, first edges: 181 consecutive pairs: 121
+top 127 plus, minus, units: ([], [320, 342], [1503])
+top 1967 plus, minus, units: ([2592, 4854], [], [2283, 6059])
+top 207 plus, minus, units: ([], [230, 320, 342], [219, 1503])
+top 15455 plus, minus, units: ([], [55328], [15723, 18911, 54223])
+Endpoint parity counterexample: [(2591, 0), (2592, 1), (4853, 1), (4854, 2), (6059, 2)]
+seed 126 64 to 1503 units [127, 1503] records [(320, 1)] all positive increments [(320, 1), (342, 1)]
+seed 207 1 to 1503 units [219, 1503] records [(230, 1)] all positive increments [(230, 1), (320, 1), (342, 1)]
+seed 4926 2464 to 6936 units [4927, 5531] records [(5448, 1), (6936, 2)] all positive increments [(5448, 1), (6936, 2)]
+seed 15455 1 to 55328 units [15723, 18911, 54223] records [(55328, 4)] all positive increments [(55328, 4)]
+seed 17242 8622 to 55328 units [17243, 26523, 54223] records [(24200, 1), (33654, 2), (55328, 4)] all positive increments [(24200, 1), (33654, 2), (55328, 4)]
+PASS adjacent identities, prefix parity, residues and lexical records

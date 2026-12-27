@@ -1,0 +1,24 @@
+horizon 4194304 counts by eligible start, using longest completed prefix {'eligible': 524286, 'dead': 192935, 'first c=1': 3954, 'complete': 49912, 'has spikes': 208, 'length>=2': 16994, 'first c=0': 45811, 'first c=2': 145, 'first c=3': 2, 'open': 331351}
+VV pairs by residue counted with multiplicity [((0, 0), 4), ((0, 6), 1), ((0, 22), 9), ((0, 24), 4), ((0, 30), 15), ((6, 0), 2), ((6, 6), 3), ((6, 8), 1), ((8, 0), 1), ((8, 22), 3), ((8, 30), 1), ((14, 0), 11), ((14, 6), 1), ((14, 8), 5), ((22, 0), 37), ((24, 22), 110), ((24, 24), 1), ((24, 30), 1), ((30, 24), 1)]
+depth 4 {'unknown': 13112, 'visible VV': 126, 'exact upper': 48096, 'certified no spikes': 47974}
+depth 16 {'unknown': 12537, 'visible VV': 155, 'exact upper': 48245, 'certified no spikes': 48115}
+depth 64 {'unknown': 1208, 'visible VV': 157, 'exact upper': 49850, 'certified no spikes': 49693}
+depth 256 {'unknown': 74, 'visible VV': 208, 'exact upper': 49911, 'certified no spikes': 49703}
+depth 4 shift 2 {'eligible prefixes': 2924, 'true mismatch': 469, 'forced mismatch': 307}
+depth 4 shift 3 {'eligible prefixes': 308, 'true mismatch': 110, 'forced mismatch': 100}
+depth 4 shift 4 {'eligible prefixes': 30, 'true mismatch': 13, 'forced mismatch': 6}
+depth 4 shift 5 {'eligible prefixes': 13, 'true mismatch': 2, 'forced mismatch': 2}
+depth 64 shift 2 {'eligible prefixes': 2924, 'true mismatch': 469, 'forced mismatch': 365}
+depth 64 shift 3 {'eligible prefixes': 308, 'true mismatch': 110, 'forced mismatch': 104}
+depth 64 shift 4 {'eligible prefixes': 30, 'true mismatch': 13, 'forced mismatch': 13}
+depth 64 shift 5 {'eligible prefixes': 13, 'true mismatch': 2, 'forced mismatch': 2}
+distinct complete count words 21
+witness 13419 (0, 2) hits [(13420, 1), (21868, 1), (25368, 2), (33654, 2)] end 54223
+witness 207 (0, 3, 0, 0, 0) hits [(208, 1), (220, 1), (230, 2), (320, 2), (342, 2), (1504, 1), (2944, 1), (6060, 1)] end 6619
+witness 17243 (1, 1) hits [(17244, 1), (24200, 2), (26524, 1), (33654, 2)] end 54223
+witness 1647 (2,) hits [(1648, 1), (1760, 2), (1984, 2)] end 2671
+witness 2207 (2, 0) hits [(2208, 1), (2592, 2), (4854, 2), (6060, 1)] end 6619
+witness 127 (2, 0, 0, 0) hits [(128, 1), (320, 2), (342, 2), (1504, 1), (2944, 1), (6060, 1)] end 6619
+witness 19183 (3,) hits [(19184, 1), (19390, 2), (25368, 2), (33654, 2)] end 54223
+witness 219 (3, 0, 0, 0) hits [(220, 1), (230, 2), (320, 2), (342, 2), (1504, 1), (2944, 1), (6060, 1)] end 6619
+PASS arithmetic masks and shift checks, all representative words replayed

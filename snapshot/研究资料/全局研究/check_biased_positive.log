@@ -1,0 +1,9 @@
+kernels, period identities, integer gluing comparisons 1024 54 5040
+carry comparisons 1022 largest finite mean 0.4
+deleted spectrum identities 593 max error 4.440892098500626e-16
+start,last,roots,gap,max repeats 255 336 256 7 6
+start,last,roots,gap,max repeats 1023 1104 1024 7 5
+start,last,roots,gap,max repeats 4095 4176 4096 7 8
+start,last,roots,gap,max repeats 16383 16464 16384 7 9
+start,last,roots,gap,max repeats 65535 65632 65536 7 11
+total verified roots 87296

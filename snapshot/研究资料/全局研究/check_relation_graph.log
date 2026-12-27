@@ -1,0 +1,10 @@
+bound 64 certified 628 remaining [(3, 4)]
+extended certificate 25 64 80 1097692884672 1099511627776
+bound 128 certified 2509 remaining [(3, 4)]
+extended certificate 64 89 62 1971945088 2147483648
+bound 192 certified 5613 remaining [(3, 4)]
+bound 256 certified 9972 remaining [(3, 4)]
+independent forward checks 1358
+depths [(2, 3309), (4, 1), (6, 851), (8, 857), (10, 1567), (12, 1670), (14, 1033), (16, 388), (18, 149), (20, 76), (22, 32), (24, 17), (26, 8), (28, 6), (30, 3), (32, 2), (40, 1), (62, 1), (80, 1)]
+first example at largest C depth: a,b,h,max paths,threshold (55, 64, 40, 937664, 1048576)
+excluded 9972 exceptions [(3, 4)]

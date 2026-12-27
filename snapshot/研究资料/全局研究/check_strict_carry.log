@@ -1,0 +1,8 @@
+signed states checked by enumeration 1680
+different prefix words with carry 3 2187
+t 512 single transfer cases 532 negative sign used 460 cores 8 negative signs in cores 30 m 1122 number of large letters 259 all zero 512
+t 789 single transfer cases 809 negative sign used 775 cores 12 negative signs in cores 54 m 1714 number of large letters 398 all zero 789
+t 1024 single transfer cases 1045 negative sign used 1025 cores 12 negative signs in cores 60 m 1980 number of large letters 417 all zero 1024
+t 2035 single transfer cases 2056 negative sign used 2024 cores 19 negative signs in cores 104 m 3608 number of large letters 706 all zero 2035
+t 4096 single transfer cases 4119 negative sign used 4047 cores 21 negative signs in cores 118 m 5960 number of large letters 784 all zero 4096
+t 8192 single transfer cases 8216 negative sign used 8188 cores 29 negative signs in cores 178 m 10908 number of large letters 1179 all zero 8192

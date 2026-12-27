@@ -1,0 +1,6 @@
+N=  16 states=392 cells=172 max=16 mean=4.12245 deficit=0.93714 refined=0
+N=  64 states=6176 cells=2599 max=64 mean=5.66969 deficit=1.09239 refined=0
+N= 256 states=98432 cells=41480 max=256 mean=7.29824 deficit=1.12928 refined=0
+N=1024 states=1573376 cells=659718 max=1024 mean=8.90056 deficit=1.14889 refined=0
+{'directions': 1600, 'constructed': 357, 'updates': 115}
+OK

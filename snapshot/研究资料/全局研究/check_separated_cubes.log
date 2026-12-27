@@ -1,0 +1,23 @@
+k 1 m 4 n 256 origins 3 first at m 2 distinct nonzero groups 1 extra 1536
+k 1 m 4 n 1024 origins 3 first at m 2 distinct nonzero groups 1 extra 25600
+k 1 m 4 n 4096 origins 3 first at m 2 distinct nonzero groups 1 extra 376832
+k 2 m 64 n 256 origins 9 first at m 4 distinct nonzero groups 3 extra 512
+k 2 m 64 n 1024 origins 9 first at m 4 distinct nonzero groups 3 extra 11264
+k 2 m 64 n 4096 origins 9 first at m 4 distinct nonzero groups 3 extra 192512
+source 10 1 ordinary terminal 32
+k 1 m 32 n 288 origins 3 first at m 2 distinct nonzero groups 1 extra 1152
+k 1 m 32 n 768 origins 3 first at m 2 distinct nonzero groups 1 extra 10752
+k 2 m 32 n 288 origins 9 first at m 4 distinct nonzero groups 3 extra 1152
+k 2 m 32 n 768 origins 9 first at m 4 distinct nonzero groups 3 extra 10752
+k 3 m 32 n 288 origins 27 first at m 8 distinct nonzero groups 7 extra 1152
+k 3 m 32 n 768 origins 27 first at m 8 distinct nonzero groups 7 extra 10752
+source 18 1 ordinary terminal 392
+k 3 m 392 n 1728 origins 27 first at m 8 distinct nonzero groups 7 extra 5184
+k 3 m 392 n 3648 origins 27 first at m 8 distinct nonzero groups 7 extra 25536
+k 4 m 392 n 1728 origins 81 first at m 16 distinct nonzero groups 15 extra 5184
+k 4 m 392 n 3648 origins 81 first at m 16 distinct nonzero groups 15 extra 25536
+k 5 m 392 n 1728 origins 243 first at m 32 distinct nonzero groups 31 extra 5184
+k 5 m 392 n 3648 origins 243 first at m 32 distinct nonzero groups 31 extra 25536
+k 6 m 392 n 1728 origins 729 first at m 64 distinct nonzero groups 63 extra 5184
+k 6 m 392 n 3648 origins 729 first at m 64 distinct nonzero groups 63 extra 25536
+ordinary individual steps 5562276

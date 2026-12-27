@@ -1,0 +1,4 @@
+primitive pairs up to 500: 0 previously out, 1 pass, 2 X, 3 Y, 4 both
+{0: 45472, 1: 19248, 2: 3408, 3: 4679, 4: 3308} division checks 30643
+{'trees': 231450, 'leaves': 476928, 'branches on paths': 645692, 'flag decoding': 355200}
+all checks passed

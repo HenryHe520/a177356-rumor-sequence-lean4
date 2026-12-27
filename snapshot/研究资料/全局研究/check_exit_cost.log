@@ -1,0 +1,21 @@
+reduced directions 648 by v2 {0: 210, 1: 107, 2: 114, 3: 109, 4: 108}
+starts, exact deviation and final remainder 2592
+finite differences 720
+direction 13 29 N 1048576 total 36158 i 3
+r, occupied 6-bit words, min, max (separate starts)
+0 4 113 14356
+6 64 365 776
+12 64 553 584
+17 64 509 610
+21 64 524 633
+27 64 515 621
+40 64 522 616
+direction 19 30 N 1048576 total 34952 i 1
+r, occupied 6-bit words, min, max (separate starts)
+0 3 4163 18034
+6 64 370 837
+12 64 535 555
+17 64 494 601
+21 64 492 622
+27 64 502 603
+40 64 489 609

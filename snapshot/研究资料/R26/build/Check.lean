@@ -1,0 +1,12 @@
+import H1Core
+#check Nat.pow_dvd_pow
+#check Nat.dvd_sub
+#check Nat.le_of_dvd
+#check Nat.dvd_add_iff_right
+#check Nat.mod_eq_zero_of_dvd
+#check Nat.add_mod
+#check Nat.mul_lt_mul_left
+#check Nat.lt_of_mul_lt_mul_left
+#check Nat.mod_eq_of_lt
+#check Nat.dvd_of_mod_eq_zero
+#check Nat.add_mod_right

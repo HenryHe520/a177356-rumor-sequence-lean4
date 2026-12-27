@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R26/build/Check.lean
+Nat.pow_dvd_pow {m n : Nat} (a : Nat) (h : m ≤ n) : a ^ m ∣ a ^ n
+Nat.dvd_sub {k m n : Nat} (h₁ : k ∣ m) (h₂ : k ∣ n) : k ∣ m - n
+Nat.le_of_dvd {m n : Nat} (h : 0 < n) : m ∣ n → m ≤ n
+Nat.dvd_add_iff_right {k m n : Nat} (h : k ∣ m) : k ∣ n ↔ k ∣ m + n
+Nat.mod_eq_zero_of_dvd {m n : Nat} (H : m ∣ n) : n % m = 0
+Nat.add_mod (a b n : Nat) : (a + b) % n = (a % n + b % n) % n
+Nat.mul_lt_mul_left {a b c : Nat} (a0 : 0 < a) : a * b < a * c ↔ b < c
+Nat.lt_of_mul_lt_mul_left {a b c : Nat} (h : a * b < a * c) : b < c
+Nat.mod_eq_of_lt {a b : Nat} (h : a < b) : a % b = a
+Nat.dvd_of_mod_eq_zero {m n : Nat} (H : n % m = 0) : m ∣ n
+Nat.add_mod_right (x z : Nat) : (x + z) % z = x % z

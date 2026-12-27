@@ -1,0 +1,14 @@
+fixed integer tail checks 65192
+bits 1 words 2 nonzero frequency checks 3
+bits 2 words 6 nonzero frequency checks 9
+bits 3 words 18 nonzero frequency checks 21
+bits 4 words 54 nonzero frequency checks 45
+bits 5 words 162 nonzero frequency checks 93
+bits 6 words 486 nonzero frequency checks 189
+bits 7 words 1458 nonzero frequency checks 381
+bits 8 words 4374 nonzero frequency checks 765
+bits 9 words 13122 nonzero frequency checks 1533
+bits 10 words 39366 nonzero frequency checks 3069
+bits 11 words 118098 nonzero frequency checks 6141
+bits 12 words 354294 nonzero frequency checks 12285
+total 531440 24534

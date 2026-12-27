@@ -1,0 +1,31 @@
+h even_zero/num_even max_g 1 0 1 1
+h even_zero/num_even max_g 2 0 2 1
+h even_zero/num_even max_g 3 1 4 2
+h even_zero/num_even max_g 4 2 8 2
+h even_zero/num_even max_g 5 5 16 3
+h even_zero/num_even max_g 6 10 32 3
+h even_zero/num_even max_g 7 20 64 3
+h even_zero/num_even max_g 8 40 128 3
+h even_zero/num_even max_g 9 81 256 31/8
+h even_zero/num_even max_g 10 162 512 31/8
+h even_zero/num_even max_g 11 325 1024 87/16
+h even_zero/num_even max_g 12 650 2048 87/16
+N h starts exceptions no_first 32 4 1392 92 20
+new pairs per start, weighted by starts 0.4367816091954023 formal unweighted 0.5
+C_2 through C_5 weighted by starts 2.8620689655172415 9.172413793103448 32.03448275862069 118.41379310344827
+N h starts exceptions no_first 128 7 23616 496 84
+new pairs per start, weighted by starts 0.46680216802168023 formal unweighted 0.5
+C_2 through C_5 weighted by starts 4.393631436314363 23.38617886178862 148.7289972899729 1115.5528455284552
+N h starts exceptions no_first 256 9 95872 1117 170
+new pairs per start, weighted by starts 0.46799899866488653 formal unweighted 0.49462890625
+C_2 through C_5 weighted by starts 5.404914886515354 35.559141355140184 279.5916221628838 2564.283023197597
+N h starts exceptions no_first 512 10 387840 2332 337
+new pairs per start, weighted by starts 0.48840243399339933 formal unweighted 0.5
+C_2 through C_5 weighted by starts 5.948385932343235 43.023050742574256 368.4596483085809 3624.21364480198
+N h starts exceptions no_first 1024 13 1559040 5162 676
+new pairs per start, weighted by starts 0.48439039408866996 formal unweighted 0.4871673583984375
+C_2 through C_5 weighted by starts 7.432164665435139 71.31751462438423 852.986297978243 12316.419623614533
+N h starts exceptions no_first 2048 14 6261760 10647 1351
+new pairs per start, weighted by starts 0.49547379650449713 formal unweighted 0.5015792846679688
+C_2 through C_5 weighted by starts 7.968900436937858 82.98682223528209 1088.6114750485488 17415.82977629293
+all starts 8329520

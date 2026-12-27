@@ -1,0 +1,30 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Core.lean
+'RumorH1.tail_eq' does not depend on any axioms
+'RumorH1.restart' depends on axioms: [propext, Quot.sound]
+'RumorH1.zero_stays' depends on axioms: [propext]
+'RumorH1.run_zero' depends on axioms: [propext]
+'RumorH1.zero_at_of_dies_of_le' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_of_merge' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_of_merge_zero' does not depend on any axioms
+'RumorH1.dies_of_predecessor' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_odd_even_seed' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_odd_odd_seed' depends on axioms: [propext, Quot.sound]
+'RumorH1.run_one' does not depend on any axioms
+'RumorH1.run_two' does not depend on any axioms
+'RumorH1.add_mod_eq_of_lt' depends on axioms: [propext]
+'RumorH1.two_mul_mod_succ' depends on axioms: [propext, Quot.sound]
+'RumorH1.two_mul_pred_mod' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_odd_layer' depends on axioms: [propext, Quot.sound]
+'RumorH1.boundaryPartner_step1' depends on axioms: [propext, Quot.sound]
+'RumorH1.boundaryPartner_lt' depends on axioms: [propext, Quot.sound]
+'RumorH1.boundary_self_two' depends on axioms: [propext, Quot.sound]
+'RumorH1.boundaryPartner_two' depends on axioms: [propext, Quot.sound]
+'RumorH1.boundary_merge_two' depends on axioms: [propext, Quot.sound]
+'RumorH1.dies_even_of_prev' depends on axioms: [propext, Quot.sound]
+'RumorH1.h1_of_base_and_merge' depends on axioms: [propext, Quot.sound]
+'RumorH1.Aset_eq_Eset_iff_MLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.run_eq_prev_of_mod' depends on axioms: [propext, Quot.sound]
+'RumorH1.deadBy_odd' depends on axioms: [propext, Quot.sound]
+'RumorH1.deadBy_even' depends on axioms: [propext, Quot.sound]
+'RumorH1.deadBy_even_image_sets' depends on axioms: [propext, Classical.choice, Quot.sound]

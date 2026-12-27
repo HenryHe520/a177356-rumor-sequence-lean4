@@ -1,0 +1,437 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25.4mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{booktabs,array,enumitem,xcolor,fancyhdr,titlesec}
+\definecolor{navy}{HTML}{1B4378}
+\definecolor{muted}{HTML}{444B55}
+\definecolor{rulegray}{HTML}{BDC9D4}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,bookmarksnumbered=true,pdfauthor={Henry He},pdftitle={First zeros of binary rumor sequences through initial layer 274,877,906,925}]{hyperref}
+\usepackage{bookmark}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape\color{muted}First zeros of binary rumor sequences}
+\fancyhead[R]{\footnotesize\scshape\color{muted}Henry He}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{rulegray}\hrule height \headrulewidth width \headwidth \vskip-\headrulewidth}}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{6pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{4pt plus 1pt}
+\setlist{leftmargin=1.7em,topsep=4pt,itemsep=2.5pt,parsep=0pt}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\raggedbottom
+\newtheorem{prop}{Proposition}[section]
+\newtheorem{lem}[prop]{Lemma}
+\theoremstyle{definition}
+\newtheorem{result}[prop]{Computational result}
+\newcommand{\file}[1]{{\small\nolinkurl{#1}}}
+\newcommand{\DT}{\mathcal D}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries First zeros of binary rumor sequences\\[3pt]
+through initial layer 274,877,906,925\par}
+\vspace{10pt}
+{\large Henry He\par}
+\vspace{3pt}
+{\small Beijing Institute of Technology\enspace$\cdot$\enspace
+\href{https://orcid.org/0009-0002-4021-070X}{ORCID 0009-0002-4021-070X}\enspace$\cdot$\enspace Preprint v1\enspace$\cdot$\enspace\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+\end{center}
+\begin{abstract}
+For the binary running-modulus recursion $z_m=2z_{m-1}\bmod m$, we compute
+the maximum absolute first-zero layer over all integer starts
+$1\le r\le t\le 274\,877\,906\,925$. It is $2\,071\,605\,984\,630$.
+Every earlier first zero in this family occurs by layer $969\,355\,365\,422$.
+The calculation propagates sets of distances to a reflected pair of boundaries.
+A product of two small sets of weighted binary sums initializes the propagation.
+Once all distances agree, one ordinary trajectory determines the last surviving
+direction. We give an attaining unit start, a table for 125 consecutive terms of
+OEIS A177356 and four further terms that share a later first zero.
+The conclusion is finite. The universal termination conjecture remains open.
+\end{abstract}
+
+\section{A maximum over all starts}
+Dearden and Metzger~\cite{dm} study recursions in which the modulus grows by one
+at each step. In the binary case, fix integers $t\ge1$ and $1\le r\le t$ and set
+\begin{equation}\label{eq:rec}
+ z_t=r,\qquad z_m=2z_{m-1}\bmod m,\qquad 0\le z_m<m\quad(m>t).
+\end{equation}
+Write $D(t,r)=\min\{m>t:z_m=0\}$, taking the minimum of the empty set to be
+infinite. The waiting time $a(t)=D(t,1)-t$ is the unit-start sequence
+A177356~\cite{oeis}. For example, $(t,r)=(15,1)$ gives
+$1,2,4,8,16,12,3,6,12,0$, so $D(15,1)=24$ and $a(15)=9$.
+The distinction between a layer and a waiting time matters when starts vary.
+
+Put $P=2^{38}$ and define
+\[
+ T=P-20=274\,877\,906\,924,\quad V=969\,355\,365\,422,\quad Z=2\,071\,605\,984\,630.
+\]
+\begin{result}\label{res:main}
+For the entire triangular set of starts $1\le r\le t\le T+1$,
+\[
+ \max_{1\le r\le t\le T+1}D(t,r)=Z,\qquad
+ D(t,r)\in[2,V]\cup\{Z\}.
+\]
+The start $(T-33,1)$ attains the maximum. In particular,
+$a(274\,877\,906\,891)=1\,796\,728\,077\,739$.
+\end{result}
+
+It suffices to process the single layer $T$. Each earlier start still positive
+at $T$ has a legal value there. Conversely, every $r$ at $T$ is included in the
+family. Since $T+1$ is odd, doubling modulo $T+1$ permutes $1,\ldots,T$.
+The extra start $r=T+1$ at that layer and the already represented value
+$T/2$ both map to $T$ at layer $T+2$.
+
+This reduction leaves more than $274$ billion starts on one row.
+The useful symmetry exchanges a state and its reflection about the center
+of the row. The two images can experience different first zeros. We retain
+only their common distance during the large set calculation, then use the
+ordinary recurrence to resolve the ambiguity.
+
+The proof of the computational result uses two numerical inputs. Section~\ref{sec:sets}
+gives the evolution of one complete set of folded states. Section~\ref{sec:witness}
+traces one ordinary trajectory past synchronization. We separate the deductions
+from these inputs so that the scope of each computation can be checked.
+
+\clearpage
+\section{A quotient by reflection}\label{sec:fold}
+We use the reflection underlying the folding reduction of~\cite{he}.
+An auxiliary positive representative at layer $m$ lies in $[1,m+1]$ and obeys
+\begin{equation}\label{eq:rep}
+ 2v_{m-1}=v_m+m b_m,\qquad b_m\in\{0,1\}.
+\end{equation}
+For ordinary residues we can follow~\eqref{eq:rec} until the first zero. At equality
+$2v_{m-1}=m$ we can continue with $v_m=m$. The ordinary zero remains absorbing.
+The auxiliary recurrence admits both $1$ and $m+1$ when $2v_{m-1}=m+1$.
+
+\begin{lem}\label{lem:fold}
+Writing $d_m=\min(v_m,m+2-v_m)$ gives the deterministic update
+\begin{equation}\label{eq:fold}
+ d_m=\min(2d_{m-1},\,m+2-2d_{m-1}).
+\end{equation}
+For $m>T$, any positive ordinary state arising from layer $T$ has one of the
+two values $d_m$ and $m+2-d_m$ associated to its folded trajectory.
+\end{lem}
+\begin{proof}
+Replacing every $v_i$ by $i+2-v_i$ replaces each bit $b_i$ by $1-b_i$ in
+\eqref{eq:rep}. We can thus take the preceding representative to be
+$d_{m-1}\le (m+1)/2$. If $2d_{m-1}\le m$, the positive output is
+$2d_{m-1}$. In the remaining case both outputs fold to 1.
+A positive ordinary state has had no earlier zero, so its ordinary history
+itself supplies the required positive representatives.
+\end{proof}
+
+Let $\DT_m$ denote the image at $m$ of the full initial set
+$\DT_T=\{1,\ldots,(T+2)/2\}$ under~\eqref{eq:fold}.
+All initial distances occur for legal ordinary starts, even though continued
+distances may later come from absorbed starts. To compute $\DT_N$ at
+$N=P+16=T+36$, put $W(X)=\sum_{j\ge0}j2^jX_j$ for binary digits $X_j$
+indexed from the least significant digit.
+
+\begin{prop}\label{prop:init}
+The set $\DT_N$ consists exactly of the integers $1\le d\le 2^{37}+9$ with
+\begin{equation}\label{eq:prod}
+ d\equiv 2^{16}W(A)-\bigl(16B-W(B)\bigr)\pmod {2^{36}},
+ \qquad 0\le A<2^{20},\quad 0\le B<2^{16}
+\end{equation}
+for some $A,B$. Its cardinality is $3\,149\,824\,064$.
+\end{prop}
+\begin{proof}
+For a proposed endpoint $v_N=d$, encode the last 36 bits by
+$X=\sum_{j=0}^{35}2^jb_{N-j}$. Repeated substitution gives
+$2^{36}v_T=d+NX-W(X)$. Reflection permits either endpoint orientation.
+If a trajectory ends at $N+2-d$, reflect its entire history. In particular
+this divisibility condition is necessary for every reachable distance.
+Conversely, divisibility by $2^{36}$ implies the divisibilities for each
+shorter reverse prefix by reduction modulo $2^j$. Every integral predecessor
+$(v_i+i b_i)/2$ is in $[1,i]$ since the numerator lies in $[1,2i+1]$.
+Thus $v_T$ folds into $\DT_T$. Substituting $X=2^{16}A+B$ and
+$N\equiv16\pmod{2^{36}}$ yields~\eqref{eq:prod}.
+
+The sets of $W(A)\bmod 2^{20}$ and $16B-W(B)$ have respective sizes
+$78\,856$ and $19\,972$, by the subset-sum calculation below. The first consists
+of even values and the second is contained in $[0,2^{17}-18]$. Hence
+distinct pairs give distinct classes, because the first terms differ
+by multiples of $2^{17}$ on the residue circle. More explicitly, if two
+classes coincide, the two subtracted terms must agree modulo $2^{17}$
+and hence agree as integers. The two residues of $W(A)$ must then agree
+modulo $2^{20}$. The smallest possible nonzero class representative is
+at least $2^{17}-(2^{17}-18)=18$. The interval ends at $2\cdot2^{36}+9$ and
+excludes zero, so every class, including zero, has two lifts. This gives
+$2\cdot78\,856\cdot19\,972$ values.
+\end{proof}
+
+\clearpage
+\section{Propagation of the complete folded set}\label{sec:sets}
+The two support sizes in Proposition~\ref{prop:init} are easy to recompute.
+Starting with $A_0=B_0=\{0\}$, use the following unions, reducing the first
+line modulo $2^{20}$ after each addition.
+\[
+ \begin{aligned}
+ A_{i+1}&=A_i\cup(A_i+i2^i) &&(0\le i<20),\\
+ B_{j+1}&=B_j\cup(B_j+(16-j)2^j) &&(0\le j<16).
+ \end{aligned}
+\]
+Each union introduces one independent bit. The sets $A_{20}$ and $B_{16}$
+are enough to stream the initial distances directly to the first checkpoint.
+
+\subsection{Exact storage and updates}
+At an even layer $2n>T$, $d_{2n}$ is even. Put $y=d_{2n}/2$. Applying
+\eqref{eq:fold} twice yields
+\begin{equation}\label{eq:pair}
+ u=\min(4y,\,2n+3-4y),\qquad y'=\min(u,\,n+2-u).
+\end{equation}
+For a checkpoint jump, take every integer $y$ in the source set, repeat
+\eqref{eq:pair} with successive $n$ until the destination, and retain each
+distinct result once. Equality of two states persists, so delaying
+deduplication until the checkpoint preserves the exact image.
+
+For the dense phase, let $s$ be the even destination layer. The same
+backward identity over the last 24 steps gives the necessary condition
+$2y+sX-W(X)\equiv0\pmod{2^{24}}$. Compute the allowed values of
+$y\bmod 2^{23}$ as the subset sums of $-(s-j)2^j/2$ for $0\le j<24$,
+modulo $2^{23}$. These are integral since $s$ is even. Rank the allowed
+residues from zero. If their count is $L$, use the bit at position
+\[
+ L\lfloor y/2^{23}\rfloor+\operatorname{rank}(y\bmod 2^{23}).
+\]
+This index is injective. Bits are set only by propagated states, and
+a missing rank triggers a failure. At $R=T+82\,844$ the program switches
+to a list, with exact integer comparisons and linear probing for collisions.
+The 64-bit unsigned arithmetic in~\eqref{eq:pair} has ample range,
+since $y\le(n+1)/2$ throughout and the largest checkpoint is below $2^{40}$.
+Only the hash address calculation deliberately uses unsigned wraparound.
+
+\subsection{Checkpoint counts}
+The recorded run in \file{fold_lift38.log} used $8\,083\,147\,592\,071$ applications
+of~\eqref{eq:pair} on the main forward pass. The table lists selected cardinalities.
+\begin{center}
+\small
+\begin{tabular}{@{}rr@{\hspace{3em}}rr@{}}
+\toprule
+Layer $m$ & $|\DT_m|$ & Layer $m$ & $|\DT_m|$\\
+\midrule
+274,877,906,960 & 3,149,824,064 & 577,364,048,638 & 4\\
+274,877,989,768 & 6,628,923 & 608,231,808,384 & 4\\
+311,022,909,472 & 18 & 619,986,226,720 & 4\\
+353,617,531,486 & 9 & 758,029,554,638 & 2\\
+429,207,571,064 & 7 & 951,290,213,722 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+Bisection of the last interval locates the first singleton at
+$S=896\,633\,800\,664$. At $S-2$ the two $y$ values are $204\,815\,374\,884$
+and $92\,736\,149\,801$. Their odd-layer distances are $77\,372\,301\,129$
+and $370\,944\,599\,204$. Their sum is $(S+2)/2$, so at $S$ both distances
+equal $154\,744\,602\,258$. Distinct values at $S-1$ preclude any earlier
+singleton. For Result~\ref{res:main}, even the later singleton at
+$951\,290\,213\,722<V$ suffices.
+
+\clearpage
+\section{Recovering the last direction}\label{sec:witness}
+The folded set can conceal two distinct positive residues. For example,
+the two ordinary states recorded at $S$ are $154\,744\,602\,258$ and
+$741\,889\,198\,408$. Their sum is $S+2$. The unit starts at $T-39$ and
+$T-40$ attain these two states respectively, according to
+\file{through_V3_38_image.tsv}. To identify the maximal first zero,
+a single carefully chosen trajectory suffices.
+
+\subsection{An ordinary witness}
+Let $M=353\,617\,531\,486$. At layer $T$ the start $(T-33,1)$ has value
+$2^{33}$, since all 33 doublings are below the corresponding moduli.
+Ordinary iteration to $M$ gives $z_M=2$ in
+\file{ordinary_extra38_353617531486.tsv}. The signed calculation in
+\file{unit38_353617531486.tsv} gives the same value. Absorption rules out
+an earlier zero.
+
+From $(M,2)$ the scalar record \file{canonical_after_M.tsv} has the following
+visits to $2$ or $0$ at even layers strictly after $M$, stopping at the first zero.
+\[
+ \begin{array}{c|rrrr}
+ m &608\,231\,808\,384&619\,986\,226\,720&969\,355\,365\,422&2\,071\,605\,984\,630\\
+ \hline
+ z_m &2&2&2&0
+ \end{array}
+\]
+To reproduce the scalar pass, store $z_{2n}=2x$, compute
+$u=4x\bmod(2n+1)$ and replace $x$ by $u\bmod(n+1)$. Each reduction
+requires at most one subtraction. A positive ordinary state cannot reach
+zero at an odd modulus, since doubling is invertible there. In the file the
+flag \texttt{Z} identifies absorption and takes precedence over the stored
+restart value 2. The run stops at that flag.
+
+\begin{proof}[Deduction of Result~\ref{res:main}]
+Since $\DT_m$ is a singleton from $S$ onward, the witness at $V$ forces
+$\DT_V=\{2\}$. Every start still positive at $V$ must therefore have state
+$2$ or $V$, by Lemma~\ref{lem:fold}. Its ordinary state is strictly less than
+$V$, so it equals $2$. All survivors now follow the witness until absorption
+at $Z$. The start $(T-33,1)$ realizes the upper bound. The reduction of
+Section~1 extends the conclusion to all rows through $T+1$.
+\end{proof}
+
+\subsection{Orientation checks}
+An auxiliary signed implementation uses $w_i=2v_i-i-2$. With the choice
+$v_i=1$ at the ambiguity in~\eqref{eq:rep}, it obeys
+\[
+ w_i=2w_{i-1}+
+ \begin{cases}
+ i,& w_{i-1}<0,\\
+ -i,& w_{i-1}\ge0 .
+ \end{cases}
+\]
+Away from $w=0$ this update commutes with reversing signs. The program
+replays intervals between stored absolute values using a positive starting
+sign, checks for internal centers and boundary events, and composes the signs
+at the cuts. The 404 signed endpoints agree with the corresponding entries of
+the 804-row scalar record. At a first zero the positive representative equals
+the layer number.
+
+In a separate check of the two directions, the last two ordinary transitions
+from layer $V-2$ are
+\[
+ 727\,016\,524\,066\longmapsto V/2\longmapsto0,\qquad
+ 242\,338\,841\,356\longmapsto V/2+1\longmapsto2.
+\]
+The signed replay in \file{verified_signed38.tsv} checks 49 branches across
+11 intervals. It shares the cut locations and starting lists with the
+ordinary-image computation. The upper bound above needs only the complete
+folded run and the ordinary witness.
+
+\clearpage
+\section{Values of the unit-start sequence}
+\subsection{A consecutive block}
+For offsets $0\le j\le124$ the table \file{through_V3_38_units.tsv} records
+$n=T-j$, the ordinary states at $T$, $M$ and $V$, and $D(n,1)$ and $a(n)$.
+The counts grouped by absolute first-zero layer are as follows.
+\begin{center}
+\begin{tabular}{@{}rr@{\hspace{3em}}rr@{}}
+\toprule
+$D(n,1)$ & Count & $D(n,1)$ & Count\\
+\midrule
+274,877,906,944 & 1 & 345,064,814,766 & 4\\
+275,682,647,494 & 1 & 353,617,531,486 & 25\\
+280,240,980,422 & 6 & 395,822,775,832 & 1\\
+290,894,474,134 & 1 & 488,142,059,966 & 6\\
+301,338,787,672 & 7 & 969,355,365,422 & 45\\
+321,524,705,024 & 8 & 2,071,605,984,630 & 20\\
+\bottomrule
+\end{tabular}
+\end{center}
+The counts sum to 125. All 20 starts in the final group have $z_M=2$.
+The largest waiting time in this block is
+$a(274\,877\,906\,801)=1\,796\,728\,077\,829$.
+For a direct replication using ordinary integers, advance each unit start
+to $T$ separately, then use the even-layer update of Section~\ref{sec:witness}
+once the stored residue is even. Specifically, first apply~\eqref{eq:rec} twice
+from $T$, since the initial state at $T$ can be odd. Record the first
+absorption, checking those first two steps as well. Equal positive states at
+the same layer may share the rest of their computation.
+
+\subsection{Four larger starts}
+The absorption at $Z$ ends the witness trajectory. A separate trajectory
+starts at $(Z,2)$. It passes through state 2 at three later layers
+\[
+ H=8\,222\,637\,803\,616,\quad J=9\,242\,825\,947\,646,\quad
+ K=19\,150\,097\,643\,616
+\]
+and first reaches zero at $Q=19\,464\,741\,184\,734$. For each of
+$L=Z,H,J,K$, the unit start at $L-1$ reaches $2$ at $L$. Thus these four
+terms share the indicated absolute first zero.
+\begin{center}
+\begin{tabular}{@{}crr@{}}
+\toprule
+Layer $L$ & $n=L-1$ & $a(n)=Q-n$\\
+\midrule
+$Z$ & 2,071,605,984,629 & 17,393,135,200,105\\
+$H$ & 8,222,637,803,615 & 11,242,103,381,119\\
+$J$ & 9,242,825,947,645 & 10,221,915,237,089\\
+$K$ & 19,150,097,643,615 & 314,643,541,119\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The independent absorbing implementation in \file{ordinary_Q37.c}
+replays each signed segment $[a,b]$ from the predicted starting value $x$
+and also from $a+2-x$. The file \file{absolute_ordinary_Q37.tsv} contains
+4,053 pairs, totaling $34\,786\,270\,400\,208$ single steps. Each row stores
+$(a,x,b,z_b,z_{b-2})$. Every $z_{b-2}$ is positive. Reapplying~\eqref{eq:rec}
+twice gives the recorded endpoint in every row. The complementary side
+reaches zero at $H,J,K$, with a fresh start at each cut. The side from
+$(Z,2)$ is continuous and positive up to its final transition at $Q$.
+For example, in the unique absorbing segment on this side the stored
+value at $Q-2$ is $14\,598\,555\,888\,550$. The next residue equals
+$9\,732\,370\,592\,367=Q/2$, giving the asserted zero at $Q$.
+
+These computations establish four isolated values outside the triangle.
+They give no coverage of all intervening initial layers.
+
+\clearpage
+\section{Reproduction and scope}
+The accompanying \file{snapshot/} was prepared for the project
+repository~\cite{repo}. Locate the data directory by its file
+\file{fold_lift38.log}. Identifiers G043, G041, G066 and G032 in the archived
+catalogue refer respectively to the maximum, the unit table, early directions
+and the later continuation.
+
+\subsection{Short checks}
+Run {\small\verb|python check_finite.py PATH|} with standard Python 3.9 or later,
+where \file{PATH} is the data directory or its unique enclosing snapshot.
+Keep assertions enabled. The script reads only existing files. It recomputes
+the two subset-sum supports, checks the source and destination counts and
+work totals of the folded pass, and verifies the last two steps at
+synchronization. It also checks the 125 unit entries against the recorded
+$M$-layer states, the orientation records at their common cuts, and the
+final two steps in each of the 8,106 ordinary segments.
+
+These tests detect many transcription and consistency errors. A positive
+endpoint in the absorbing computation rules out an earlier zero on that
+segment provided the segment was correctly advanced. Endpoint comparisons
+alone cannot establish that the interior transitions were performed correctly.
+
+\subsection{Full computation}
+The following replication paths use the archived source in an isolated
+working copy. The original drivers target 64-bit Windows, Python with
+NumPy, and a Clang-compatible \file{leanc} from Lean 4.33.1. The compiler
+path can be set with \file{LEANC}. Keep the archive unchanged. In a separate
+run directory omit the stop flag \file{pause_replay.flag} and pre-existing
+output or resume files for the pass being repeated.
+\begin{enumerate}\raggedright
+\item Run {\small\verb|python check_lifted_layer.py --check|} to compare the packed
+representation against direct sets on small layers. The recorded tests
+cover 352 comparisons. Running the same driver with no options uses
+$(k,\ell,b,h)=(20,16,2,24)$, with $b$ the number of lifts and $h$ the
+packing depth. Its C kernels are \file{fold_packed.c}, \file{fold_chunks.c}
+and \file{fold_batches.c}. The final cross-check reads \file{absolute_center37.tsv}.
+\item For the witness at $M$, run \file{extra_units38.py}. Keep the input
+\file{canonical_continuation.tsv} for the next command.\\
+{\small\verb|python canonical_after_M.py --stop 2071605984630|}\\
+The scalar run and signed checks are
+compared in \file{check_orientation_cuts37.py}.
+\item To regenerate the signed intervals, \file{replay_signs37.py} accepts
+\file{--start} and \file{--end} for the pairs $(M,Z),(Z,H),(H,J),(J,Q)$.
+With the latter three interval files present, run \file{ordinary_Q37.py}
+in a fresh copy without a previous \file{absolute_ordinary_Q37.tsv}.
+\end{enumerate}
+
+\noindent\textbf{Evidence and assistance.}
+The large computations are reported from the project records. The short
+checks are separate from a full replay. These numerical claims are outside
+the Lean verification in~\cite{he}. OpenAI language models assisted with
+mathematical exploration, programming, checking stored data and drafting
+this paper under human direction.
+
+\begingroup\small
+\begin{thebibliography}{4}\setlength{\itemsep}{2pt}
+\bibitem{dm} B. Dearden and J. Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Dearden/dearden3.pdf}{Running modulus recursions},
+\emph{J. Integer Seq.} \textbf{13} (2010), Article 10.1.6.
+\bibitem{he} H. He, \emph{Strict half-entropy and sparse reachability for the binary rumor sequence (OEIS A177356)}, preprint, \href{https://doi.org/10.5281/zenodo.25295580}{doi:10.5281/zenodo.25295580}.
+\bibitem{oeis} J. Metzger, \href{https://oeis.org/A177356}{A177356}, \emph{The On-Line Encyclopedia of Integer Sequences}.
+\bibitem{repo} H. He, Companion repository, \url{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}.
+\end{thebibliography}
+\endgroup
+\end{document}

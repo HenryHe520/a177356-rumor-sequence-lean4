@@ -1,0 +1,39 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1PairDebt
+Building H1TailLift
+Building H1CommonTail
+'PairDebt.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.restart' depends on axioms: [propext, Quot.sound]
+'PairDebt.signed_pair' depends on axioms: [propext, Quot.sound]
+'PairDebt.preserve' depends on axioms: [propext, Quot.sound]
+'PairDebt.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.two_bit_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.compose' does not depend on any axioms
+'PairDebt.join_at' does not depend on any axioms
+'PairDebt.transfer' does not depend on any axioms
+'PairDebt.odd_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.offset' depends on axioms: [propext, Quot.sound]
+'PairDebt.translate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.shifted_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3 modules, 20 public theorems audited
+library: 128 odd suffixes, two distinct prefixes each, max M=501696, steps 368866
+four two-bit templates and both smaller seeds at each extended hit PASS
+8-step test with exact replay and nearby states 3840
+online positive shift U b B y T M x c q 508727 65 508792 256384 11345 11648 5866 129 1942
+translation iff checks 1104354 matches 1944
+two-one family t 3 suffix 8 U bits 11
+two-one family t 5 suffix 32 U bits 37
+two-one family t 7 suffix 128 U bits 135
+two-one family t 9 suffix 512 U bits 521
+two-one family t 11 suffix 2048 U bits 2059
+two-one family t 13 suffix 8192 U bits 8205
+two-one family t 15 suffix 32768 U bits 32783
+live merge U=25 -> T=23 verified at layer 64, remainder 10
+PASS

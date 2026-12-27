@@ -1,0 +1,23 @@
+conditional martingale, common variance and exact coefficient checks 1316
+descendant groups and aggregate checks 4064 39488
+Q,g,y,J 20 1 1 19 min mean max across T mod 16, ratio squared 0.7020264 0.9297104 1.0 1.0
+Q,g,y,J 20 1 1 12 min mean max across T mod 16, ratio squared 0.3984375 0.4530449 0.5456238 0.4225
+Q,g,y,J 20 1 1 8 min mean max across T mod 16, ratio squared 0.0922852 0.2470665 0.4082031 0.2025
+Q,g,y,J 20 1 1 6 min mean max across T mod 16, ratio squared 0.0 0.1363182 0.2975769 0.1225
+Q,g,y,J 20 1 1 4 min mean max across T mod 16, ratio squared 0.0 0.0687141 0.1850281 0.0625
+Q,g,y,J 20 1 1 2 min mean max across T mod 16, ratio squared 0.0 0.032999 0.1850281 0.0225
+Q,g,y,J 20 1 1 1 min mean max across T mod 16, ratio squared 0.0 0.0320301 0.1850281 0.01
+Q,g,y,J 20 3 5 17 min mean max across T mod 16, ratio squared 0.7020264 0.9297104 1.0 1.0
+Q,g,y,J 20 3 5 12 min mean max across T mod 16, ratio squared 0.4246826 0.5787392 0.7305298 0.5625
+Q,g,y,J 20 3 5 8 min mean max across T mod 16, ratio squared 0.1970215 0.3515396 0.4482422 0.3025
+Q,g,y,J 20 3 5 6 min mean max across T mod 16, ratio squared 0.0780029 0.2405853 0.4082031 0.2025
+Q,g,y,J 20 3 5 4 min mean max across T mod 16, ratio squared 0.0 0.1347656 0.2958069 0.1225
+Q,g,y,J 20 3 5 2 min mean max across T mod 16, ratio squared 0.0 0.0951786 0.2441406 0.0625
+Q,g,y,J 20 3 5 1 min mean max across T mod 16, ratio squared 0.0 0.0661221 0.2441406 0.04
+Q,g,y,J 20 6 1 14 min mean max across T mod 16, ratio squared 0.7020264 0.9296665 1.0 1.0
+Q,g,y,J 20 6 1 12 min mean max across T mod 16, ratio squared 0.524353 0.7925053 1.0 0.81
+Q,g,y,J 20 6 1 8 min mean max across T mod 16, ratio squared 0.3222656 0.5063572 0.7306213 0.49
+Q,g,y,J 20 6 1 6 min mean max across T mod 16, ratio squared 0.2762451 0.3924923 0.544281 0.36
+Q,g,y,J 20 6 1 4 min mean max across T mod 16, ratio squared 0.0999756 0.2915173 0.4445801 0.25
+Q,g,y,J 20 6 1 2 min mean max across T mod 16, ratio squared 0.0600586 0.2134056 0.3671875 0.16
+Q,g,y,J 20 6 1 1 min mean max across T mod 16, ratio squared 0.0 0.1569786 0.3515625 0.1225

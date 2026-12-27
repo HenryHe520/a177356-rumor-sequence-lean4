@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Quarter.lean | 历史存档/归档包/A177356_H1_density.zip!/H1Quarter.lean | 历史存档/归档包/H1_331_Lean.zip!/H1Quarter.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Quarter.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1Quarter.lean
+'RumorH1.Quarter.ord_nd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Quarter.valid_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Quarter.0.RumorH1.Quarter.linear_pow' depends on axioms: [propext, Quot.sound]
+'RumorH1.Quarter.block_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.Quarter.cost_energy' depends on axioms: [propext, Quot.sound]
+'_private.H1Quarter.0.RumorH1.Quarter.odd_term' depends on axioms: [propext, Quot.sound]
+'_private.H1Quarter.0.RumorH1.Quarter.even_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Quarter.energy_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Quarter.energy_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Quarter.cost_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Quarter.support_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]

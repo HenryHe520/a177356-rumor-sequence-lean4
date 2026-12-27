@@ -1,0 +1,14 @@
+coefficient pairs tested 154980
+d 0 old reject, extra reject, pass 3031 1164 4921
+d 2 old reject, extra reject, pass 0 10623 7610
+d 4 old reject, extra reject, pass 18233 0 0
+d 6 old reject, extra reject, pass 0 13671 4562
+d 8 old reject, extra reject, pass 4549 7979 5705
+d 10 old reject, extra reject, pass 0 10248 7985
+d 12 old reject, extra reject, pass 18233 0 0
+d 14 old reject, extra reject, pass 0 13672 4561
+d 16 old reject, extra reject, pass 9111 0 9122
+two orders [((1, 1), 6865), ((1, 2), 25058), ((2, 1), 25434), ((2, 2), 44466)]
+r vs s [(-1, 6865), (0, 38744), (1, 11748)]
+s=4 mod 8 verified 9500
+exact residue classes 425710 leaves in nontrivial trees 1475174

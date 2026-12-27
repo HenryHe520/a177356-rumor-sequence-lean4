@@ -1,0 +1,37 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1PairDebt
+Building H1PairRank
+Building H1TailLift
+'PairDebt.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.restart' depends on axioms: [propext, Quot.sound]
+'PairDebt.signed_pair' depends on axioms: [propext, Quot.sound]
+'PairDebt.preserve' depends on axioms: [propext, Quot.sound]
+'PairDebt.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.two_bit_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.expands' depends on axioms: [propext, Quot.sound]
+'PairDebt.drops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.paid_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.active_floor' depends on axioms: [propext, Quot.sound]
+'PairDebt.cutoff' depends on axioms: [propext, Quot.sound]
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3 modules, 17 public theorems audited
+signed two-position checks 65790
+cross-check all odd T < 262144 distinct lifted inputs 11 certificates 33
+small input list [27, 121, 503, 1627, 2037, 8179, 11901, 18709, 26199, 32753, 131055]
+examples [(1627, [(95, 9, 4, 5)]), (11901, [(7, 7, 10, 11)]), (18709, [(283, 11, 6, 7)]), (26199, [(1627, 13, 4, 5), (95, 9, 8, 5)])]
+X 1048576 distinct lifted inputs 14 certificates 45 distinct codes 5
+X 16777216 distinct lifted inputs 19 certificates 72 distinct codes 5
+X 268435456 distinct lifted inputs 25 certificates 105 distinct codes 7
+X 4294967296 distinct lifted inputs 30 certificates 141 distinct codes 8
+lift example C=11, checked through h=1007
+strict threshold checks 23894 false word at h=19, C=15515; first valid h=1503
+shadow h 128 input bits 256 alternating runs 6 pairs per run 16
+shadow h 256 input bits 512 alternating runs 6 pairs per run 32
+shadow h 512 input bits 1024 alternating runs 6 pairs per run 64
+shadow h 1024 input bits 2048 alternating runs 6 pairs per run 128
+PASS

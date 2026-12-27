@@ -1,0 +1,13 @@
+seeds 5.. 1048576 horizon 2097152 peak 1497
+library: 128 odd suffixes, two distinct prefixes each, max M=501696, steps 368866
+remaining roots [139161, 489625, 645037, 734945, 735977, 909729]
+extension status 0
+root 139161 at stop-8 1162864 hits B y c 3254278 2580542 203 end 3254286
+root 489625 at stop-8 934282 hits B y c 3437080 1893080 141 end 3437088
+root 645037 at stop-8 333048 hits B y c 5061752 2471560 125 end 5061760
+root 734945 at stop-8 478248 joins 645037 layer 4973472 value 877024 end 5061760
+root 735977 at stop-8 1618898 hits B y c 1449322150 968101906 171 end 1449322158
+root 909729 at stop-8 1764098 joins 735977 layer 4973472 value 4096450 end 1449322158
+verified 524286 distinct endpoints 1566 largest 1449322158 count 7839
+eligible for h=8 shifted templates 273440
+PASS

@@ -1,0 +1,19 @@
+explicit pairs for k=16..1000 checked
+small exhaustive k 4 count 0
+small exhaustive k 5 count 4
+small exhaustive k 6 count 2
+small exhaustive k 7 count 12
+small exhaustive k 8 count 0
+small exhaustive k 9 count 196
+small exhaustive k 10 count 164
+k 4 pairs 0 small starts 0 first (r,end) None window 7 sec 0.0
+k 8 pairs 0 small starts 0 first (r,end) None window 14 sec 0.0
+k 16 pairs 2 small starts 2 first (r,end) (2, 23) window 30 sec 0.002
+k 32 pairs 0 small starts 0 first (r,end) None window 60 sec 0.004
+k 64 pairs 0 small starts 0 first (r,end) None window 123 sec 0.016
+k 128 pairs 122 small starts 6 first (r,end) (56, 174) window 251 sec 0.077
+k 256 pairs 78 small starts 2 first (r,end) (66, 123) window 506 sec 0.355
+k 512 pairs 112 small starts 4 first (r,end) (64, 384) window 1017 sec 1.135
+k 1024 pairs 640 small starts 4 first (r,end) (26, 665) window 2040 sec 6.067
+k 2048 pairs 0 small starts 0 first (r,end) None window 4086 sec 29.293
+OK

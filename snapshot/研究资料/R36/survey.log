@@ -1,0 +1,6 @@
+j 4 end 8 pairs 2 modes [1, 0, 1, 0] switches 1 nondecreasing 1 first at 4 max rise 11 max switch cost 20 last below initial 0 V 0 unit returns 0
+j 6 end 14 pairs 4 modes [1, 2, 1, 0] switches 2 nondecreasing 1 first at 6 max rise 140 max switch cost 149 last below initial 0 V 0 unit returns 0
+j 26 end 32 pairs 3 modes [2, 0, 1, 0] switches 1 nondecreasing 1 first at 28 max rise 2 max switch cost 92 last below initial 30 V 0 unit returns 0
+j 206 end 12230 pairs 6012 modes [1508, 1490, 1518, 1496] switches 4465 nondecreasing 2841 first at 210 max rise 27000 max switch cost 108171 last below initial 228 V 3 unit returns 5
+j 1715822 end 1449322158 pairs 723803168 modes [180936079, 180962659, 180949135, 180955295] switches 542858253 nondecreasing 341802402 first at 1715840 max rise 3260148084 max switch cost 13041927891 last below initial 2285034 V 7 unit returns 4
+PASS local ranks, active floor, full replay

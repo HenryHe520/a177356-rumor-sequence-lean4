@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Distinct.lean
+'_private.H1Distinct.0.RumorH1.Distinct.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Distinct.injective_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Distinct.distinct_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Distinct.odd_part_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

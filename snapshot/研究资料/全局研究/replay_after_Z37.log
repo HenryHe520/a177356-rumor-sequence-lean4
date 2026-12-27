@@ -1,0 +1,35 @@
+scalar comparisons 900
+cuts 1433 batches 122 threads 5
+batches done 1 seconds 41.66
+batches done 5 seconds 41.66
+batches done 9 seconds 83.27
+batches done 13 seconds 124.87
+batches done 17 seconds 166.4
+batches done 21 seconds 209.77
+batches done 25 seconds 209.85
+batches done 29 seconds 255.7
+batches done 33 seconds 301.06
+batches done 37 seconds 346.61
+batches done 41 seconds 391.76
+batches done 45 seconds 391.92
+batches done 49 seconds 437.37
+batches done 53 seconds 482.59
+batches done 57 seconds 528.13
+batches done 61 seconds 573.28
+batches done 65 seconds 573.54
+batches done 69 seconds 619.35
+batches done 73 seconds 665.72
+batches done 77 seconds 713.09
+batches done 81 seconds 758.52
+batches done 85 seconds 758.83
+batches done 89 seconds 804.4
+batches done 93 seconds 850.14
+batches done 97 seconds 895.59
+batches done 101 seconds 940.74
+batches done 105 seconds 941.1
+batches done 109 seconds 986.43
+batches done 113 seconds 1032.62
+batches done 117 seconds 1077.83
+batches done 121 seconds 1120.61
+mark 8222637803616 2 strict-positive
+checked 6151031818986 steps in 1120.61

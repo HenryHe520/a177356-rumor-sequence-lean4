@@ -1,0 +1,13 @@
+pair 1 ordered 2 increment L1 0.0 multinomial L1 0.0 parity L1 0.5
+pair 2 ordered 8 increment L1 0.5 multinomial L1 0.5 parity L1 0.25
+pair 3 ordered 32 increment L1 0.4375 multinomial L1 0.40625 parity L1 0.25
+pair 4 ordered 128 increment L1 0.375 multinomial L1 0.56640625 parity L1 0.125
+pair 5 ordered 512 increment L1 0.265625 multinomial L1 0.47216796875 parity L1 0.09375
+pair 6 ordered 2048 increment L1 0.3017578125 multinomial L1 0.534515380859375 parity L1 0.0703125
+pair 7 ordered 8192 increment L1 0.228515625 multinomial L1 0.48169517517089844 parity L1 0.072265625
+pair 8 ordered 32768 increment L1 0.2335205078125 multinomial L1 0.48689115047454834 parity L1 0.0615234375
+pair 9 ordered 131072 increment L1 0.2370758056640625 multinomial L1 0.4636179469525814 parity L1 0.0736083984375
+pair 10 ordered 524288 increment L1 0.187225341796875 multinomial L1 0.45489642582833767 parity L1 0.05078125
+real starts 16608 word pairs 4608 ordered merges 18548
+tilted Fourier 288 error 2.1181818965077373e-15
+metric trees 410 error 1.5543122344752192e-15 largest sampled ratio 0.9339112580247098

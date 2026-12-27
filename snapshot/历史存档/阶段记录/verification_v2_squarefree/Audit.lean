@@ -1,0 +1,25 @@
+import H1Squarefree
+#print axioms RumorH1.Squarefree.isPrime_two_le
+#print axioms RumorH1.Squarefree.isPrime_one_lt
+#print axioms RumorH1.Squarefree.isPrime_pos
+#print axioms RumorH1.Squarefree.isPrime_coprime_of_not_dvd
+#print axioms RumorH1.Squarefree.isPrime_dvd_mul
+#print axioms RumorH1.Squarefree.isPrime_dvd_pow
+#print axioms RumorH1.Squarefree.isPrime_not_dvd_one
+#print axioms RumorH1.Squarefree.exists_prime_dvd
+#print axioms RumorH1.Squarefree.odd_of_dvd_odd
+#print axioms RumorH1.Squarefree.isPrime_ge_three_of_odd
+#print axioms RumorH1.Squarefree.exists_order_of_odd
+#print axioms RumorH1.Squarefree.order_dvd_of_dvd
+#print axioms RumorH1.Squarefree.prime_dvd_geom
+#print axioms RumorH1.Squarefree.prime_power_lift
+#print axioms RumorH1.Squarefree.exists_largest_prime_power
+#print axioms RumorH1.Squarefree.not_pow_dvd_of_order
+#print axioms RumorH1.Squarefree.periodic_denom_dvd
+#print axioms RumorH1.Squarefree.firstBits_length
+#print axioms RumorH1.Squarefree.firstBits_binary
+#print axioms RumorH1.Squarefree.scaled_affine
+#print axioms RumorH1.Squarefree.ewScaled_ne_zero_of_word
+#print axioms RumorH1.Squarefree.ew_ne_zero_squarefree
+#print axioms RumorH1.Squarefree.squarefree_three
+#print axioms RumorH1.Squarefree.ew_ne_zero_one_third

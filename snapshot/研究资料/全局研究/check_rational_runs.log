@@ -1,0 +1,4 @@
+transitions, with v<=20, using larger-prime case, max v 15970 4158 313 3277
+bits around centers (p=1, test family only) 74844
+exact links and subset with p>1 1084 496
+small start without divisibility k=128 r=2 00000000000000011111111111111111

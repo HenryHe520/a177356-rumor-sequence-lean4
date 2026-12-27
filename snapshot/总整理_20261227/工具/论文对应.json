@@ -1,0 +1,156 @@
+[
+ [
+  "lem:den",
+  "纯周期参照的分母",
+  "非恒定纯周期字的普通二进值化简为 $v/B$，若最大素因子 $\\ell$ 在 $B$ 中恰有 $e$ 次，则加权参照值 $F_T$ 的最简分母含 $\\ell^{e+1}$。",
+  "分母整除的数论部分有形式证明。",
+  "H1Squarefree.periodic_denom_dvd"
+ ],
+ [
+  "cor:ew",
+  "有限长度的非消失",
+  "起始状态正，且乘以平方自由的 $Q$ 成为整数。每个长度 $p$ 的实际商字都使 $(2^p-1)(z_{i+p}-z_i)-pC(w)$ 非零。由此排除存活轨道的最终周期商字。",
+  "核对缩放的有限非零式，转为最终周期障碍见正文。",
+  "H1Squarefree.ew_ne_zero_squarefree H1SecondDiff.ew_ne_zero_of_bits"
+ ],
+ [
+  "thm:lag",
+  "任意正位移的重叠",
+  "合法整数起点，长度 $L$ 的两个同轨商字相同，位移 $p>0$。当 $L>p$ 时 $2^{L-p-1}\\le u+L-1$，并有相应对数上界。",
+  "先读二阶差分，再读统一位移界。",
+  "H1SecondDiff.second_diff_power_bound H1SecondDiff.universal_lag_bound"
+ ],
+ [
+  "thm:dy",
+  "二次幂位移与小余数",
+  "位移 $p=2^a$，两起点共用 $L$ 位，$u+p+L\\le2^{h_0}$，$m=L-h_0>0$。则 $2^m\\min(z_a,u+a+2-z_a)\\le u+a+m+1$。额外的正性与第二尺度条件给更强匹配上界。",
+  "两起点、单轨道和锐性分开查。",
+  "H1SmallResidue.dyadic_small_residue_min H1SmallResidue.dyadic_two_scale_upper H1SmallResidue.same_orbit_dyadic_unified H1Sharp.approach_two"
+ ],
+ [
+  "lem:hit",
+  "形式小命中",
+  "若存在长 $h$ 的形式小命中，则在正时间至迟 $h$ 步贪心路径已到 0 或 1。不能从任意形式字指定实际终点和首次时刻。",
+  "最短形式见证有单独的充要条件。",
+  "H1SmallHit.raw_forces_small H1SmallHit.first_small_iff_min_raw"
+ ],
+ [
+  "prop:fold",
+  "正代表和折叠",
+  "在文中的正代表区间，形式末点只有正代表本身，以及已出现 1 时许可的补方向。全称 H1 等价于每条正代表轨道无穷次触及指定上边界。",
+  "有向边界判据与无向折叠都可定位。",
+  "H1Fold.positive_iff H1Fold.all_iff_recurrent_boundary H1Fold.rep_fold"
+ ],
+ [
+  "thm:word",
+  "任意历史长度与预定短字",
+  "给定长 $n$ 的二进字 $w$、$h\\ge0$、$m\\ge h+2n+10$，存在 $T\\ge2^m$ 且 $T\\equiv-1\\bmod 2^{h+1}$。有长 $h+1$ 的单位历史，随后得到 $0^m1w1$ 且在规定前段没有形式小命中。",
+  "量词允许随商字和参数选择层号。",
+  "H1Universal.history_and_word H1Excursion.clear_word H1Excursion.no_formal_hit"
+ ],
+ [
+  "lem:I",
+  "同一斜率的截距",
+  "在论文的高度、误差和半长处零状态相同的条件下，同一对 $p,q$ 在两处给出同一截距 $I$。",
+  "整数情形 $Q=1$ 有形式证明，其他允许分母查正文。",
+  "H1Grid.same_I"
+ ],
+ [
+  "lem:q",
+  "匹配字的分母界",
+  "采用前一节的配对和 $D_0$ 定义，长度 $L$ 的匹配迫使 $D_0<2(q+1)$。",
+  "形式证明覆盖 $Q=1$。",
+  "H1Grid.denominator_bound"
+ ],
+ [
+  "prop:price",
+  "选择计数",
+  "把选定位置分成无重复项与不同分母区间的重复项，用字典大小 $K_L,K_{2r+1}$ 逐带加权。精确参数和求和不等式见下列原文。",
+  "整数选择不等式已经形式化，推广用正文。",
+  "H1Bands.selected"
+ ],
+ [
+  "thm:strict",
+  "严格半熵",
+  "对满足平方自由分母条件的存活轨道，每个 $v\\ge1$ 的不同商字数都有 $P(v)^2>2^v$。在同一适用范围，存在某个规模违反严格不等式等价于终止。",
+  "整数 $Q=1$ 的严格平方界及等价式在 Lean，平方自由推广含纸笔部分。",
+  "H1Strict.strict_square H1Half.dies_iff_square"
+ ],
+ [
+  "thm:local",
+  "区间经验条件熵",
+  "固定状态数 $s$、$0\\le\\alpha<1/2$ 及 $A>2/(1-2\\alpha)$。满足文中存活假设时，长度至少 $A\\log_2N$ 而状态条件熵至多 $\\alpha$ 的区间的并只有 $o(N)$ 个位置。",
+  "整数局部计数在 Lean，熵、覆盖及极限在论文。",
+  "H1Prices.peak_bound H1Prices.local_bound H1Prices.mark_bound"
+ ],
+ [
+  "cor:bias",
+  "严重偏置的长段",
+  "长度至少 $10\\log_2N$，某一位频率至少 95% 的区间，其并的占比为 $O((\\log_2 N)^{-1/5})$。",
+  "这是用局部计数推出的纸笔估计。",
+  "H1Prices.local_bound"
+ ],
+ [
+  "cor:predict",
+  "块熵与有限状态预测",
+  "固定块长时每位经验熵的下极限至少 $1/2$。任一固定有限状态在线预测器的误差下极限至少 $p_*$，其中 $0<p_*<1/2$ 且 $h_2(p_*)=1/2$。",
+  "概率与信息论推论见论文，关联的计数入口如下。",
+  "H1Prices.mark_bound"
+ ],
+ [
+  "lem:flat",
+  "平坦重数迫使整除",
+  "在多重集加二元子集和的模型里，若模 $2^k$ 完全平坦，而权重的二进赋值缺少 $d$ 个层级，那么 $2^d$ 必整除原多重集基数。",
+  "有限组合结论。",
+  "H1Missing.flat_dvd"
+ ],
+ [
+  "lem:loss",
+  "反向权重的缺层",
+  "$w_j=2^j(S-j)$，$0\\le j<k\\le S$，则缺失层级数满足 $128d\\ge43k-512$。",
+  "有限整数不等式。",
+  "H1WeightLoss.loss"
+ ],
+ [
+  "thm:support",
+  "反向模像的统一上界",
+  "$S\\ge h\\ge1$，$B\\ge1$，若 $2^{25}B^4\\le h$，则 $B D(S,h)\\le2\\cdot2^h$。改进的纸笔指数为 $43/171$，见原文的对数因子。",
+  "$1/4$ 的显式形式已核查，更强渐近指数另用分析。此处 $D(S,h)$ 数模像。",
+  "H1Potential.finite_bound H1Quarter.support_quarter H1Support.allowed_bound"
+ ],
+ [
+  "prop:layers",
+  "两类稀疏终层",
+  "在 $[N,2N)$ 上，从不晚于终层一半处出发可到达 1 或首次到达 0 的两类终层，各有 $O(N/(\\log_2N)^{1/4})$ 个。",
+  "模标签单射有形式证明，渐近计数见论文。",
+  "H1LayerPack.key_size H1LayerPack.key_injective_mod H1SmallHit.unit_layer_mod16"
+ ],
+ [
+  "thm:reduce",
+  "稀疏观测的等价归约",
+  "H1 等价于观测集合上的形式小命中 W 和长历史单位起点的终止 U 同时成立。W 仅检查任意无界的二次幂尺度集也可。",
+  "等价式已形式化，两个条件尚未分别对全体证明。",
+  "H1Observe.theorem_8_2 H1Observe.allDie_iff_obsWord_unbounded H1Observe.section_10_1"
+ ],
+ [
+  "cor:chain",
+  "单位首返图",
+  "在 W 之外，可以把 U 换成长历史单位首返图中不存在无限有向路径。",
+  "等价归约。",
+  "H1UnitChain.h1_iff_word_noChain"
+ ],
+ [
+  "prop:third",
+  "初值三分之一的障碍",
+  "每个合法层的有理状态 $1/3$ 都可存活，拥有非周期商字并通过文中熵和模条件。说明这些测试缺乏区分整数状态的能力。",
+  "Lean 有指定非零式。全体预测与模条件结论还用正文。",
+  "H1Squarefree.ew_ne_zero_one_third"
+ ],
+ [
+  "thm:cantor",
+  "精确维数的分离族",
+  "文中构造的相差固定整数的两个实起点存活且不合流，对应康托集维数正好 $1/3$，不含最简分母平方自由的有理数。",
+  "构造和维数是纸笔证明。排除整数使用严格平方界。",
+  "H1Strict.strict_square"
+ ]
+]

@@ -1,0 +1,4 @@
+phase_9_2.tsv checked 511 min total 1540 except 512 (16, 7)
+phase_10_1.tsv checked 1023 min total 3088 except 512 (32, 7)
+phase_11_1.tsv checked 2047 min total 6180 except 512 (64, 9)
+phase_12_1.tsv checked 4095 min total 12368 except 512 (128, 9)

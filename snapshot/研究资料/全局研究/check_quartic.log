@@ -1,0 +1,9 @@
+mesh 4 59 child forms 2013
+independent mass 4 1024 antichain 8
+mesh 5 59 child forms 4416
+independent mass 5 4096 antichain 24
+mesh 6 59 child forms 9578
+independent mass 6 16384 antichain 68
+mesh 7 59 child forms 21544
+independent mass 7 65536 antichain 176
+confirmed 82 classes 8192 units uniform 742 remaining d 78 last 642 [125, 131]

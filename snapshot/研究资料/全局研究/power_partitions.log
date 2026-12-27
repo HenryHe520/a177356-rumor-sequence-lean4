@@ -1,0 +1,12 @@
+h 3 height 2 carry (1,) weights [1] partitions 1 max count 1 largest table 1 total 1 elapsed 0.0
+h 5 height 3 carry (2, 1) weights [1, 2] partitions 2 max count 1 largest table 2 total 4 elapsed 0.0
+h 11 height 4 carry (5, 3, 1) weights [1, 7, 1] partitions 5 max count 1 largest table 5 total 19 elapsed 0.01
+h 19 height 5 carry (9, 5, 2, 1) weights [1, 12, 1, 3] partitions 15 max count 1 largest table 15 total 91 elapsed 0.16
+h 101 height 6 carry (50, 37, 7, 3, 2) weights [1, 2, 74, 1, 21] partitions 129 max count 2 largest table 129 total 2760 elapsed 0.16
+h 453 height 7 carry (226, 169, 30, 14, 7, 5) weights [1, 2, 410, 1, 33, 4] partitions 602 max count 1 largest table 602 total 81485 elapsed 0.17
+h 5000 height 5 carry (3749, 1171, 72, 6) weights [2, 4, 45, 4947] partitions 1034 max count 15 largest table 5250 total 6878323 elapsed 0.38
+h 10000 height 5 carry (7499, 1601, 802, 96) weights [2, 3, 35, 9958] partitions 5109 max count 98 largest table 17935 total 34319127 elapsed 0.97
+h 20000 height 5 carry (14999, 2793, 2187, 19) weights [2, 22, 3, 19971] partitions 17121 max count 309 largest table 44059 total 184036592 elapsed 3.65
+h 40000 height 4 carry (29999, 6198, 3801) weights [2, 16, 39980] partitions 22049 max count 6689 largest table 89749 total 778572092 elapsed 13.78
+h 65536 height 5 carry (49151, 9268, 6976, 139) weights [2, 13, 65344, 175] partitions 44154 max count 77 largest table 144132 total 2133835473 elapsed 38.27
+done 65536 2133835473 144132

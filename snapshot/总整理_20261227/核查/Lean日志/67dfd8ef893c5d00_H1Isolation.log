@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R38/H1Isolation.lean
+'PairDebt.inside' depends on axioms: [propext, Quot.sound]
+'PairDebt.earlier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.stays_zero' depends on axioms: [propext]
+'PairDebt.same_later' depends on axioms: [propext]
+'PairDebt.basin_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.empty_after' depends on axioms: [propext, Quot.sound]
+'PairDebt.last_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.same_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.record_isolated' depends on axioms: [propext, Quot.sound]
+'PairDebt.old_last_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.mirror_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.spare' depends on axioms: [propext, Quot.sound]

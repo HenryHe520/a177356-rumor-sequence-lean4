@@ -1,0 +1,20 @@
+classification through h=47 528
+extra 27 6 [9] []
+lost 1 7 5 formal 4 strict loss 1 extra loss 0
+lost 2 13 12 formal 14 strict loss 1 extra loss 0
+lost 1 14 11 formal 14 strict loss 1 extra loss 0
+lost 1 14 12 formal 14 strict loss 1 extra loss 1
+lost 4 25 25 formal 4 strict loss 1 extra loss 0
+lost 2 26 24 formal 4 strict loss 1 extra loss 0
+lost 2 26 25 formal 4 strict loss 2 extra loss 2
+lost 1 27 23 formal 4 strict loss 1 extra loss 0
+lost 1 27 24 formal 4 strict loss 2 extra loss 2
+lost 1 27 25 formal 4 strict loss 2 extra loss 2
+lost 8 49 50 formal 72 strict loss 1 extra loss 0
+lost 4 50 49 formal 72 strict loss 1 extra loss 0
+lost 4 50 50 formal 72 strict loss 1 extra loss 1
+lost 2 51 48 formal 72 strict loss 1 extra loss 0
+lost 2 51 49 formal 72 strict loss 1 extra loss 1
+lost 1 52 47 formal 72 strict loss 1 extra loss 0
+lost 1 52 48 formal 72 strict loss 1 extra loss 1
+Counter({'starts': 487358, 'checks': 131375, 'families': 2000, 'losses': 32})

@@ -1,0 +1,98 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+Building H1KernelSplit
+Building H1Adjacent
+Building H1RecordChain
+Building H1RecordGain
+Building H1TailResidues
+Building H1SignedTail
+Building H1CarryBounds
+Building H1LayerCost
+Building H1MirrorCount
+Building H1ReturnGap
+Building H1ReturnTriple
+Building H1MixedWindow
+'RumorH1.SignedTail.real_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.prefix_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.frequent_of_often' depends on axioms: [propext, Quot.sound]
+'RumorH1.SignedTail.carry_of_ratio' depends on axioms: [propext, Quot.sound]
+'RumorH1.SignedTail.carry_suffices' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.ratio_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.CarryBounds.exponential' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.CarryBounds.zero_run' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.carry_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.gap_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.sparse_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.CarryBounds.zero_cost' depends on axioms: [propext, Quot.sound]
+'RumorH1.LayerCost.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerCost.one_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerCost.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerCost.rational_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCount.link_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MirrorCount.digit_mirrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.suffix_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MixedWindow.no_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 52 modules, 28 public theorems audited
+Sharp order 1/L: q=1,3,7,15,31; periodic 120-step checks passed
+Aperiodic abstract limit -1, first 20: [1, 3, 0, 3, 0, 1, 1, 3, 0, 1, 1, 1, 1, 1, 1, 3, 0, 1, 1, 1]
+Finite carry inequalities: 573440 prefixes
+Eligible starts through 2048; horizon 16384. Edge counts per seed: {0: 34, 1: 16, 2: 13, 3: 108, 4: 72, 5: 11}
+Distinct complete edges by number of mirror hits: {0: 183, 1: 32, 2: 7, 3: 1}
+start 75 digits [1, 0, 0, 0, 0] mass 1 modulus 32 death 12230
+start 127 digits [2, 0, 0, 0] mass 2 modulus 16 death 12230
+start 207 digits [0, 3, 0, 0, 0] mass 6 modulus 32 death 12230
+start 17243 digits [1, 1] mass 3 modulus 4 death 155942
+window m,K,d,H,valid: 1024 6 2032 3024 True
+window m,K,d,H,valid: 2048 8 4078 6090 True
+window m,K,d,H,valid: 4096 16 8172 12228 True
+window m,K,d,H,valid: 8192 32 16362 24510 True
+window m,K,d,H,valid: 16384 64 32744 49080 True
+PASS carry, mixed endpoints and coefficient checks

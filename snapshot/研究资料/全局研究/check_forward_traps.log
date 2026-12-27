@@ -1,0 +1,8 @@
+small complete input trees 60 inputs 122880
+nonzero input versus zero 32208
+gap inequalities 31488
+mode top cap 4 range 384 3072 prob 0.0149638569 negative-log 4.20211752 half sum 4.16181388
+mode zero cap 4 range 384 3072 prob 0.0148902074 negative-log 4.2070515 half sum 4.16181388
+mode near cap 4 range 384 3072 prob 0.0150333744 negative-log 4.19748259 half sum 4.16181388
+mode random cap 4 range 384 3072 prob 0.0149305112 negative-log 4.20434843 half sum 4.16181388
+OK

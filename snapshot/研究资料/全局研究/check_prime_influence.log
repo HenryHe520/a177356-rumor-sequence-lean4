@@ -1,0 +1,7 @@
+tests 252 positive 185 zero 67
+(3, 5, 7) to 7 positive 1 energy 4/63 bound if positive 4/105 minimum change counts [2, 3]
+(3, 5, 7) to 8 positive 1 energy 8/105 bound if positive 4/105 minimum change counts [2, 3]
+(3, 5, 7) to 14 positive 1 energy 8/105 bound if positive 4/105 minimum change counts [2, 3]
+(3, 5, 7) to 24 positive 0 energy 0 bound if positive 4/105 minimum change counts [2, 3]
+(3, 11, 13) to 14 positive 0 energy 0 bound if positive 0 minimum change counts [0, 6]
+(5, 7, 11, 13) to 16 positive 1 energy 344/5005 bound if positive 216/25025 minimum change counts [3, 3, 6]

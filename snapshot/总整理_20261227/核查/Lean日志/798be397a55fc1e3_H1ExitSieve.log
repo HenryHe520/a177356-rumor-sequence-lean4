@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1ExitSieve.lean
+'_private.H1ExitSieve.0.RumorH1.ExitSieve.digit_restart_sieve' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitSieve.0.RumorH1.ExitSieve.exitAt_shift' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitSieve.meet_persists' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitSieve.dies_iff_of_meet' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitSieve.kept_is_source' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitSieve.0.RumorH1.ExitSieve.exists_minimal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1ExitSieve.0.RumorH1.ExitSieve.minimal_bad_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitSieve.h1_iff_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitSieve.h1_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1ExitSieve.0.RumorH1.ExitSieve.two_mul_mod_two_mul_even' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitSieve.kept_block_range' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitSieve.kept_block_injective' depends on axioms: [propext, Quot.sound]

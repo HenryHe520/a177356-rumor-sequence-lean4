@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Cutoff.lean
+'RumorH1.Cutoff.match_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Cutoff.small_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Cutoff.gap_of_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Cutoff.gap_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Cutoff.0.RumorH1.Cutoff.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Cutoff.selected_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

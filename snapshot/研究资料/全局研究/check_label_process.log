@@ -1,0 +1,8 @@
+convolution and geometric marks 256 coefficients 12
+variance 4094 full periods 11
+labels H 8 m 3 phases 256 TV 0.0952444
+labels H 10 m 3 phases 1024 TV 0.1730186
+labels H 12 m 3 phases 4096 TV 0.179377
+labels H 14 m 3 phases 16384 TV 0.1908806
+labels H 16 m 3 phases 65536 TV 0.2081688
+labels H 18 m 3 phases 262144 TV 0.2214153

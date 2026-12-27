@@ -1,0 +1,30 @@
+seeds 5.. 1048576 horizon 2097152 peak 1497
+record U F M gap 5 0 8 3
+record U F M gap 7 8 14 6
+record U F M gap 9 14 32 18
+record U F M gap 23 32 392 360
+record U F M gap 69 392 12230 11838
+record U F M gap 3303 12230 29752 17522
+record U F M gap 3801 29752 155942 126190
+record U F M gap 5311 155942 460536 304594
+record U F M gap 89097 460536 659488 198952
+record U F M gap 139161 659488 3254286 2594798
+record U F M gap 489625 3254286 3437088 182802
+record U F M gap 645037 3437088 5061760 1624672
+record U F M gap 735977 5061760 1449322158 1444260398
+records 13 endpoints 1566 best 1449322158
+short positive mergers at h=floor(log2 U)-2 {'representative_at_cutoff': 1568, 'later': 511105, 'at_launch': 1027, 'short': 10586}
+positive mergers at h=floor(log2 U) {'not_by_log': 511359, 'window': 11900, 'launch': 1027}
+U 5 at frontier 1 twos (M,direction,earliest prior root or zero) []
+U 7 at frontier 2 twos (M,direction,earliest prior root or zero) []
+U 9 at frontier 6 twos (M,direction,earliest prior root or zero) []
+U 23 at frontier 2 twos (M,direction,earliest prior root or zero) [(32, 'U', 9)]
+U 69 at frontier 2 twos (M,direction,earliest prior root or zero) [(392, 'V', 23)]
+U 3303 at frontier 12070 twos (M,direction,earliest prior root or zero) [(6272, 'V', 3217)]
+U 3801 at frontier 27770 twos (M,direction,earliest prior root or zero) [(12230, 'V', 69), (18912, 'U', 0)]
+U 5311 at frontier 2 twos (M,direction,earliest prior root or zero) [(14040, 'V', 0), (17856, 'U', 0), (29752, 'V', 3303), (40030, 'V', 0), (155942, 'V', 3801)]
+U 89097 at frontier 2 twos (M,direction,earliest prior root or zero) [(460536, 'V', 5311)]
+U 139161 at frontier 410784 twos (M,direction,earliest prior root or zero) [(504800, 'U', 0), (539948, 'U', 0)]
+U 489625 at frontier 2 twos (M,direction,earliest prior root or zero) [(655708, 'U', 0), (714092, 'U', 0), (749942, 'V', 0), (1060696, 'V', 0), (3254286, 'V', 139161)]
+U 645037 at frontier 432600 twos (M,direction,earliest prior root or zero) [(1021382, 'V', 644533)]
+U 735977 at frontier 2 twos (M,direction,earliest prior root or zero) [(5061760, 'V', 645037)]

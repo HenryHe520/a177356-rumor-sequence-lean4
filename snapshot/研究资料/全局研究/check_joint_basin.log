@@ -1,0 +1,18 @@
+First six targets: 0, floor(N/3), N/2^(h/4), N/2^(h/2), N/2^(3h/4), 1; N=4^h
+limiting correlations with zero: 0, .0625, .25, .5625, 1
+h 8 samples 2000 targets 8 target coalescences 4 python checks 40
+mean range 0.62013 0.62875 var range 0.03955 0.11934
+with zero [0.269639, 0.242264, 0.37511, 0.739007, 1.0]
+all forward inputs checked at 84132
+h 32 samples 12000 targets 6 target coalescences 0 python checks 30
+mean range 0.52242 0.53162 var range 0.08418 0.10527
+with zero [0.069142, 0.092297, 0.225822, 0.562277, 1.0]
+h 64 samples 12000 targets 6 target coalescences 0 python checks 30
+mean range 0.51277 0.52153 var range 0.10044 0.1128
+with zero [0.020681, 0.069468, 0.198104, 0.547452, 1.0]
+h 128 samples 12000 targets 6 target coalescences 0 python checks 30
+mean range 0.50303 0.50931 var range 0.1072 0.11699
+with zero [0.005706, 0.036081, 0.241254, 0.545365, 1.0]
+h 256 samples 8000 targets 6 target coalescences 0 python checks 30
+mean range 0.50067 0.50542 var range 0.11713 0.12056
+with zero [0.023293, 0.065479, 0.249604, 0.556018, 1.0]

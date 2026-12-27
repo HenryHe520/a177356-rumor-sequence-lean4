@@ -1,0 +1,62 @@
+h 9 total 1540 max excess 12 runs 2
+v2 -1 phases 511 minimum 16 zero 0
+beta 1 3 exp 671 d 384 rate 0.655273 gain -0.4658203
+beta 2 5 exp 656 d 384 rate 0.640625 gain -0.3515625
+beta 1 2 exp 638 d 384 rate 0.623047 gain -0.2460938
+beta 3 5 exp 623 d 384 rate 0.608398 gain -0.1806641
+beta 3 4 exp 605 d 384 rate 0.59082 gain -0.1210938
+v2 0 phases 256 minimum 16 zero 0
+beta 1 3 exp 446 d 255 rate 0.435547 gain 0.1933594
+beta 2 5 exp 418 d 255 rate 0.408203 gain 0.2294922
+beta 1 2 exp 386 d 255 rate 0.376953 gain 0.2460938
+beta 3 5 exp 360 d 255 rate 0.351562 gain 0.2473958
+beta 3 4 exp 329 d 255 rate 0.321289 gain 0.2382812
+v2 1 phases 128 minimum 16 zero 0
+beta 1 3 exp 445 d 482 rate 0.43457 gain 0.1962891
+beta 2 5 exp 417 d 482 rate 0.407227 gain 0.2319336
+beta 1 2 exp 384 d 482 rate 0.375 gain 0.25
+beta 3 5 exp 357 d 482 rate 0.348633 gain 0.2522786
+beta 3 4 exp 325 d 482 rate 0.317383 gain 0.2434896
+v2 2 phases 64 minimum 1308 zero 0
+beta 1 3 exp 62 d 364 rate 0.060547 gain 1.3183594
+beta 2 5 exp -49 d 236 rate -0.047852 gain 1.3696289
+beta 1 2 exp -206 d 404 rate -0.201172 gain 1.4023438
+beta 3 5 exp -355 d 404 rate -0.34668 gain 1.4111328
+beta 3 4 exp -570 d 404 rate -0.556641 gain 1.4088542
+v2 3 phases 32 minimum 16 zero 0
+beta 1 3 exp 581 d 504 rate 0.567383 gain -0.2021484
+beta 2 5 exp 565 d 504 rate 0.551758 gain -0.1293945
+beta 1 2 exp 545 d 504 rate 0.532227 gain -0.0644531
+beta 3 5 exp 529 d 504 rate 0.516602 gain -0.0276693
+beta 3 4 exp 507 d 504 rate 0.495117 gain 0.0065104
+v2 4 phases 16 minimum 1136 zero 0
+beta 1 3 exp 285 d 336 rate 0.27832 gain 0.6650391
+beta 2 5 exp 192 d 336 rate 0.1875 gain 0.78125
+beta 1 2 exp 55 d 336 rate 0.053711 gain 0.8925781
+beta 3 5 exp -79 d 336 rate -0.077148 gain 0.9619141
+beta 3 4 exp -275 d 336 rate -0.268555 gain 1.0247396
+v2 5 phases 8 minimum 32 zero 0
+beta 1 3 exp 663 d 352 rate 0.647461 gain -0.4423828
+beta 2 5 exp 646 d 352 rate 0.630859 gain -0.3271484
+beta 1 2 exp 624 d 352 rate 0.609375 gain -0.21875
+beta 3 5 exp 606 d 352 rate 0.591797 gain -0.1529948
+beta 3 4 exp 584 d 352 rate 0.570312 gain -0.09375
+v2 6 phases 4 minimum 24 zero 0
+beta 1 3 exp 660 d 448 rate 0.644531 gain -0.4335938
+beta 2 5 exp 643 d 448 rate 0.62793 gain -0.3198242
+beta 1 2 exp 624 d 448 rate 0.609375 gain -0.21875
+beta 3 5 exp 608 d 448 rate 0.59375 gain -0.15625
+beta 3 4 exp 589 d 448 rate 0.575195 gain -0.1002604
+v2 7 phases 2 minimum 48 zero 0
+beta 1 3 exp 671 d 384 rate 0.655273 gain -0.4658203
+beta 2 5 exp 656 d 384 rate 0.640625 gain -0.3515625
+beta 1 2 exp 638 d 384 rate 0.623047 gain -0.2460938
+beta 3 5 exp 623 d 384 rate 0.608398 gain -0.1806641
+beta 3 4 exp 605 d 384 rate 0.59082 gain -0.1210938
+v2 8 phases 1 minimum 112 zero 0
+beta 1 3 exp 663 d 256 rate 0.647461 gain -0.4423828
+beta 2 5 exp 645 d 256 rate 0.629883 gain -0.324707
+beta 1 2 exp 622 d 256 rate 0.607422 gain -0.2148438
+beta 3 5 exp 601 d 256 rate 0.586914 gain -0.1448568
+beta 3 4 exp 574 d 256 rate 0.560547 gain -0.0807292
+done phase_9_2_fine

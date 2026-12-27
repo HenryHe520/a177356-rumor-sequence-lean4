@@ -1,0 +1,2 @@
+omission subsets {'cuts': 13, 'max_T': 11, 'nongreedy': 9, 'patterns': 1092558, 'products': 1, 'solutions': 143, 'terms': 6, 'ties': 1, 'two_gaps': 3}
+forward {'cuts': 58, 'max_T': 22, 'nongreedy': 50, 'products': 39, 'solutions': 294, 'terms': 3240, 'ties': 2463, 'two_gaps': 62}

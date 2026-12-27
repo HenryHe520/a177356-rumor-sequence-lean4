@@ -1,0 +1,14 @@
+h 2 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 0.25 0.5 (2, 0, 2, 2)
+h 3 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 0.5625 1.125 (2, 0, 2, 2)
+h 4 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 0.59375 1.375 (2, 0, 4, 2)
+h 5 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 0.9277344 2.1484375 (2, 0, 4, 2)
+h 6 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.059082 2.5664062 (2, 0, 4, 2)
+h 7 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.4415283 3.4931641 (2, 0, 4, 2)
+h 8 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.1308594 3.15625 (2, 0, 4, 2)
+h 9 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.4312439 3.9946289 (2, 0, 4, 2)
+h 10 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.0057449 3.3184052 (2, 0, 4, 2)
+h 11 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.2169514 4.0152702 (2, 0, 4, 2)
+h 12 h^2 D, h^2 U, min P by T=0,2,4,6 mod 8 1.2548254 4.185482 (2, 0, 4, 2)
+layer and endpoint tests 16376 89478464
+multi-step monotonicity samples 300
+transform and scale identities verified

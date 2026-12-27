@@ -1,0 +1,12 @@
+mirrored true positive witnesses 16 64	3	6	11	52	11	0x2fff922997ffffff	0x492dfff3b33
+other constructive pulls 144
+both entropy bounds checked
+direct k left length allowed reached roots
+direct 13 2 4 1024 1024 8187
+direct 16 1 4 1280 1280 65532
+direct 18 2 4 1024 1024 262139
+direct 19 0 4 1536 1536 524285
+direct 19 2 4 1024 1024 524283
+direct 19 4 4 512 512 524281
+direct 19 2 5 3840 3840 524283
+direct 20 3 6 8000 8000 1048570

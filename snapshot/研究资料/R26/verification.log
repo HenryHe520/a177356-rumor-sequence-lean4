@@ -1,0 +1,27 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking H1Core
+Checking H1Joint
+'RumorH1.Joint.four_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking H1Periodic
+'RumorH1.Periodic.family14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.more8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.check_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.except_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.recover14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.family_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Periodic.family_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking H1SharpJoint
+'RumorH1.Eight.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking H1NoPivot
+'RumorH1.NoPivot.no_single' depends on axioms: [propext, Quot.sound]
+'RumorH1.NoPivot.exact_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking H1Barrier
+'RumorH1.Barrier.parity_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Barrier.barrier_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Barrier.attain' depends on axioms: [propext, Quot.sound]
+'RumorH1.Barrier.centered' depends on axioms: [propext, Quot.sound]
+'RumorH1.Barrier.close_mod' depends on axioms: [propext, Quot.sound]
+'RumorH1.Barrier.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Barrier.no_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 19

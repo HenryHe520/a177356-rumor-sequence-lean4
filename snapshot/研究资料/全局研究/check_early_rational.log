@@ -1,0 +1,9 @@
+checked 100936 starts 20397961 physical iterations
+first hits by block [83, 9, 0]
+one-third family l,k,wait,3s-2^k 4 22 40 8
+one-third family l,k,wait,3s-2^k 6 72 138 8
+one-third family l,k,wait,3s-2^k 8 266 524 8
+one-third family l,k,wait,3s-2^k 10 1036 2062 8
+one-third family l,k,wait,3s-2^k 12 4110 8208 8
+one-seventh k,wait,7s-2^k 35 70 66
+one-seventh k,wait,7s-2^k 227 451 66

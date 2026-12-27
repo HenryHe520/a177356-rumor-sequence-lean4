@@ -1,0 +1,23 @@
+one path n 8 H/k at k=3, phase 4 1.95735
+one path n 10 H/k at k=3, phase 4 2.513461
+one path n 12 H/k at k=3, phase 4 2.866062
+one path n 14 H/k at k=3, phase 4 2.968336
+one path n 16 H/k at k=3, phase 4 2.992249
+single path positions and repeated words 349184 0
+independent starts 18 21 38 199 1318 1119 1
+independent starts 18 21 161 199 1318 1119 1
+independent starts 18 21 117 157 1669 1512 1
+independent starts 18 21 19 165 1589 1424 1
+independent starts 22 25 38 199 5000 4801 1
+independent starts 22 25 161 199 5000 4801 1
+independent starts 22 25 117 157 5000 4843 1
+independent starts 22 25 19 165 5000 4835 1
+independent starts 26 30 38 199 5000 4801 1
+independent starts 26 30 161 199 5000 4801 1
+independent starts 26 30 117 157 5000 4843 1
+independent starts 26 30 19 165 5000 4835 1
+independent starts 30 35 38 199 5000 4801 1
+independent starts 30 35 161 199 5000 4801 1
+independent starts 30 35 117 157 5000 4842 1
+independent starts 30 35 19 165 5000 4834 1
+independent total, repeated, max candidates 65894 63012 1

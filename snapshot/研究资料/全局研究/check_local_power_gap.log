@@ -1,0 +1,8 @@
+all words 2097120 ordinary starts 12582120 side entries 174702 odd D 4 extra row 15 two sources 3
+power tests 171
+h D C M_D 134217728 11821568 61144478 24864130
+exponent 11821568 exit 4036312 0 subtractions 3894210 finite True low high 122288956 122288956
+exponent 11821569 exit 10172672 10172670 subtractions 824695 finite True low high 172017216 147153086
+h D C M_D 268435456 99519008 67897338 26249194
+exponent 99519008 exit 45352469 45352468 subtractions 27083887 finite False low high 0 0
+exponent 99519009 exit 86615610 86615608 subtractions 6453673 finite True low high 188293064 162043870

@@ -1,0 +1,15 @@
+exact 1 24 transitions 341024 counts [(1, 1645395), (2, 2658196), (3, 1887777), (4, 2722178), (5, 1026046), (6, 1845113), (7, 530585), (8, 1493701)]
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 24 0.4804585 1.6155367 1.0044085 0.3160451
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 32 0.4690965 1.6767696 1.0521864 0.3035968
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 64 0.4469384 1.8481592 1.1864069 0.2852706
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 128 0.4344843 2.0108864 1.3323117 0.2745885
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 256 0.4274056 2.1737544 1.4871273 0.2681839
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 1 384 0.424671 2.270849 1.580841 0.2656589
+exact 2 24 transitions 379418 counts [(1, 592180), (2, 1543436), (3, 1682936), (4, 2289328), (5, 1804692), (6, 2597244), (7, 1569508), (8, 1793968)]
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 24 0.4235601 2.6063629 1.0669913 0.3357373
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 32 0.3957295 2.5891679 1.1115924 0.3207378
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 64 0.3441436 2.7196235 1.2510596 0.3008163
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 128 0.318064 2.8859642 1.4141629 0.291458
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 256 0.3040946 3.0799648 1.5993615 0.2884239
+k m m^alpha*P(H=1) P(H=2)/P(H=1) finite-proxy normalized 2 384 0.2988502 3.2033037 1.7149964 0.2882036
+OK

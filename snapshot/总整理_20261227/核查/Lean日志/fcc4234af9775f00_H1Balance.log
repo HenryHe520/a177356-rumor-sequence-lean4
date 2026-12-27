@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R27/H1Balance.lean
+'_private.H1Balance.0.RumorH1.Balance.Mh_split_pos_zero_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.Mh_eq_posMh_add_polyCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Balance.0.RumorH1.Balance.pos_child_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Balance.0.RumorH1.Balance.pos_child_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Balance.0.RumorH1.Balance.posValid_forces_midpoint_iff_top_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1Balance.0.RumorH1.Balance.countP_extend_posValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.posMh_eq_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.Mh_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.topUnits_eq_runUnits_of_alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.two_pow_runUnits_le_Mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.balAt_parity' depends on axioms: [propext, Quot.sound]
+'RumorH1.Balance.balAt_mirror' depends on axioms: [propext, Quot.sound]
+'RumorH1.Balance.bal_center_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.bal_step' depends on axioms: [propext, Quot.sound]
+'RumorH1.Balance.natAbs_bal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.signedSum_eq_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.bal_eq_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.unit_segment_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.unit_return_balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.unit_zero_balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Balance.unit_first_zero_endpoints_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

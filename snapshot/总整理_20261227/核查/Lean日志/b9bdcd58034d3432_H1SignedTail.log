@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R31/H1SignedTail.lean
+'RumorH1.SignedTail.real_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.prefix_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SignedTail.frequent_of_often' depends on axioms: [propext, Quot.sound]
+'_private.H1SignedTail.0.RumorH1.SignedTail.large_mass' depends on axioms: [propext, Quot.sound]
+'RumorH1.SignedTail.carry_of_ratio' depends on axioms: [propext, Quot.sound]
+'RumorH1.SignedTail.carry_suffices' depends on axioms: [propext, Quot.sound]

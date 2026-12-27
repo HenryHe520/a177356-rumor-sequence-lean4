@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R31/H1CarryBounds.lean
+'RumorH1.CarryBounds.ratio_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1CarryBounds.0.RumorH1.CarryBounds.exp_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.exponential' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.CarryBounds.zero_run' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.carry_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.gap_bound' depends on axioms: [propext, Quot.sound]
+'RumorH1.CarryBounds.sparse_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.CarryBounds.zero_cost' depends on axioms: [propext, Quot.sound]

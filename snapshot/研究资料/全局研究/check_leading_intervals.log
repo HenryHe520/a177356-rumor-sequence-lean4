@@ -1,0 +1,6 @@
+d 32 theta interval 1 2 counts by length [32, 60, 72, 88, 85, 63, 40, 0]
+d 32 theta interval 2 3 counts by length [32, 55, 87, 95, 84, 59, 0, 0]
+d 32 theta interval 3 4 counts by length [32, 64, 96, 102, 79, 20, 6, 0]
+d 128 theta interval 1 2 counts by length [128, 236, 272, 329, 315, 232, 137, 0]
+d 128 theta interval 2 3 counts by length [128, 215, 343, 371, 322, 222, 0, 0]
+d 128 theta interval 3 4 counts by length [128, 256, 384, 404, 295, 73, 8, 0]

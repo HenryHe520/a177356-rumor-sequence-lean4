@@ -1,0 +1,5 @@
+common-input product entries exactly checked 117830
+ordinary-path telescoping equalities exactly checked 20898
+terminal 128 odd layers 38 min mixed, min center, max elsewhere, min margin, max n*err 0.6924921 2.3954632 1.3759043 1.0771581 77.6150262
+terminal 256 odd layers 84 min mixed, min center, max elsewhere, min margin, max n*err 0.6734882 2.3601687 1.4065442 1.1323276 83.9408041
+terminal 512 odd layers 179 min mixed, min center, max elsewhere, min margin, max n*err 0.6724562 2.3483881 1.4453335 1.1111482 86.6032599

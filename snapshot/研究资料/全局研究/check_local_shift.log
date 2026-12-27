@@ -1,0 +1,23 @@
+periodic rates 1/2 3/4 3/4 1/2 1/2 1/4 1/4 1/2
+checked h, all forward inputs, targets 2 70 20
+checked h, all forward inputs, targets 3 540 40
+checked h, all forward inputs, targets 4 4216 80
+checked h, all forward inputs, targets 5 33264 160
+checked h, all forward inputs, targets 6 264160 320
+h, example, E(count), var(count/h), prob(count>=h/4)
+8 unit 5.0 0.0390625 1.0
+8 period8 4.96875 0.08103943 1.0
+9 unit 5.5 0.04282407 0.9550781
+9 period8 5.5 0.10146605 0.8613281
+10 unit 6.0 0.039375 0.9726562
+10 period8 6.0 0.0771875 0.9375
+11 unit 6.5 0.05604339 0.9726562
+11 period8 6.5 0.07889979 0.9375
+12 unit 7.0 0.06336806 0.9726562
+12 period8 7.0 0.08680556 0.9375
+13 unit 7.5 0.07269323 0.9726562
+13 period8 7.5 0.09975962 0.9375
+14 unit 8.0 0.07625159 0.9726562
+14 period8 8.0 0.10186145 0.9375
+15 unit 8.5 0.07657118 0.9850464
+15 period8 8.5 0.10532118 0.9464722

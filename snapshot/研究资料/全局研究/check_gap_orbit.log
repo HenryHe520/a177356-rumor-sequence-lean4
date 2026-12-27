@@ -1,0 +1,8 @@
+t,start,next,counts,one source per hit value 47452463 2 209 [2, 0, 2] [23492065, 0, 234168]
+47452463 1 [1, 0, 2]
+47452463 209 [2, 0, 2]
+all initial states checked 47452463 through step 209
+t,start,next,counts,one source per hit value 56514861 5 110 [0, 56, 0] [0, 653524, 0]
+t,start,next,counts,one source per hit value 56514855 9 116 [0, 44, 0] [0, 722763, 0]
+t,start,next,counts,one source per hit value 56514843 13 128 [0, 8, 0] [0, 7330775, 0]
+t,start,next,counts,one source per hit value 56514830 26 141 [0, 4, 0] [0, 2053283, 0]

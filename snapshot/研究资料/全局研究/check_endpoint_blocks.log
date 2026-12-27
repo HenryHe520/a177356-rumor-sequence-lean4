@@ -1,0 +1,8 @@
+block and high-word congruences 12000
+g 1 worst average trace 0.75 upper 0.75
+g 2 worst average trace 0.5 upper 0.5
+g 3 worst average trace 0.3125 upper 0.3125
+g 4 worst average trace 0.1875 upper 0.1875
+g 5 worst average trace 0.109375 upper 0.109375
+direct odd-coefficient extensions 13380
+OK

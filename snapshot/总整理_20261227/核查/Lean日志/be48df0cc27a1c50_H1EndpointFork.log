@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R33/H1EndpointFork.lean
+'RumorH1.EndpointFork.pool_live' depends on axioms: [propext, Quot.sound]
+'RumorH1.EndpointFork.pool_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.merge_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.fork_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.finite_forks' depends on axioms: [propext, Classical.choice, Quot.sound]

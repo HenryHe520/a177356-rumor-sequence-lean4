@@ -1,0 +1,6 @@
+local edges 27460
+block 96 tested 800 with extra letters 533 maximum 38 leading windows 2156
+block 128 tested 800 with extra letters 533 maximum 49 leading windows 2167
+block 256 tested 800 with extra letters 533 maximum 113 leading windows 2143
+block 512 tested 800 with extra letters 533 maximum 238 leading windows 2174
+shifted recurrences 507746 c=3..23 through m=2000 [1, 2, 8, 32, 6, 8, 38, 38, 48, 16, 384, 174, 24, 34, 16, 120, 26, 26, 680, 680, None]

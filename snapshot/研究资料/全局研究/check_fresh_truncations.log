@@ -1,0 +1,8 @@
+upper states included, comparisons 80595 inadmissible words 51
+6 13 6 excluded 4 E[first,formal,smooth] P[void,model] 0.985961914 1.317410367 1.569400738 0.312866211 0.267827981
+64 127 6 excluded 0 E[first,formal,smooth] P[void,model] 1.220372078 1.200567663 1.219870206 0.267353429 0.301023284
+128 255 8 excluded 2 E[first,formal,smooth] P[void,model] 1.562141167 1.555510557 1.563984271 0.194277461 0.211081586
+256 511 9 excluded 1 E[first,formal,smooth] P[void,model] 1.734712288 1.728650735 1.735311742 0.166704362 0.177523775
+512 1023 10 excluded 2 E[first,formal,smooth] P[void,model] 1.905636441 1.901183375 1.907498176 0.144115443 0.149391728
+1024 2047 11 excluded 1 E[first,formal,smooth] P[void,model] 2.083903581 2.080617989 2.080174142 0.12173534 0.124853031
+OK

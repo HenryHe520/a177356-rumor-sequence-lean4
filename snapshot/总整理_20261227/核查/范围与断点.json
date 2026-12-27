@@ -1,0 +1,142 @@
+{
+ "disk": 1988,
+ "zipentries": 641,
+ "unique": 2264,
+ "release_checked": 62,
+ "release_mismatch": 0,
+ "archives": {
+  "preprint/v2/A177356_H1_v2_LaTeX.zip": {
+   "files": 3,
+   "bytes": 65329,
+   "types": {
+    ".tex": 2,
+    ".txt": 1
+   }
+  },
+  "历史存档/归档包/A177356_H1_R24_Lean.zip": {
+   "files": 60,
+   "bytes": 423209,
+   "types": {
+    ".lean": 27,
+    ".txt": 1,
+    ".md": 1,
+    ".py": 2,
+    ".log": 29
+   }
+  },
+  "历史存档/归档包/A177356_H1_archive_R01-R23.zip": {
+   "files": 228,
+   "bytes": 38724740,
+   "types": {
+    ".md": 52,
+    ".lean": 23,
+    ".log": 80,
+    ".py": 32,
+    ".json": 26,
+    ".csv": 14,
+    ".txt": 1
+   }
+  },
+  "历史存档/归档包/A177356_H1_density.zip": {
+   "files": 64,
+   "bytes": 490205,
+   "types": {
+    ".lean": 35,
+    ".md": 1,
+    ".txt": 1,
+    ".log": 25,
+    ".py": 2
+   }
+  },
+  "历史存档/归档包/H1_331_Lean.zip": {
+   "files": 69,
+   "bytes": 553413,
+   "types": {
+    ".lean": 42,
+    ".md": 1,
+    ".txt": 1,
+    ".log": 24,
+    ".py": 1
+   }
+  },
+  "历史存档/归档包/H1_351_Lean.zip": {
+   "files": 75,
+   "bytes": 591498,
+   "types": {
+    ".lean": 46,
+    ".md": 1,
+    ".txt": 1,
+    ".log": 25,
+    ".py": 2
+   }
+  },
+  "历史存档/归档包/H1_Gemini.zip": {
+   "files": 75,
+   "bytes": 37000845,
+   "types": {
+    ".md": 16,
+    ".lean": 10,
+    ".txt": 1,
+    ".py": 19,
+    ".json": 20,
+    ".csv": 9
+   }
+  },
+  "历史存档/归档包/H1_complexity_Lean.zip": {
+   "files": 67,
+   "bytes": 521589,
+   "types": {
+    ".lean": 38,
+    ".md": 1,
+    ".txt": 1,
+    ".log": 25,
+    ".py": 2
+   }
+  }
+ },
+ "checkpoint": {
+  "absolute_saved": [
+   27865747816448,
+   26280490214786
+  ],
+  "absolute_stopped": 27869640130560,
+  "replay": 3892314112,
+  "rows": 6466,
+  "fold_initial": 549755813868,
+  "fold_layer": 571039795324,
+  "fold_count": 59,
+  "fold_payload_SHA256": "f24a1c5060576756b255abe9da812a9ea0821545e1b63923c9823a5a6da91e67",
+  "paused": true
+ },
+ "disktypes": {
+  ".md": 597,
+  ".pdf": 5,
+  ".tex": 5,
+  ".zip": 8,
+  ".txt": 10,
+  "": 2,
+  ".cff": 1,
+  ".py": 483,
+  ".lean": 126,
+  ".log": 512,
+  ".bib": 1,
+  ".json": 5,
+  ".olean": 9,
+  ".c": 98,
+  ".tsv": 111,
+  ".h": 2,
+  ".bin": 10,
+  ".npz": 2,
+  ".flag": 1
+ },
+ "ziptypes": {
+  ".tex": 2,
+  ".txt": 8,
+  ".lean": 221,
+  ".md": 73,
+  ".py": 60,
+  ".log": 208,
+  ".json": 46,
+  ".csv": 23
+ }
+}

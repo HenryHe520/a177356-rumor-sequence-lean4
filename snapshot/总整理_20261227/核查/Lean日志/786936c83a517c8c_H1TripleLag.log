@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1TripleLag.lean
+'RumorH1.TripleLag.mapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TripleLag.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TripleLag.tail_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TripleLag.after_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TripleLag.no_long_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TripleLag.same_orbit_b3' depends on axioms: [propext, Classical.choice, Quot.sound]

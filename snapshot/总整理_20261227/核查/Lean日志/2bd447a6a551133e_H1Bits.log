@@ -1,0 +1,5 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Bits.lean
+'RumorH1.Bits.step' depends on axioms: [propext, Quot.sound]
+'RumorH1.Bits.bridge' depends on axioms: [propext, Quot.sound]
+'RumorH1.Bits.run_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

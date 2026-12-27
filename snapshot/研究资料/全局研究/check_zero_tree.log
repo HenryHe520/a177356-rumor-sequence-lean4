@@ -1,0 +1,11 @@
+actual paths 133795 dyadic pairs 455
+m C_m floor-test-cells margin excess 16 1.135162354 0 10 0
+m C_m floor-test-cells margin excess 32 1.138985078 33 0.1964738 0.0535262
+m C_m floor-test-cells margin excess 64 1.145046977 961 0.196473 0.053527
+m C_m floor-test-cells margin excess 128 1.150184266 5658 0.196473 0.053527
+m C_m floor-test-cells margin excess 256 1.153845264 26908 0.196473 0.053527
+m C_m floor-test-cells margin excess 512 1.156224391 117735 0.196473 0.053527
+m C_m floor-test-cells margin excess 1024 1.157690999 494395 0.196473 0.053527
+m C_m floor-test-cells margin excess 2048 1.158563755 2031000 0.196473 0.053527
+m C_m floor-test-cells margin excess 4096 1.159070246 8243710 0.196473 0.053527
+OK

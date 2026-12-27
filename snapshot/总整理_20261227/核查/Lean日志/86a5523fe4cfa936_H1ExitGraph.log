@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1ExitGraph.lean
+'RumorH1.ExitGraph.missing_hend_counterexample' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitGraph.old_statement_without_hend_false' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.digit_binary_graph' depends on axioms: [propext]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.digit_le_one_graph' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.fl_binary_graph' depends on axioms: [propext]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.fl_zero_iff_graph' depends on axioms: [propext]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.fl_one_iff_graph' depends on axioms: [propext]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.digit_restart_graph' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.exitAt_restart_graph' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitGraph.0.RumorH1.ExitGraph.exitAt_local_iff' depends on axioms: [propext, Quot.sound]
+'RumorH1.ExitGraph.realizes_qshape_adjacent_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitGraph.edge_iff_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitGraph.edge_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

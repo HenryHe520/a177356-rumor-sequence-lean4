@@ -1,0 +1,7 @@
+grid maxima 2000; nonempty inverse cells checked 867
+n=64, b=1, l=32, h=0, delta=0, sampled=800, original=798, other_valid=0, no_return=2, path_failed=0
+n=96, b=2, l=32, h=0, delta=0, sampled=800, original=796, other_valid=0, no_return=4, path_failed=0
+n=160, b=3, l=40, h=0, delta=2, sampled=500, original=500, other_valid=0, no_return=0, path_failed=0
+n=256, b=5, l=41, h=6, delta=0, sampled=300, original=300, other_valid=0, no_return=0, path_failed=0
+n=512, b=9, l=50, h=12, delta=-1, sampled=120, original=120, other_valid=0, no_return=0, path_failed=0
+n=1024, b=15, l=64, h=0, delta=0, sampled=40, original=40, other_valid=0, no_return=0, path_failed=0

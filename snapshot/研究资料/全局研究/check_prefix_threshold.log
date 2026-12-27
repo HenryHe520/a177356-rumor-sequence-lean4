@@ -1,0 +1,12 @@
+signed blocks 88572
+joint tables, Fourier identity and shift 300
+starting values, phase and variation 332930
+H   s       m    share   switches  switches/sqrt(Q)
+10 9858 8 0.5000 63 1.9688
+12 38084 10 0.5000 304 4.7500
+14 150710 5 0.5000 322 2.5156
+16 600658 6 0.4999 1192 4.6562
+18 2399333 72 0.5000 3184 6.2188
+20 9591800 217 0.5000 9426 9.2051
+table uses uniform H-bit words only
+OK

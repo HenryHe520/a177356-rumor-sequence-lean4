@@ -1,0 +1,125 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+Building H1KernelSplit
+Building H1Adjacent
+Building H1RecordChain
+Building H1RecordGain
+Building H1TailResidues
+Building H1SignedTail
+Building H1CarryBounds
+Building H1LayerCost
+Building H1MirrorCount
+Building H1ReturnRatio
+Building H1ZeroWindows
+Building H1SparseRefresh
+Building H1ReturnGap
+Building H1ReturnTriple
+Building H1MixedWindow
+Building H1Cells
+Building H1EndpointSupport
+Building H1EndpointFork
+Building H1EndpointChoice
+Building H1LongFork
+Building H1EndpointMass
+Building H1TwoColumn
+Building H1ResetReadout
+'RumorH1.EndpointSupport.slot_rep' depends on axioms: [propext]
+'RumorH1.EndpointSupport.slot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointSupport.pool_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointSupport.slot_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointSupport.slot_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointSupport.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointSupport.actual_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.pool_live' depends on axioms: [propext, Quot.sound]
+'RumorH1.EndpointFork.pool_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.merge_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.fork_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointFork.finite_forks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.arrived' depends on axioms: [propext, Quot.sound]
+'RumorH1.EndpointChoice.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.eventually_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointChoice.two_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LongFork.two_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LongFork.long_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.path_step' does not depend on any axioms
+'RumorH1.EndpointMass.path_in' depends on axioms: [propext, Quot.sound]
+'RumorH1.EndpointMass.stable_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.living_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TwoColumn.pair_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TwoColumn.single_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ResetReadout.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ResetReadout.hit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ResetReadout.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ResetReadout.segment_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 63 modules, 35 public theorems audited
+full subset-sum histograms 630
+explicit ambiguous lengths through 64 plus 256,1024,4096, four multipliers each
+real layer comparisons 528675
+real 75 complete digits [1, 0, 0, 0, 0] nonzero [(76, 1), (392, 1), (432, 2), (1504, 4), (2944, 8), (6060, 16), (6620, 32)] death 12230
+real 127 complete digits [2, 0, 0, 0] nonzero [(128, 1), (320, 1), (342, 1), (1504, 2), (2944, 4), (6060, 8), (6620, 16)] death 12230
+real 207 complete digits [0, 3, 0, 0, 0] nonzero [(208, 1), (220, 2), (230, 2), (320, 2), (342, 2), (1504, 4), (2944, 8), (6060, 16), (6620, 32)] death 12230
+real 17243 complete digits [1, 1] nonzero [(17244, 1), (24200, 1), (26524, 2), (33654, 2), (54224, 4), (55328, 4)] death 155942
+real 54223 complete digits [] nonzero [(54224, 1), (55328, 1)] death 155942
+real 250907 complete digits [0, 0, 1, 0] nonzero [(250908, 1), (254380, 2), (260528, 4), (338366, 4), (504800, 8), (539948, 16), (1025582, 16), (1047128, 16)] death None
+pool 4 to 65536 at 2t 1 final 1 single 8 U only 9 V only 6 both [6, 8]
+pool 8 to 65536 at 2t 2 final 1 single 32 U only 11 V only 6 both [10, 32]
+pool 16 to 65536 at 2t 1 final 1 single 32 U only 11 V only 6 both [18, 32]
+pool 32 to 65536 at 2t 3 final 1 single 246 U only 11 V only 9 both [34]
+pool 64 to 65536 at 2t 3 final 1 single 246 U only 11 V only 10 both [66]
+pool 128 to 65536 at 2t 2 final 1 single 510 U only 9 V only 8 both [130]
+pool 256 to 65536 at 2t 2 final 1 single 2560 U only 9 V only 11 both [258]
+pool 512 to 65536 at 2t 2 final 1 single 2560 U only 8 V only 11 both [514]
+pool 1024 to 65536 at 2t 3 final 1 single 2560 U only 9 V only 7 both [1026]
+pool 2048 to 65536 at 2t 3 final 1 single 5640 U only 12 V only 15 both [2050, 2080]
+pool 4096 to 65536 at 2t 2 final 1 single 55414 U only 7 V only 16 both [4098, 4128]
+pool 8192 to 65536 at 2t 3 final 1 single 55414 U only 5 V only 15 both [8194]
+pool 16384 to 131072 at 2t 5 final 1 single 55414 U only 12 V only 18 both [16386]
+pool 32768 to 262144 at 2t 3 final 1 single 125128 U only 7 V only 24 both [32770]
+PASS congruences, mass, live coefficients, and collision budgets

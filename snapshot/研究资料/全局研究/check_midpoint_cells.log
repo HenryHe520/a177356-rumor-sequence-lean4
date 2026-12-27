@@ -1,0 +1,28 @@
+n 1 maximizers [1] certified margin times 2^24 4194304
+n 2 maximizers [1, 2] certified margin times 2^24 2532202
+n 3 maximizers [2] certified margin times 2^24 1740200
+n 4 maximizers [2, 3] certified margin times 2^24 356950
+n 5 maximizers [3] certified margin times 2^24 1026299
+n 6 maximizers [3, 4] certified margin times 2^24 334675
+n 7 maximizers [4] certified margin times 2^24 758450
+n 8 maximizers [4, 5] certified margin times 2^24 140646
+n 9 maximizers [5] certified margin times 2^24 954315
+n 10 maximizers [5, 6] certified margin times 2^24 38296
+n 11 maximizers [6] certified margin times 2^24 600880
+n 12 maximizers [6, 7] certified margin times 2^24 102111
+n 13 maximizers [7] certified margin times 2^24 589018
+n 14 maximizers [7, 8] certified margin times 2^24 89606
+n 15 maximizers [8] certified margin times 2^24 408306
+n 16 maximizers [8, 9] certified margin times 2^24 90111
+n 17 maximizers [9] certified margin times 2^24 547840
+n 18 maximizers [9, 10] certified margin times 2^24 78792
+n 19 maximizers [10] certified margin times 2^24 388902
+n 20 maximizers [10, 11] certified margin times 2^24 4313
+n 21 maximizers [11] certified margin times 2^24 474266
+short disjoint overlap intervals 282416 split intervals 10544
+exact interval indicator identities 351 clipped lengths 702
+n 128 h 3 scaled max residual with rounding 0.7321986051794741
+n 255 h 3 scaled max residual with rounding 0.8503723210003994
+n 1024 h 6 scaled max residual with rounding 0.754836724449135
+n 4096 h 8 scaled max residual with rounding 0.7500320062243718
+n 16384 h 10 scaled max residual with rounding 0.75

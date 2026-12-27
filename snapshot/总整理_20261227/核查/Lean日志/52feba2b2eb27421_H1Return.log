@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Return.lean
+'RumorH1.Return.three_step_window' depends on axioms: [propext, Quot.sound]
+'RumorH1.Return.windowState_of_R_data' depends on axioms: [propext, Quot.sound]
+'RumorH1.Return.narrow_iff_R' depends on axioms: [propext, Quot.sound]
+'RumorH1.Return.endpoint_r_zero' depends on axioms: [propext, Quot.sound]
+'RumorH1.Return.h1_iff_window_R' depends on axioms: [propext, Classical.choice, Quot.sound]

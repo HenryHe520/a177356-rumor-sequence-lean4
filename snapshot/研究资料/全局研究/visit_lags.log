@@ -1,0 +1,44 @@
+checked full count and both variance identities 12 -12
+checked full count and both variance identities 12 12
+n 60 a -60 size 1000000 mean 10.194729 var 32.700562
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.820352 16.769063 6.026269 0.084878
+by lag group k*n+-2w 5.361741 0.584630 0.068448 0.011510 -0.000060
+by phase, sum over all rows: last 2w, first 2w, rest 7.839491 5.962986 18.898085
+near n: -6=0.4411 -5=0.6037 -4=0.7325 -3=0.7852 -2=0.7348 -1=0.6276 0=0.4390 1=0.2202 2=0.1045 3=0.0407 4=0.0088 5=0.0026 6=0.0052
+last w phase entries: 0.65008 0.54110 0.50831 0.49678 0.45748 0.46099
+n 60 a 60 size 1000000 mean 10.004167 var 26.940228
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.670432 16.411093 0.823251 0.035451
+by lag group k*n+-2w 0.843855 -0.006303 -0.005899 -0.009726 0.001324
+by phase, sum over all rows: last 2w, first 2w, rest 5.349199 5.444482 16.146546
+near n: -6=0.1755 -5=0.1226 -4=0.0706 -3=0.0244 -2=-0.0085 -1=-0.0112 0=-0.0019 1=-0.0023 2=-0.0007 3=-0.0006 4=0.0009 5=-0.0002 6=-0.0009
+last w phase entries: 0.45174 0.45451 0.45400 0.45289 0.44677 0.43706
+n 120 a -120 size 1000000 mean 10.085098 var 32.228364
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.907746 18.113198 4.196245 0.011175
+by lag group k*n+-2w 3.961052 0.233856 0.007179 -0.006081 0.000240
+by phase, sum over all rows: last 2w, first 2w, rest 4.857572 3.580878 23.789914
+near n: -7=0.2913 -6=0.3916 -5=0.4748 -4=0.5183 -3=0.5154 -2=0.4676 -1=0.3899 0=0.2691 1=0.1379 2=0.0676 3=0.0277 4=0.0095 5=0.0029 6=0.0019 7=0.0023
+last w phase entries: 0.34460 0.31354 0.26951 0.26224 0.24525 0.23202 0.26084
+n 120 a 120 size 1000000 mean 10.000694 var 28.320234
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.833967 17.848968 0.668636 -0.031337
+by lag group k*n+-2w 0.644877 0.016338 0.010976 -0.004865 0.001310
+by phase, sum over all rows: last 2w, first 2w, rest 3.301042 3.332887 21.686305
+near n: -7=0.1209 -6=0.0926 -5=0.0673 -4=0.0427 -3=0.0171 -2=-0.0008 -1=-0.0027 0=0.0022 1=-0.0003 2=-0.0005 3=0.0007 4=0.0011 5=0.0019 6=0.0019 7=0.0005
+last w phase entries: 0.23306 0.24157 0.23801 0.23366 0.23432 0.23454 0.23685
+n 240 a -240 size 400000 mean 10.086683 var 31.863049
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.999535 19.041983 2.732815 0.088716
+by lag group k*n+-2w 2.653965 0.072151 0.001091 0.005900 -0.000293
+by phase, sum over all rows: last 2w, first 2w, rest 2.948121 2.114473 26.800455
+near n: -8=0.1681 -7=0.2318 -6=0.2853 -5=0.3166 -4=0.3261 -3=0.3131 -2=0.2768 -1=0.2264 0=0.1550 1=0.0794 2=0.0396 3=0.0170 4=0.0052 5=-0.0002 6=-0.0008 7=-0.0005 8=-0.0006
+last w phase entries: 0.17900 0.15626 0.15884 0.13575 0.13250 0.12400 0.11849 0.12668
+n 240 a 240 size 400000 mean 10.001342 var 29.102876
+var by lags: exact diagonal, 1..2w, plus/minus 2w around positive multiples, other
+9.917956 18.769489 0.453332 -0.037901
+by lag group k*n+-2w 0.447249 0.006376 -0.003202 0.002694 0.000216
+by phase, sum over all rows: last 2w, first 2w, rest 1.957708 1.934975 25.210193
+near n: -8=0.0757 -7=0.0616 -6=0.0472 -5=0.0359 -4=0.0223 -3=0.0091 -2=-0.0003 -1=-0.0016 0=0.0015 1=0.0009 2=0.0004 3=0.0003 4=0.0003 5=0.0003 6=0.0002 7=0.0012 8=0.0003
+last w phase entries: 0.12106 0.12273 0.12170 0.12161 0.11957 0.11853 0.12252 0.11627

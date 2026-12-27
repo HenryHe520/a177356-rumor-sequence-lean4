@@ -1,0 +1,15 @@
+H 80 columns 16384 skip through bit 207 layer bit length 16599
+start 1 numerator 1 abs coefficient 0.36375707 limit 0.36581625 locked error 2.1690132959897336e-15
+start 3 numerator 3 abs coefficient 0.19856461 limit 0.19901996 locked error 2.5535723664732654e-15
+start 5 numerator 5 abs coefficient 0.13850537 limit 0.14573418 locked error 2.117200398178023e-15
+bit checks 72 largest complex discrepancy 0.00742784
+H 512 columns 262144 skip through bit 639 layer bit length 262791
+start 1 numerator 1 abs coefficient 0.36636159 limit 0.36581625 locked error 2.1273562227762246e-15
+start 3 numerator 3 abs coefficient 0.19808478 limit 0.19901996 locked error 2.556550353976001e-15
+start 5 numerator 5 abs coefficient 0.14518549 limit 0.14573418 locked error 2.078543489169628e-15
+bit checks 72 largest complex discrepancy 0.00373805
+H 1024 columns 1048576 skip through bit 1151 layer bit length 1049735
+start 1 numerator 1 abs coefficient 0.36555317 limit 0.36581625 locked error 2.132954756996827e-15
+start 3 numerator 3 abs coefficient 0.19859268 limit 0.19901996 locked error 2.5588984236665144e-15
+start 5 numerator 5 abs coefficient 0.14532605 limit 0.14573418 locked error 2.0651986657479904e-15
+bit checks 72 largest complex discrepancy 0.00149813

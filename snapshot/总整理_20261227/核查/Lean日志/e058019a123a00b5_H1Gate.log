@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R39/H1Gate.lean
+'PairDebt.interior' depends on axioms: [propext, Quot.sound]
+'PairDebt.gate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.gate17' does not depend on any axioms
+'PairDebt.gate122' does not depend on any axioms
+'PairDebt.clean122' depends on axioms: [propext, Classical.choice, Quot.sound]

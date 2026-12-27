@@ -1,0 +1,27 @@
+g 1 h_g bounds (outward, 1e-9) 499999046 500000954
+g 2 h_g bounds (outward, 1e-9) 515319079 515320033
+g 4 h_g bounds (outward, 1e-9) 534033374 534033852
+g 8 h_g bounds (outward, 1e-9) 551234645 551234885
+g 16 h_g bounds (outward, 1e-9) 561382270 561382391
+g 20 h_g bounds (outward, 1e-9) 563428520 563428616
+separate rational pairs 236 largest sum of conditional maxima 0.5
+L 1 C_L 1 rate 0.0
+L 2 C_L 3 rate 0.7924813
+L 3 C_L 3 rate 0.5283208
+L 4 C_L 3 rate 0.3962406
+L 5 C_L 3 rate 0.3169925
+L 6 C_L 13 rate 0.61674
+L 7 C_L 13 rate 0.5286342
+L 8 C_L 41 rate 0.669694
+L 9 C_L 41 rate 0.5952836
+L 10 C_L 105 rate 0.6714246
+L 11 C_L 105 rate 0.610386
+L 12 C_L 105 rate 0.5595205
+L 16 C_L 1031 rate 0.6256143
+L 32 C_L 858125 rate 0.6159634
+L 64 C_L 391942610929 rate 0.6017477
+L 128 C_L 76 bits rate 0.5908438
+L 256 C_L 151 bits rate 0.5885869
+L 512 C_L 301 bits rate 0.5862833
+L 1024 C_L 600 bits rate 0.5857159
+L 2048 C_L 1199 bits rate 0.5851851

@@ -1,0 +1,8 @@
+through s=16, exact paired representations 60423
+finite horizon rows 3030
+grid t 4 prefix end 30 duplicate at 45 pairs 192
+grid t 8 prefix end 34 duplicate at 53 pairs 3072
+grid t 10 prefix end 40 duplicate at 57 pairs 12288
+grid t 12 prefix end 42 duplicate at 61 pairs 49152
+all translated grid tests 64704
+OK

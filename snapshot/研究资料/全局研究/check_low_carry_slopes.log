@@ -1,0 +1,8 @@
+u 3 mod 8 rate 7 5 states 8 edges 40 min potential -10 start -4
+  values [-4, -6, -6, 0, 0, -2, -10, -2]
+u 7 mod 8 rate 5 3 states 8 edges 40 min potential -8 start -2
+  values [0, -6, -4, -4, -2, -2, -8, 0]
+u 3 mod 32 rate 17 11 states 128 edges 2304 min potential -46 start -12
+u 19 mod 32 rate 17 11 states 128 edges 2304 min potential -46 start -20
+u 31 mod 32 rate 21 11 states 128 edges 2304 min potential -64 start -10
+direct valuation tests 19908

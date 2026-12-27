@@ -1,0 +1,7 @@
+Individual controlled prefixes checked: 210738
+n 12 y 2 max age 42 budget 0 all disjoint and no intermediate wrap 559 / 4096
+n 12 y 2 max age 42 budget 3 all disjoint and no intermediate wrap 26 / 4096
+n 15 y 2 max age 52 budget 0 all disjoint and no intermediate wrap 21133 / 32768
+n 15 y 2 max age 52 budget 3 all disjoint and no intermediate wrap 11272 / 32768
+n 18 y 2 max age 63 budget 0 all disjoint and no intermediate wrap 236710 / 262144
+n 18 y 2 max age 63 budget 4 all disjoint and no intermediate wrap 177331 / 262144

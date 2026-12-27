@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Bands.lean
+'_private.H1Bands.0.RumorH1.Bands.prefix_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Bands.0.RumorH1.Bands.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.match_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.one_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Bands.0.RumorH1.Bands.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Bands.selected' depends on axioms: [propext, Classical.choice, Quot.sound]

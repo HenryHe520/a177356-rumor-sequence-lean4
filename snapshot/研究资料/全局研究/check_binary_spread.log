@@ -1,0 +1,12 @@
+period 64 missing 22 cost4 39 alpha 21/64 beta 35/256 sum power 157/63 final 63/220
+period 128 missing 44 cost4 79 alpha 43/128 beta 75/512 sum power 103/43 final 43/146
+period 256 missing 88 cost4 155 alpha 87/256 beta 151/1024 sum power 617/261 final 261/878
+period 512 missing 175 cost4 310 alpha 87/256 beta 153/1024 sum power 205/87 final 87/292
+period 1024 missing 350 cost4 623 alpha 349/1024 beta 619/4096 sum power 2453/1047 final 1047/3500
+period 2048 missing 699 cost4 1246 alpha 349/1024 beta 621/4096 sum power 817/349 final 349/1166
+period 4096 missing 1398 cost4 2495 alpha 1397/4096 beta 2491/16384 sum power 9797/4191 final 4191/13988
+signed products 3432
+mask checks 106395
+first discrepancies 9465
+shifted blocks 1591
+PASS

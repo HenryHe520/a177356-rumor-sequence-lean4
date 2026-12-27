@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R35/H1BlockBudget.lean
+'RumorH1.BlockBudget.mass_zero' depends on axioms: [propext, Quot.sound]
+'RumorH1.BlockBudget.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.real_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

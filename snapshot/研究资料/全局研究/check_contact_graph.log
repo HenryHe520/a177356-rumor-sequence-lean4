@@ -1,0 +1,46 @@
+checked individual starts and all reversed targets through 6000
+independent reverse, layer, hits and search depths 131180 [('U', [], 118), ('V', [], 2), ('Z', [], 2)]
+independent reverse, layer, hits and search depths 131520 [('U', [], 66), ('V', [131180], 666), ('Z', [], 666)]
+independent reverse, layer, hits and search depths 131862 [('U', [], 2), ('V', [131520], 608), ('Z', [], 608)]
+limit 40000 peak live groups 299 two-step updates 3680334
+sources reaching next contact 14481 {'U': 3983, 'V': 5273, 'Z': 5225}
+distinct targets 565 {'U': 178, 'UV': 1, 'UVZ': 1, 'UZ': 3, 'V': 102, 'VZ': 168, 'Z': 112}
+U sources 3627 max indegree 530 max lag 15052 at 30112 largest lag/sqrt(target) 86.741
+V sources 129 max indegree 7 max lag 1208 at 12264 largest lag/sqrt(target) 10.9081
+Z sources 135 max indegree 3 max lag 996 at 39360 largest lag/sqrt(target) 5.1161
+VZ sources 10224 max indegree 2423 max lag 19656 at 29752 largest lag/sqrt(target) 113.956
+UV sources 2 max indegree 2 max lag 112 at 1760 largest lag/sqrt(target) 2.6697
+UZ sources 25 max indegree 16 max lag 1002 at 5760 largest lag/sqrt(target) 13.2025
+UVZ sources 339 max indegree 339 max lag 5694 at 14784 largest lag/sqrt(target) 46.8297
+V local {1: 102} full ancestry {1: 95}
+local example [4, 6] full example [4, 6]
+Z local {1: 109, 2: 3} full ancestry {1: 102, 2: 2}
+local example [6, 8, 14] full example [72, 96, 104]
+limit 300000 peak live groups 807 two-step updates 76952925
+sources reaching next contact 82180 {'U': 17039, 'V': 32592, 'Z': 32549}
+distinct targets 1616 {'U': 529, 'UV': 1, 'UVZ': 1, 'UZ': 3, 'V': 292, 'VZ': 479, 'Z': 311}
+U sources 16683 max indegree 2747 max lag 85010 at 227100 largest lag/sqrt(target) 178.3863
+V sources 367 max indegree 12 max lag 3226 at 120542 largest lag/sqrt(target) 10.9081
+Z sources 381 max indegree 6 max lag 2562 at 241256 largest lag/sqrt(target) 5.216
+VZ sources 64383 max indegree 26665 max lag 130314 at 202784 largest lag/sqrt(target) 326.2792
+UV sources 2 max indegree 2 max lag 112 at 1760 largest lag/sqrt(target) 2.6697
+UZ sources 25 max indegree 16 max lag 1002 at 5760 largest lag/sqrt(target) 13.2025
+UVZ sources 339 max indegree 339 max lag 5694 at 14784 largest lag/sqrt(target) 46.8297
+V local {1: 291, 2: 1} full ancestry {1: 282, 2: 1}
+local example [131180, 131520, 131862] full example [131180, 131520, 131862]
+Z local {1: 307, 2: 4} full ancestry {1: 298, 2: 3}
+local example [6, 8, 14] full example [72, 96, 104]
+limit 2000000 peak live groups 2050 two-step updates 1329924857
+sources reaching next contact 602671 {'U': 138000, 'V': 232181, 'Z': 232490}
+distinct targets 4311 {'U': 1402, 'UV': 1, 'UVZ': 1, 'UZ': 4, 'V': 787, 'VZ': 1248, 'Z': 868}
+U sources 137643 max indegree 36287 max lag 469012 at 1151132 largest lag/sqrt(target) 514.6259
+V sources 952 max indegree 12 max lag 10820 at 1484448 largest lag/sqrt(target) 12.841
+Z sources 1055 max indegree 6 max lag 8830 at 1982182 largest lag/sqrt(target) 8.1653
+VZ sources 462653 max indegree 113737 max lag 850552 at 1859630 largest lag/sqrt(target) 833.9701
+UV sources 2 max indegree 2 max lag 112 at 1760 largest lag/sqrt(target) 2.6697
+UZ sources 27 max indegree 16 max lag 1002 at 5760 largest lag/sqrt(target) 13.2025
+UVZ sources 339 max indegree 339 max lag 5694 at 14784 largest lag/sqrt(target) 46.8297
+V local {1: 786, 2: 1} full ancestry {1: 776, 2: 1}
+local example [131180, 131520, 131862] full example [131180, 131520, 131862]
+Z local {1: 864, 2: 4} full ancestry {1: 853, 2: 3}
+local example [6, 8, 14] full example [72, 96, 104]

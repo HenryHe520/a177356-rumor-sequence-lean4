@@ -1,0 +1,31 @@
+Complete phases, second-moment tests (roundoff <2e-10), adaptive congruences 254 338 247584
+limits at 1/4,1/2,3/4 0.53467538 0.73639986 0.88249178
+offset 1 kappa finite product to 80 terms 0.3665429010635175 half limit 0.2699221405575222
+offset 3 kappa finite product to 80 terms 0.6676520040417742 half limit 0.49165884144962946
+H 64 n 12000   name     sample   std.err
+                     one 0.081201 0.001223
+                     odd 0.082269 0.001215
+                 quarter 0.536827 0.002620
+                    half 0.734559 0.002545
+           threequarters 0.876932 0.002001
+             half_bigodd 0.733980 0.002544
+         adaptive_even_t 0.313155 0.001867
+      adaptive_even_t_c3 0.503363 0.002370
+H 256 n 8000   name     sample   std.err
+                     one 0.042300 0.000834
+                     odd 0.042752 0.000833
+                 quarter 0.539270 0.003098
+                    half 0.735247 0.003038
+           threequarters 0.886459 0.002319
+             half_bigodd 0.738355 0.003005
+         adaptive_even_t 0.281543 0.001843
+      adaptive_even_t_c3 0.492729 0.002868
+H 512 n 4000   name     sample   std.err
+                     one 0.027676 0.000755
+                     odd 0.028375 0.000746
+                 quarter 0.529371 0.004286
+                    half 0.728608 0.004276
+           threequarters 0.879282 0.003315
+             half_bigodd 0.734655 0.004261
+         adaptive_even_t 0.273294 0.002444
+      adaptive_even_t_c3 0.487546 0.004114

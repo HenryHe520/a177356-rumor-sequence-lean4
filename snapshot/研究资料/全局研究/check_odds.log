@@ -1,0 +1,5 @@
+prefix 8 1011011100111100011010100 33 [-17, 16] interval numerators 236279308 236279343 denom 33554432
+prefix 6 111111100110 18 [-10, 8] interval numerators 32386 32406 denom 4096
+t=8 folded even and odd at 16 [2, 8] [8]
+branch inclusions 1860950 near blocks 10914
+sample 177356 262144 free 259562 forced single 2378 near blocks 57

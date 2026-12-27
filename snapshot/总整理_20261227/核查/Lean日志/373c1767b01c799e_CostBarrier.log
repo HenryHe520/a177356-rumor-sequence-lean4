@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/专题调研/CostBarrier.lean
+'CantorSurvey.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorSurvey.one' depends on axioms: [propext, Quot.sound]
+'CantorSurvey.not_single_three' depends on axioms: [propext, Quot.sound]
+'CantorSurvey.earliest_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorSurvey.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+direction_equalities 39410
+iterated_recursion 1538
+partial_energies 2015232
+sign_flips 22167552
+valuation_classes 8526
+max_float_error energy_expansion 2.84e-14
+max_float_error martingale_sign 6.28e-15
+all checks passed

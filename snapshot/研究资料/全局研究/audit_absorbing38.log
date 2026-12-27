@@ -1,0 +1,7 @@
+short inverse 1024
+backwards, high orientation at distance 512 [2, 2, 4, 4, 6, 6, 6, 5, 2, 2, 0]
+zero preimages including zero 28080 processed 1093203537 largest 38756 seconds 3.594265699997777
+layers 15 earliest 274877906926 latest 274877949784 first hits 28079 extra start T arrives 194328293490 samples 48
+preimages of 512 38016 first and last 94430822 274783476104
+lift38_zeros.tsv 0d8c8b4e22d667f47737fe0a0e54771ded92d26c3550f7902d1edda9c517cbd0
+seconds 13.03 OK

@@ -1,0 +1,5 @@
+power identities 26400 positive center transitions 1100
+m rms-square gap, late center min, other max 128 1.7699251 2.3722746 0.6568509
+m rms-square gap, late center min, other max 256 1.6665835 2.3504943 0.6999174
+m rms-square gap, late center min, other max 512 1.6401829 2.3451417 0.7281299
+OK

@@ -1,0 +1,9 @@
+8 {'paths': 15796, 'near': 29866, 'same': 4400, 'stall': 943, 'problematic samples': 85, 'samples': 128}
+10 {'paths': 24441, 'near': 19104, 'same': 2995, 'stall': 599, 'problematic samples': 74, 'samples': 128}
+12 {'paths': 45613, 'near': 15751, 'same': 2174, 'stall': 353, 'problematic samples': 84, 'samples': 128}
+14 {'paths': 70809, 'near': 9827, 'same': 1380, 'problematic samples': 74, 'samples': 128, 'stall': 236}
+16 {'paths': 109010, 'near': 5997, 'same': 888, 'problematic samples': 72, 'samples': 128, 'stall': 98}
+19 {'paths': 167866, 'near': 2174, 'problematic samples': 66, 'samples': 128, 'same': 545, 'stall': 74}
+22 {'paths': 223431, 'near': 405, 'problematic samples': 38, 'samples': 128, 'same': 219, 'stall': 4}
+26 {'paths': 400473, 'same': 18, 'problematic samples': 11, 'samples': 128, 'near': 64}
+total {'paths': 1057439, 'near': 83188, 'same': 12619, 'stall': 2307, 'problematic samples': 504, 'samples': 1024}

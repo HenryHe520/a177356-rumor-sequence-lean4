@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/H1_331_Lean.zip!/H1Slope.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Slope.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1Slope.lean
+'_private.H1Slope.0.RumorH1.Slope.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Slope.slope_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Slope.0.RumorH1.Slope.transfer_lt' depends on axioms: [propext, Quot.sound]
+'RumorH1.Slope.predicted_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Slope.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Slope.predict_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Slope.distinct_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Slope.0.RumorH1.Slope.code_count' depends on axioms: [propext]
+'RumorH1.Slope.two_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Slope.scaled_count' depends on axioms: [propext, Classical.choice, Quot.sound]

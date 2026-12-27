@@ -1,0 +1,4 @@
+limit, peak grouped states: 1000000 790
+most completed marked edges, seed, end: 2 17243 54223 units [17243, 26523, 54223] marks [(17243, 24200), (26523, 33654)]
+most returns before mark, seed, end: 3 15455 55328 units [15455, 15723, 18911, 54223] marks [(54223, 55328)]
+PASS witness replay

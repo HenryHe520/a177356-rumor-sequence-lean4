@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Entropy.lean
+'_private.H1Entropy.0.RumorH1.Entropy.prod_len' depends on axioms: [propext]
+'RumorH1.Entropy.amplify' depends on axioms: [propext, Quot.sound]
+'_private.H1Entropy.0.RumorH1.Entropy.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Entropy.0.RumorH1.Entropy.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Entropy.0.RumorH1.Entropy.contradiction_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Entropy.dies_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Entropy.power_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Entropy.0.RumorH1.Entropy.zeros' depends on axioms: [propext]
+'RumorH1.Entropy.dies_iff_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Entropy.H1_iff_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

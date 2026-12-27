@@ -1,0 +1,45 @@
+n=1024 J=68 max v=0, 3-bit pairs=22/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.997670 model=0.996989 max circular error=0.00699011
+   h=    3 |Fourier|=0.866914 model=0.776026 max circular error=0.129494
+   h=    8 |Fourier|=0.233086 model=0.097918 max circular error=0.459802
+   h=   17 |Fourier|=0.088267 model=0.160334 max circular error=0.482317
+n=1027 J=75 max v=125, 3-bit pairs=28/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.998200 model=0.997724 max circular error=0.00567608
+   h=    3 |Fourier|=0.893233 model=0.826963 max circular error=0.105849
+   h=    9 |Fourier|=0.184020 model=0.081601 max circular error=0.444618
+   h=   18 |Fourier|=0.085919 model=0.191084 max circular error=0.460613
+n=4097 J=233 max v=233, 3-bit pairs=45/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999788 model=0.999771 max circular error=0.000617172
+   h=    5 |Fourier|=0.894004 model=0.863839 max circular error=0.0518092
+   h=   15 |Fourier|=0.102811 model=0.117849 max circular error=0.499939
+   h=   58 |Fourier|=0.009612 model=0.108690 max circular error=0.497098
+n=4099 J=239 max v=427, 3-bit pairs=56/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999791 model=0.999775 max circular error=0.000597151
+   h=    5 |Fourier|=0.895300 model=0.866141 max circular error=0.050182
+   h=   15 |Fourier|=0.105126 model=0.123469 max circular error=0.499945
+   h=   59 |Fourier|=0.023704 model=0.105796 max circular error=0.488429
+n=4101 J=234 max v=238, 3-bit pairs=54/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999784 model=0.999767 max circular error=0.000606415
+   h=    5 |Fourier|=0.892278 model=0.861783 max circular error=0.051798
+   h=   15 |Fourier|=0.100838 model=0.113296 max circular error=0.499937
+   h=   58 |Fourier|=0.011308 model=0.092769 max circular error=0.499439
+n=4103 J=242 max v=410, 3-bit pairs=51/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999798 model=0.999782 max circular error=0.000577204
+   h=    5 |Fourier|=0.898196 model=0.870301 max circular error=0.0486357
+   h=   16 |Fourier|=0.109600 model=0.078253 max circular error=0.495847
+   h=   60 |Fourier|=0.023348 model=0.111999 max circular error=0.493268
+n=32771 J=1445 max v=2614, 3-bit pairs=64/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999994 model=0.999994 max circular error=1.67072e-05
+   h=   13 |Fourier|=0.851220 model=0.835596 max circular error=0.0241146
+   h=   38 |Fourier|=0.154400 model=0.090488 max circular error=0.499801
+   h=  234 |Fourier|=0.005981 model=0.001625 max circular error=0.498821
+n=131075 J=4957 max v=14133, 3-bit pairs=64/64, triples 000 000 100=0
+   h=    1 |Fourier|=0.999999 model=0.999999 max circular error=1.42678e-06
+   h=   23 |Fourier|=0.868192 model=0.861207 max circular error=0.0114206
+   h=   70 |Fourier|=0.139354 model=0.095255 max circular error=0.304183
+   h=  591 |Fourier|=0.001542 model=0.001352 max circular error=0.499844
+n=524291 J=17337 max v=51273, 3-bit pairs=64/64, triples 000 000 100=0
+   h=    1 |Fourier|=1.000000 model=1.000000 max circular error=1.16835e-07
+   h=   44 |Fourier|=0.852792 model=0.848626 max circular error=0.00653779
+   h=  132 |Fourier|=0.110141 model=0.086940 max circular error=0.171179
+   h= 1511 |Fourier|=0.000855 model=0.000684 max circular error=0.499815

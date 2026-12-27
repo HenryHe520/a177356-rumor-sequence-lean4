@@ -1,0 +1,10 @@
+exact square histories through 16640: [235, 2943, 6059, 6619]
+unit / next layer, low, diagonal: 235 (392, 0, 2)
+unit / next layer, low, diagonal: 2943 (6059, 1, 1)
+unit / next layer, low, diagonal: 6059 (6619, 1, 1)
+unit / next layer, low, diagonal: 6619 (12230, 0, 2)
+closed band 16641 1050624 start 1024 two extinction checks 12230 12230
+closed band 1050625 1073807360 start 32768 two extinction checks 460536 460536
+closed band 1073807361 274878955520 start 524288 two extinction checks 3437088 3437088
+closed band 274878955521 17592194433024 start 4194304 two extinction checks 1449322158 1449322158
+PASS no square probes on [16, 17592194433024 ]

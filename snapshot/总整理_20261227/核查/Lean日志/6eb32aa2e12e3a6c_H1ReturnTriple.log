@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/A177356_H1_density.zip!/H1ReturnTriple.lean | 历史存档/归档包/A177356_H1_R24_Lean.zip!/H1ReturnTriple.lean | 历史存档/归档包/H1_331_Lean.zip!/H1ReturnTriple.lean | 历史存档/归档包/H1_351_Lean.zip!/H1ReturnTriple.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1ReturnTriple.lean
+'RumorH1.ReturnTriple.suffix_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1ReturnTriple.0.RumorH1.ReturnTriple.pref_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1ReturnTriple.0.RumorH1.ReturnTriple.suffix_of_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.ReturnTriple.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.pref_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.two_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1ReturnTriple.0.RumorH1.ReturnTriple.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ReturnTriple.no_six' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+all input graphs 4096 vertices 409 b,q,R 1 1 2 directed checks 2
+all input graphs 4096 vertices 409 b,q,R 1 2 1 directed checks 4
+all input graphs 4096 vertices 409 b,q,R 2 1 1 directed checks 12
+all input graphs 8192 vertices 770 b,q,R 1 1 2 directed checks 2
+all input graphs 8192 vertices 770 b,q,R 1 2 1 directed checks 4
+all input graphs 8192 vertices 770 b,q,R 2 1 1 directed checks 12
+all input graphs 16384 vertices 1612 b,q,R 1 1 2 directed checks 2
+all input graphs 16384 vertices 1612 b,q,R 1 2 1 directed checks 4
+all input graphs 16384 vertices 1612 b,q,R 2 1 1 directed checks 12
+all input graphs 32768 vertices 3042 b,q,R 1 1 2 directed checks 2
+all input graphs 32768 vertices 3042 b,q,R 1 2 1 directed checks 4
+all input graphs 32768 vertices 3042 b,q,R 2 1 1 directed checks 12
+triples k=2.. 196 {'terminal values': 933660, 'two-bit shifts': 465660, 'listed edges': 291330, 'reverse searches': 390, 'colour tests': 1560}
+OK

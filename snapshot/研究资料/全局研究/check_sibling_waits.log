@@ -1,0 +1,6 @@
+weights (thousandths) [1310, 2124] upper 9978991 / 10000000
+weights (thousandths) [1000, 2628] upper 9992622 / 10000000
+weights (thousandths) [2000, 3000, 3150] upper 9994431 / 10000000
+weights (thousandths) [2124, 2628, 3437] upper 9952587 / 10000000
+top carry records at length 12, including next carry 531441
+[('forced', 1442), ('pair', 2660), ('triple_0', 345), ('triple_1', 340)]

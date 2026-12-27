@@ -1,0 +1,37 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1SecondDiff.lean
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.bit_at_eq_of_bits_eq' depends on axioms: [propext, Quot.sound]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.run_succ_bit' depends on axioms: [propext, Quot.sound]
+'RumorH1.SecondDiff.second_diff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.second_diff_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.delta0_eq_ew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.second_diff_abs_upper' depends on axioms: [propext, Quot.sound]
+'RumorH1.SecondDiff.Cw_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.Dw_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.repeatWord_length' depends on axioms: [propext]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.repeatWord_mem' depends on axioms: [propext]
+'RumorH1.SecondDiff.hval_add_mul' depends on axioms: [propext, Quot.sound]
+'RumorH1.SecondDiff.Cw_repeat_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.Cw_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.Dw_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.ew_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.Cw_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.natToBits_length' depends on axioms: [propext]
+'RumorH1.SecondDiff.natToBits_mem' depends on axioms: [propext, Quot.sound]
+'RumorH1.SecondDiff.Cw_natToBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.Dw_all_zero' depends on axioms: [propext]
+'RumorH1.SecondDiff.Dw_all_one' depends on axioms: [propext, Quot.sound]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.coprime_two_of_odd' depends on axioms: [propext, Quot.sound]
+'RumorH1.SecondDiff.pigeonhole_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.exists_pow2_dvd_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.exists_minimal_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.dvd_pow_sub_one_of_dvd' depends on axioms: [propext, Quot.sound]
+'_private.H1SecondDiff.0.RumorH1.SecondDiff.minimal_order_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.SecondDiff.ew_ne_zero_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.ew_ne_zero_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.second_diff_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SecondDiff.universal_lag_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

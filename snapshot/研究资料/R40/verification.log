@@ -1,0 +1,74 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1PairDebt
+Building H1TailLift
+Building H1CommonTail
+Building H1Four
+Building H1Gate
+Building H1Double
+'PairDebt.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.restart' depends on axioms: [propext, Quot.sound]
+'PairDebt.signed_pair' depends on axioms: [propext, Quot.sound]
+'PairDebt.preserve' depends on axioms: [propext, Quot.sound]
+'PairDebt.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.two_bit_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.compose' does not depend on any axioms
+'PairDebt.join_at' does not depend on any axioms
+'PairDebt.transfer' does not depend on any axioms
+'PairDebt.odd_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.offset' depends on axioms: [propext, Quot.sound]
+'PairDebt.translate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.shifted_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.has_step' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_one' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_two' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_three' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_four' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_five' depends on axioms: [propext, Quot.sound]
+'PairDebt.choose_five' depends on axioms: [propext, Quot.sound]
+'PairDebt.box_step' depends on axioms: [propext, Quot.sound]
+'PairDebt.five_transfer' depends on axioms: [propext, Quot.sound]
+'PairDebt.growing_gap' depends on axioms: [propext, Quot.sound]
+'PairDebt.exact_kill' depends on axioms: [propext, Quot.sound]
+'PairDebt.interior' depends on axioms: [propext, Quot.sound]
+'PairDebt.gate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.gate17' does not depend on any axioms
+'PairDebt.gate122' does not depend on any axioms
+'PairDebt.clean122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.gate_lift' depends on axioms: [propext, Quot.sound]
+'PairDebt.rich_table' does not depend on any axioms
+'PairDebt.rich_seven' depends on axioms: [propext, Quot.sound]
+'PairDebt.double_seven' depends on axioms: [propext, Quot.sound]
+'PairDebt.quiet_death' depends on axioms: [propext, Quot.sound]
+'PairDebt.short_table' does not depend on any axioms
+'PairDebt.no_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.delay32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.miss_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6 modules, 45 public theorems audited
+B-B [0, 5, 7, 12, 17, 19, 23, 24, 28, 29, 31, 33, 35, 36, 40, 41, 45, 47, 52, 57, 59]
+odd pairs [0, 3, 11, 12, 20, 23, 24, 31]
+depth 5 [(8, 32)]
+depth 6 [(2, 12), (4, 2), (6, 16), (8, 4), (10, 16), (12, 2), (14, 12)]
+depth 7 [(2, 24), (4, 4), (6, 32), (8, 8), (10, 32), (12, 4), (14, 24)]
+depth 8 [(0, 26), (4, 60), (8, 82), (12, 64), (16, 24)]
+min eighth-step misses 2 at shifts [26, 230]
+q=122 actual eight groups checked 20006
+j 2 count 1 even []
+j 6 count 2 even []
+j 8 count 2 even []
+j 14 count 2 even [10904]
+j 24 count 6 even [7088]
+j 32 count 18 even [59848, 84492, 86200, 94984, 146956, 148664, 157448, 193728, 194102, 208970, 212550]
+compatible suffixes [(59848, 1028757581), (86200, 1481742413), (94984, 1632737357), (148664, 2555484237), (157448, 2706479181), (193728, 3330119757), (208970, 3592122209)]
+k=0 (r, 35-step histories) [(59848, 4), (86200, 0), (157448, 0), (208970, 0)]
+k mod 256 distribution [(0, 9), (1, 63), (2, 76), (3, 77), (4, 27), (5, 4)] sum 574
+missing k [13, 20, 61, 84, 93, 162, 189, 208, 221]
+matched history checks 1312
+prescribed prefixes through 256 bits checked 7872
+PASS

@@ -1,0 +1,68 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+'RumorH1.Lex.exact_nil' depends on axioms: [propext, Quot.sound]
+'RumorH1.Lex.exact_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.skip_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.greedy_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.greedy_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.best_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.restrict_K' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.observe_late' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.onK_word_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.best_forces_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.allDie_iff_onK_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.exact_has_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.primitive_has_word' depends on axioms: [propext]
+'RumorH1.SparseLex.mixed_live' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.onK_iff_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Excursion.probe_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Excursion.allDie_iff_word_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 33 modules, 21 public theorems audited
+Direct weighted enumeration: 3600 seed/horizon checks passed
+Inverse cross-check through 8192 passed
+16..262144 classes / LongUnit / TwoFirst: 32766 13 2
+First small visits after forced 2 (layer, value): {79: (235, 1), 235: (392, 0), 431: (1503, 1), 1503: (2943, 1), 1807: (2943, 1), 2943: (6059, 1), 6059: (6619, 1), 6619: (12230, 0), 17855: (29752, 2), 18911: (54223, 1), 30111: (54223, 1), 54223: (55328, 2), 227099: (460536, 0)}
+Counts: {1: 8, 0: 3, 2: 2}
+Probe 17855 dies at 460536 history from floor(sqrt(u)): False
+Probe 54223 dies at 155942 history from floor(sqrt(u)): False
+Lexicographic record layers from (31, 1) [392]
+Lexicographic record layers from (32, 2) [392]
+Lexicographic record layers from (207, 1) [230, 12230]
+PASS integer diagnostics

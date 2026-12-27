@@ -1,0 +1,14 @@
+phases times leaves 1376256
+g,Q,q 1 4 12 live 8192 lost 1872 fraction 0.228516 squared 6.021516
+g,Q,q 1 6 12 live 22528 lost 2416 fraction 0.107244 squared 1.230724
+g,Q,q 1 8 12 live 74752 lost 10544 fraction 0.141053 squared 0.469093
+g,Q,q 1 10 12 live 206848 lost 21328 fraction 0.10311 squared 0.225136
+g,Q,q 1 11 12 live 278368 lost 0 fraction 0.0 squared 0.036131
+g,Q,q 1 12 12 live 556736 lost 0 fraction 0.0 squared 0.0
+g,Q,q 3 4 12 live 28672 lost 8416 fraction 0.293527 squared 7.045079
+g,Q,q 3 6 12 live 74752 lost 10712 fraction 0.143301 squared 1.587822
+g,Q,q 3 8 12 live 228864 lost 21744 fraction 0.095008 squared 0.481059
+g,Q,q 3 10 12 live 696832 lost 53792 fraction 0.077195 squared 0.201143
+g,Q,q 3 11 12 live 1121376 lost 42656 fraction 0.038039 squared 0.093929
+g,Q,q 3 12 12 live 1972096 lost 0 fraction 0.0 squared 0.0
+phases times leaves 33554432

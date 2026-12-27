@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/阶段记录/verification_v2_observe/Audit.lean
+'RumorH1.Coalesce27.runScale_add' depends on axioms: [propext, Quot.sound]
+'RumorH1.Coalesce27.orbit1_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.orbit1_6n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.orbit2_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.orbit2_6n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.runScale_zero_future' depends on axioms: [propext, Quot.sound]
+'RumorH1.Coalesce27.gap_6n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.non_coalescing_coset_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.positive_and_non_coalescing_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce27.seeds_coset' does not depend on any axioms
+'RumorH1.Observe.unbounded_true' depends on axioms: [propext, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWordOn_and_longUnitDies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWord_and_longUnitDies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.theorem_8_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWord_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.mem_D' depends on axioms: [propext, Quot.sound]
+'RumorH1.Observe.allDie_iff_cohorts_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.section_10_1' depends on axioms: [propext, Classical.choice, Quot.sound]

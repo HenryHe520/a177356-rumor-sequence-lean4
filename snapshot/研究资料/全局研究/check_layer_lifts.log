@@ -1,0 +1,8 @@
+signed difference checks 699048 k, mean largest mass, maximal count [(2, np.float64(0.25), 2), (3, np.float64(0.125), 4), (4, np.float64(0.125), 8), (5, np.float64(0.070312), 16), (6, np.float64(0.070312), 32), (7, np.float64(0.044189), 64), (8, np.float64(0.044189), 128), (9, np.float64(0.029266), 256), (10, np.float64(0.029266), 512)]
+shared-prefix replica tests 300
+h, fraction positive, normalized death and mass means, rms mass 4 0.28125 0.927734 2.148438 4.20716
+h, fraction positive, normalized death and mass means, rms mass 6 0.28125 1.441528 3.493164 7.373489
+h, fraction positive, normalized death and mass means, rms mass 8 0.261719 1.431244 3.994629 9.355578
+h, fraction positive, normalized death and mass means, rms mass 10 0.26123 1.216951 4.01527 9.46717
+h, fraction positive, normalized death and mass means, rms mass 12 0.26123 1.472677 4.912128 11.650131
+phase comparisons 65416

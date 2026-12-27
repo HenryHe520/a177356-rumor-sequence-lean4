@@ -1,0 +1,25 @@
+h=1 maxP=2 D=[1,2] sumD=3
+h=2 maxP=2 D=[2,2] sumD=8
+h=3 maxP=4 D=[2,4] sumD=28
+h=4 maxP=4 D=[4,8] sumD=96
+h=5 maxP=8 D=[6,16] sumD=346
+h=6 maxP=8 D=[12,24] sumD=1232
+h=7 maxP=16 D=[18,48] sumD=4446
+h=8 maxP=16 D=[36,80] sumD=15856
+h=9 maxP=16 D=[72,160] sumD=58792
+h=1 (layers, sum_sq, max) zero=(1, 1, 1) one=(1, 1, 1)
+h=2 (layers, sum_sq, max) zero=(2, 2, 1) one=(1, 4, 2)
+h=3 (layers, sum_sq, max) zero=(2, 8, 2) one=(2, 8, 2)
+h=4 (layers, sum_sq, max) zero=(4, 16, 2) one=(2, 32, 4)
+h=5 (layers, sum_sq, max) zero=(7, 40, 4) one=(4, 64, 4)
+h=6 (layers, sum_sq, max) zero=(14, 80, 4) one=(6, 192, 8)
+h=7 (layers, sum_sq, max) zero=(24, 192, 4) one=(12, 384, 8)
+h=8 (layers, sum_sq, max) zero=(48, 384, 4) one=(20, 1024, 12)
+h=9 (layers, sum_sq, max) zero=(67, 1136, 8) one=(40, 2048, 12)
+close_pair_checks 347344
+determinant_pairs 960960
+exact_trajectories 1022
+linearized_pairs 232896
+period_increment_sums 216
+true_state_events 1031162
+all integer checks passed

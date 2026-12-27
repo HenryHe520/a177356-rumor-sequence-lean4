@@ -1,0 +1,12 @@
+power loops 999 controlled segments 200000
+rational pruning 33752 prefixes, positive 240 nonvacuous bounds 130
+exact split checks {'real': 2331, 'modular': 1458, 'edges': 3276, 'pairs': 538083}
+M 6 nonempty cells 6 total 13 w max 5 j max 3 first A [8, 2, 2, 0, 0]
+M 12 nonempty cells 21 total 105 w max 9 j max 7 first A [14, 24, 16, 20, 18]
+M 24 nonempty cells 122 total 15597 w max 21 j max 13 first A [38, 194, 658, 1330, 2074]
+M 32 nonempty cells 276 total 858125 w max 29 j max 20 first A [58, 528, 2892, 10442, 27188]
+M 48 nonempty cells 720 total 329460145 w max 46 j max 33 first A [100, 1294, 8684, 40912, 150624]
+M 64 nonempty cells 1317 total 391942610929 w max 62 j max 43 first A [104, 1688, 15848, 114576, 688516]
+M 80 nonempty cells 2141 total 157500180890827 w max 78 j max 54 first A [112, 2248, 28634, 280640, 2158138]
+M 96 nonempty cells 3173 total 125268769620790399 w max 93 j max 66 first A [128, 3488, 62372, 791130, 7513536]
+paired integer-flip checks 78

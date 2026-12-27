@@ -1,0 +1,15 @@
+parameters 0 1 2048 0 17 -1 hits 21441 pairs 34939 windows 70 fixed 697 373
+parameters 0 1 2048 0 17 1 hits 21441 pairs 34939 windows 70 fixed 697 373
+parameters 2 7 4096 5 13 -1 hits 41050 pairs 67026 windows 70 fixed 1365 733
+parameters 2 7 4096 5 13 1 hits 42132 pairs 67258 windows 70 fixed 1345 722
+parameters 5 12 4096 29 31 -1 hits 40380 pairs 66530 windows 70 fixed 1365 700
+parameters 5 12 4096 29 31 1 hits 41142 pairs 67179 windows 70 fixed 1381 709
+parameters 13 27 8192 9 17 -1 hits 81299 pairs 133859 windows 70 fixed 2694 1399
+parameters 13 27 8192 9 17 1 hits 81853 pairs 134070 windows 70 fixed 2720 1472
+parameters 17 41 16384 21 101 -1 hits 163171 pairs 267830 windows 70 fixed 5299 2883
+parameters 17 41 16384 21 101 1 hits 163097 pairs 267940 windows 70 fixed 5403 2883
+bins 4096 226 287 256
+bins 32768 967 1102 1024
+bins 262144 3968 4244 4096
+bins 2097152 16113 16699 16384
+Counter({'denominators': 2229600, 'joint': 1141570, 'hits': 697006, 'inputs': 69632, 'cases': 1514, 'brute': 250})

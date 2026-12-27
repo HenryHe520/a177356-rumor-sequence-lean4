@@ -1,0 +1,15 @@
+5 4 2
+6 5 2
+7 5 3
+8 6 3
+9 5 3
+10 6 3
+11 6 6
+12 7 6
+13 6 6
+14 7 6
+15 7 6
+16 8 6
+checked 441468 starts 285 windows
+27 rows 54 first at (11821568, 0, 24864130) next (99519008, 0, 17537614) last i with both distances >=i 11821545 exceptions 23
+28 rows 50 first at (99519008, 0, 26249194) next (110766826, 0, 37118356) last i with both distances >=i 99518982 exceptions 26

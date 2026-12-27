@@ -1,0 +1,24 @@
+l 1 m 1 groups 0 orbits 0 remain 0 max b,p 0 0 edges 0 seconds 0.0
+chain 1 arcs 0 longest 0 example []
+l 2 m 2 groups 0 orbits 0 remain 0 max b,p 0 0 edges 0 seconds 0.0
+chain 2 arcs 0 longest 1 example [(1, 3)]
+l 3 m 3 groups 5 orbits 5 remain 1 max b,p 3 2 edges 3 seconds 0.0
+chain 3 arcs 0 longest 1 example [(1, 3)]
+l 4 m 5 groups 12 orbits 12 remain 2 max b,p 5 4 edges 8 seconds 0.0
+chain 4 arcs 0 longest 1 example [(1, 3)]
+l 5 m 8 groups 24 orbits 33 remain 7 max b,p 21 6 edges 73 seconds 0.02
+chain 5 arcs 1 longest 2 example [(1, 3), (1, 9)]
+l 6 m 12 groups 38 orbits 53 remain 8 max b,p 21 10 edges 84 seconds 0.03
+chain 6 arcs 1 longest 2 example [(1, 3), (1, 9)]
+l 7 m 18 groups 108 orbits 184 remain 18 max b,p 45 18 edges 356 seconds 0.1
+chain 7 arcs 1 longest 2 example [(1, 3), (1, 9)]
+l 8 m 28 groups 207 orbits 580 remain 48 max b,p 189 21 edges 3456 seconds 0.19
+chain 8 arcs 7 longest 3 example [(1, 3), (1, 9), (1, 27)]
+l 9 m 42 groups 526 orbits 1694 remain 116 max b,p 441 42 edges 16012 seconds 0.42
+chain 9 arcs 7 longest 3 example [(1, 3), (1, 9), (1, 27)]
+l 10 m 64 groups 861 orbits 3798 remain 229 max b,p 1539 60 edges 86821 seconds 0.6
+chain 10 arcs 11 longest 3 example [(1, 3), (1, 9), (1, 27)]
+l 11 m 97 groups 2014 orbits 10527 remain 485 max b,p 1911 90 edges 238793 seconds 1.39
+chain 11 arcs 20 longest 4 example [(1, 3), (1, 9), (1, 27), (5, 1539)]
+l 12 m 148 groups 4059 orbits 30464 remain 1162 max b,p 8379 147 edges 1691276 seconds 3.49
+chain 12 arcs 46 longest 4 example [(1, 3), (1, 9), (1, 27), (5, 1539)]

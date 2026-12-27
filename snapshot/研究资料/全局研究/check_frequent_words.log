@@ -1,0 +1,12 @@
+degree drops 11975
+factorial valuation checks 377
+non-unit p runs 253
+shifted exact k-bit runs 1063
+strict step increases 6631
+window congruences 47760
+wrapped parameter checks 4950
+k, shift, D1, J = 32768 101 57 1152
+leading four bits after 1, even and odd j (small-side words)
+[46, 44, 33, 27, 38, 28, 29, 33, 36, 33, 20, 33, 34, 30, 28, 27]
+[38, 47, 40, 44, 41, 32, 22, 33, 37, 26, 32, 30, 16, 22, 32, 26]
+all integer checks passed

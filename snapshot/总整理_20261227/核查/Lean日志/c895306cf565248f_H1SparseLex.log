@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R28/H1SparseLex.lean
+'RumorH1.SparseLex.restrict_K' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.observe_late' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.onK_word_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.best_forces_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.allDie_iff_onK_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.exact_has_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.primitive_has_word' depends on axioms: [propext]
+'RumorH1.SparseLex.mixed_live' depends on axioms: [propext, Quot.sound]
+'RumorH1.SparseLex.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SparseLex.onK_iff_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

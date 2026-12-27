@@ -1,0 +1,13 @@
+real (T,j,h,g,y) cases 276 total first entries 105
+H 6 residues 512 triple checks 1536
+cut 2 early late gap joint 435 224 464 160
+cut 3 early late gap joint 480 352 512 320
+cut 5 early late gap joint 496 496 512 480
+H 8 residues 4096 triple checks 12288
+cut 2 early late gap joint 3042 1792 2944 1280
+cut 3 early late gap joint 3400 2688 3712 1984
+cut 5 early late gap joint 3760 3840 4096 3504
+H 10 residues 32768 triple checks 98304
+cut 2 early late gap joint 22900 15488 19712 6336
+cut 3 early late gap joint 25904 24320 25856 15040
+cut 5 early late gap joint 29456 27200 32768 24144

@@ -1,0 +1,14 @@
+Admissible 7-bit pairs
+0100101 1001100
+1011010 0110011
+Check the two forbidden periodic residues
+p=1 depths 8 8
+successful p 993 max ratio 1260/1249 between 1249/1024 315/256
+depth counts by maximum rank
+8 2
+16 3
+32 18
+64 110
+128 472
+256 993
+all certificates passed

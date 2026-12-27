@@ -1,0 +1,14 @@
+exact target checks 24048
+full h=8 sample=2000 mean predicted [0.67841, 0.44754, 0.17714] mean observed [0.682, 0.47688, 0.36992] RMSE [0.02671, 0.07989, 0.22797]
+full h=12 sample=1800 mean predicted [0.67668, 0.45095, 0.1878] mean observed [0.67694, 0.46711, 0.33735] RMSE [0.024, 0.066, 0.18856]
+full h=16 sample=1000 mean predicted [0.68644, 0.46585, 0.20322] mean observed [0.68575, 0.47615, 0.32994] RMSE [0.01888, 0.05271, 0.15951]
+full h=20 sample=160 mean predicted [0.67735, 0.46046, 0.2084] mean observed [0.67697, 0.46879, 0.31455] RMSE [0.01559, 0.04173, 0.1327]
+sampled h=32 layers=1000 targets=128 mean predicted [0.68651, 0.47121, 0.21762] mean observed [0.68699, 0.47835, 0.29959] RMSE [0.0225, 0.03849, 0.10185]
+sampled h=64 layers=800 targets=128 mean predicted [0.6889, 0.47623, 0.22581] mean observed [0.69047, 0.48239, 0.28007] RMSE [0.02271, 0.03603, 0.07511]
+sampled h=128 layers=700 targets=192 mean predicted [0.69867, 0.49127, 0.24425] mean observed [0.69944, 0.49392, 0.27516] RMSE [0.01679, 0.02536, 0.04657]
+interval 0 0.125 count 58 predicted empty 0.709192 observed 0.733657
+interval 0.125 0.25 count 125 predicted empty 0.459441 observed 0.496208
+interval 0.25 0.5 count 237 predicted empty 0.23406 observed 0.277338
+interval 0.5 0.75 count 150 predicted empty 0.091505 observed 0.118194
+interval 0.75 1.0 count 83 predicted empty 0.033359 observed 0.047691
+interval 1.0 100.0 count 47 predicted empty 0.009468 observed 0.013076

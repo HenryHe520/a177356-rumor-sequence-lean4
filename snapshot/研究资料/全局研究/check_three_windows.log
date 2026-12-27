@@ -1,0 +1,15 @@
+cases 19110
+delayed 888
+dyadic D=0 1456
+dyadic D=1 1120
+dyadic D=2 672
+dyadic other 1680
+endpoint 142
+even nondyadic 6656
+immediate 3418
+inverse words 18484
+odd 7384
+tiny 742
+maximum error * 1e6, floored 1133707
+maximum forward delay 7
+maximum inverse delay 11

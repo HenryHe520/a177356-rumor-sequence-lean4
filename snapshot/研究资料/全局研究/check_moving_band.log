@@ -1,0 +1,12 @@
+comparison cuts 7394 extra beyond rounded filter 19
+H 64 steps 172 remain 24 central 8 [(-26, -23), (-1, 2)] clear (30, 3, 32)
+H 100 steps 278 remain 26 central 13 [(-48, -45), (-13, -10), (37, 41)] clear (46, -9, 36)
+H 256 steps 744 remain 27 central 7 [(-98, -96), (0, 3)] clear (125, 4, 128)
+H 777 steps 2303 remain 31 central 11 [(-344, -342), (-70, -67), (335, 338)] clear (401, -66, 334)
+H 1000 steps 2972 remain 35 central 8 [(-361, -358), (33, 36)] clear (464, 37, 500)
+H 1536 steps 4578 remain 32 central 12 [(-665, -662), (-116, -113), (694, 697)] clear (806, -112, 693)
+H 1777 steps 5301 remain 35 central 8 [(-433, -430), (365, 368)] clear (794, -429, 364)
+H 4096 steps 12256 remain 36 central 8 [(-1564, -1561), (1, 4)] clear (2044, 5, 2048)
+H 9999 steps 29961 remain 41 central 8 [(-2380, -2377), (2133, 2136)] clear (4509, -2376, 2132)
+H 100000 steps 299958 remain 45 central 12 [(-44690, -44687), (-9713, -9710), (41992, 41995)] clear (51701, -9709, 41991)
+H 1000000 steps 2999952 remain 53 central 8 [(-338312, -338310), (64939, 64943)] clear (435057, 64944, 500000)

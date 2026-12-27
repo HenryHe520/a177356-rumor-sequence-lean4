@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Prices.lean
+'_private.H1Prices.0.RumorH1.Prices.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Prices.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Prices.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Prices.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Prices.mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

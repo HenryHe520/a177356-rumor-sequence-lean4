@@ -1,0 +1,76 @@
+layer bits 17 counts beyond cutoff on 37571 layers maximum 38 elapsed 33.48
+k 1 sum 131072 per layer 1.0 avg steps 1.999992 L1 7.6e-06 latest 18
+k 2 sum 131074 per layer 1.0000152587890625 avg steps 4.000587 L1 8.59e-05 latest 29
+k 3 sum 131085 per layer 1.0000991821289062 avg steps 6.001716 L1 0.0001084 latest 30
+k 4 sum 131079 per layer 1.0000534057617188 avg steps 8.001366 L1 0.0002762 latest 31
+k 5 sum 131093 per layer 1.0001602172851562 avg steps 10.002723 L1 0.0006858 latest 36
+k 6 sum 131200 per layer 1.0009765625 avg steps 12.009634 L1 0.0015834 latest 36
+k 7 sum 130740 per layer 0.997467041015625 avg steps 13.981643 L1 0.0027092 latest 39
+k 8 sum 130569 per layer 0.9961624145507812 avg steps 15.978732 L1 0.0047895 latest 44
+k 9 sum 130243 per layer 0.9936752319335938 avg steps 17.947329 L1 0.0079238 latest 43
+layer bits 16 counts beyond cutoff on 16224 layers maximum 31 elapsed 41.49
+k 1 sum 65536 per layer 1.0 avg steps 1.999985 L1 1.53e-05 latest 17
+k 2 sum 65541 per layer 1.0000762939453125 avg steps 4.001572 L1 0.0001229 latest 26
+k 3 sum 65536 per layer 1.0 avg steps 6.000458 L1 0.0003153 latest 26
+k 4 sum 65589 per layer 1.0008087158203125 avg steps 8.009056 L1 0.0009333 latest 26
+k 5 sum 65593 per layer 1.0008697509765625 avg steps 10.011038 L1 0.0013839 latest 31
+k 6 sum 65654 per layer 1.001800537109375 avg steps 12.022938 L1 0.0037394 latest 34
+k 7 sum 65934 per layer 1.006072998046875 avg steps 14.031198 L1 0.0074394 latest 35
+k 8 sum 66277 per layer 1.0113067626953125 avg steps 16.049338 L1 0.0122125 latest 37
+layer bits 15 counts beyond cutoff on 6345 layers maximum 23 elapsed 43.5
+k 1 sum 32768 per layer 1.0 avg steps 1.999969 L1 3.05e-05 latest 16
+k 2 sum 32765 per layer 0.999908447265625 avg steps 4.000031 L1 0.0004433 latest 26
+k 3 sum 32759 per layer 0.999725341796875 avg steps 5.996551 L1 0.0007149 latest 26
+k 4 sum 32726 per layer 0.99871826171875 avg steps 7.984386 L1 0.0014954 latest 24
+k 5 sum 32792 per layer 1.000732421875 avg steps 10.003842 L1 0.0016534 latest 27
+k 6 sum 32737 per layer 0.999053955078125 avg steps 12.003268 L1 0.0039716 latest 32
+k 7 sum 32444 per layer 0.9901123046875 avg steps 13.965109 L1 0.0140731 latest 34
+layer bits 14 counts beyond cutoff on 4026 layers maximum 30 elapsed 44.03
+k 1 sum 16384 per layer 1.0 avg steps 1.999939 L1 6.1e-05 latest 15
+k 2 sum 16393 per layer 1.00054931640625 avg steps 4.007503 L1 0.0005679 latest 22
+k 3 sum 16399 per layer 1.00091552734375 avg steps 6.015428 L1 0.0021251 latest 25
+k 4 sum 16448 per layer 1.00390625 avg steps 8.040674 L1 0.0039942 latest 26
+k 5 sum 16361 per layer 0.99859619140625 avg steps 9.996883 L1 0.0036906 latest 28
+k 6 sum 16432 per layer 1.0029296875 avg steps 12.017162 L1 0.0061276 latest 30
+k 7 sum 16328 per layer 0.99658203125 avg steps 13.959762 L1 0.0121857 latest 35
+layer bits 13 counts beyond cutoff on 1671 layers maximum 21 elapsed 44.18
+k 1 sum 8192 per layer 1.0 avg steps 1.999878 L1 0.0001221 latest 14
+k 2 sum 8197 per layer 1.0006103515625 avg steps 4.009028 L1 0.0007534 latest 21
+k 3 sum 8226 per layer 1.004150390625 avg steps 6.048505 L1 0.0041698 latest 25
+k 4 sum 8203 per layer 1.0013427734375 avg steps 8.028648 L1 0.006283 latest 26
+k 5 sum 8193 per layer 1.0001220703125 avg steps 10.007323 L1 0.0048121 latest 27
+k 6 sum 8197 per layer 1.0006103515625 avg steps 12.013908 L1 0.0107575 latest 31
+layer bits 12 counts beyond cutoff on 1061 layers maximum 18 elapsed 44.23
+k 1 sum 4096 per layer 1.0 avg steps 1.999756 L1 0.0002441 latest 13
+k 2 sum 4099 per layer 1.000732421875 avg steps 4.008051 L1 0.0008774 latest 18
+k 3 sum 4092 per layer 0.9990234375 avg steps 5.988025 L1 0.0024719 latest 18
+k 4 sum 4087 per layer 0.997802734375 avg steps 7.963298 L1 0.0083008 latest 21
+k 5 sum 4085 per layer 0.997314453125 avg steps 9.983354 L1 0.014267 latest 25
+k 6 sum 4115 per layer 1.004638671875 avg steps 12.024787 L1 0.0228131 latest 29
+layer bits 11 counts beyond cutoff on 394 layers maximum 17 elapsed 44.25
+k 1 sum 2048 per layer 1.0 avg steps 1.999512 L1 0.0004883 latest 12
+k 2 sum 2039 per layer 0.99560546875 avg steps 3.958313 L1 0.0043945 latest 13
+k 3 sum 2040 per layer 0.99609375 avg steps 5.957353 L1 0.0058594 latest 18
+k 4 sum 2019 per layer 0.98583984375 avg steps 7.866766 L1 0.0166016 latest 18
+k 5 sum 2040 per layer 0.99609375 avg steps 9.931863 L1 0.0198805 latest 23
+layer bits 10 counts beyond cutoff on 232 layers maximum 15 elapsed 44.26
+k 1 sum 1024 per layer 1.0 avg steps 1.999023 L1 0.0009766 latest 11
+k 2 sum 1035 per layer 1.0107421875 avg steps 4.105314 L1 0.0108185 latest 19
+k 3 sum 1050 per layer 1.025390625 avg steps 6.202857 L1 0.0287161 latest 22
+k 4 sum 1018 per layer 0.994140625 avg steps 8.065815 L1 0.0422974 latest 23
+k 5 sum 992 per layer 0.96875 avg steps 10.081653 L1 0.0739316 latest 24
+layer bits 9 counts beyond cutoff on 84 layers maximum 10 elapsed 44.27
+k 1 sum 512 per layer 1.0 avg steps 1.998047 L1 0.0019531 latest 10
+k 2 sum 509 per layer 0.994140625 avg steps 3.960707 L1 0.0091553 latest 14
+k 3 sum 495 per layer 0.966796875 avg steps 5.781818 L1 0.033905 latest 16
+k 4 sum 492 per layer 0.9609375 avg steps 7.711382 L1 0.0390625 latest 15
+layer bits 8 counts beyond cutoff on 76 layers maximum 11 elapsed 44.28
+k 1 sum 256 per layer 1.0 avg steps 1.996094 L1 0.0039062 latest 9
+k 2 sum 261 per layer 1.01953125 avg steps 4.122605 L1 0.0229492 latest 13
+k 3 sum 256 per layer 1.0 avg steps 5.9375 L1 0.0419922 latest 14
+k 4 sum 274 per layer 1.0703125 avg steps 8.310219 L1 0.1228333 latest 17
+layer bits 7 counts beyond cutoff on 22 layers maximum 6 elapsed 44.28
+k 1 sum 128 per layer 1.0 avg steps 1.992188 L1 0.0078125 latest 8
+k 2 sum 123 per layer 0.9609375 avg steps 3.780488 L1 0.0390625 latest 10
+k 3 sum 131 per layer 1.0234375 avg steps 5.908397 L1 0.0859375 latest 12
+checked starts 34359337152

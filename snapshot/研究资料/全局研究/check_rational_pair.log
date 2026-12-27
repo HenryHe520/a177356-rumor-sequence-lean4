@@ -1,0 +1,12 @@
+9 {'histories': 51924, 'pairs': 36967, 'early': 9214, 'mixed': 6684, 'later': 26634, 'late aligned': 21069, 'exceptional j>7': 254, 'layers': 256}
+10 {'histories': 57814, 'pairs': 26776, 'early': 9525, 'later': 17128, 'mixed': 4306, 'late aligned': 12945, 'exceptional j>7': 244, 'layers': 256}
+12 {'histories': 70574, 'pairs': 15620, 'early': 9598, 'exceptional j>7': 170, 'later': 6022, 'mixed': 1921, 'late aligned': 4101, 'layers': 256}
+14 {'histories': 82480, 'pairs': 11597, 'early': 9574, 'later': 2023, 'mixed': 737, 'exceptional j>7': 88, 'late aligned': 1286, 'layers': 256}
+16 {'histories': 91858, 'pairs': 10408, 'early': 9640, 'exceptional j>7': 35, 'later': 768, 'late aligned': 590, 'mixed': 178, 'layers': 256}
+18 {'histories': 103216, 'pairs': 9745, 'early': 9620, 'exceptional j>7': 10, 'later': 125, 'mixed': 87, 'late aligned': 38, 'layers': 256}
+20 {'histories': 114192, 'pairs': 9715, 'early': 9604, 'exceptional j>7': 3, 'later': 111, 'late aligned': 110, 'mixed': 1, 'layers': 256}
+24 {'histories': 131446, 'pairs': 9642, 'early': 9642, 'exceptional j>7': 0, 'layers': 256}
+28 {'histories': 152834, 'pairs': 9619, 'early': 9619, 'exceptional j>7': 0, 'layers': 256}
+34 {'histories': 194602, 'pairs': 9591, 'early': 9591, 'exceptional j>7': 0, 'layers': 256}
+42 {'histories': 235408, 'pairs': 9597, 'early': 9597, 'exceptional j>7': 0, 'layers': 256}
+total {'histories': 1286348, 'pairs': 159277, 'early': 105224, 'mixed': 13914, 'later': 52811, 'late aligned': 40139, 'exceptional j>7': 804, 'layers': 2816}

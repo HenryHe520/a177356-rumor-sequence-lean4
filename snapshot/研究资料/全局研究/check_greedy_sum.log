@@ -1,0 +1,13 @@
+enumerated constrained words 295230
+u 128 m 156 gap 28 max run 2 roots 129
+n=128 left [129, 131, 133, 134, 136, 138, 140, 142, 144, 151, 154, 156]
+n=128 right [130, 133, 134, 135, 137, 139, 141, 143, 144, 152, 156]
+checked all positive full-grid numerators through 8191
+u 211 m 236 gap 25 max run 2 roots 212
+u 256 m 284 gap 28 max run 2 roots 257
+u 512 m 540 gap 28 max run 3 roots 513
+u 1024 m 1056 gap 32 max run 3 roots 1025
+u 2048 m 2086 gap 38 max run 3 roots 2049
+u 4096 m 4136 gap 40 max run 3 roots 4097
+u 8192 m 8236 gap 44 max run 3 roots 8193
+OK

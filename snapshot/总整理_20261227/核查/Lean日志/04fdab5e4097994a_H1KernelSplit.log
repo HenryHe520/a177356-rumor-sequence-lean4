@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R30/H1KernelSplit.lean
+'RumorH1.KernelSplit.wide_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.mirror_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.k1_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1KernelSplit.0.RumorH1.KernelSplit.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.split_at_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.KernelSplit.first_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

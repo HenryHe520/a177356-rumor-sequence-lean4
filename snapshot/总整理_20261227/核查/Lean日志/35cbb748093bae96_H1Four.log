@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/A177356_H1_archive_R01-R23.zip!/A177356_H1/H1Four.lean | 历史存档/归档包/A177356_H1_density.zip!/H1Four.lean | 历史存档/归档包/A177356_H1_R24_Lean.zip!/H1Four.lean | 历史存档/归档包/H1_331_Lean.zip!/H1Four.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Four.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1Four.lean | 历史存档/归档包/H1_Gemini.zip!/H1Four.lean
+'RumorH1.Four.branchA_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.branchB_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.firstReturn4_iff_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.wfollow_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.wfollow_affine_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.ew_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.ew_zero_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.branch_word_coefficients' does not depend on any axioms
+'RumorH1.Four.run_four_eq' depends on axioms: [propext, Quot.sound]
+'RumorH1.Four.rem3_lt_succ' depends on axioms: [propext, Quot.sound]
+'RumorH1.Four.branchA_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.branchB_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.firstReturn4_iff_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.wfollow_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.wfollow_affine_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.hval_pos' depends on axioms: [propext, Quot.sound]
+'RumorH1.Four.ew_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.ew_zero_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Four.branch_word_coefficients' does not depend on any axioms

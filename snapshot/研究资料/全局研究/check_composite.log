@@ -1,0 +1,11 @@
+odd q through 5001 plus selected prime powers times 15
+maximizers 15000
+nontrivial maximizing step 1537
+factorizations 30450
+b and Q overlap 402
+mixed coprime and ramified in Q 338
+divisor comparisons 125582
+polynomial coordinates 60900
+gcd after division 30450
+full differences in original modulus 91350
+PASS: exact identities and finite inequalities only

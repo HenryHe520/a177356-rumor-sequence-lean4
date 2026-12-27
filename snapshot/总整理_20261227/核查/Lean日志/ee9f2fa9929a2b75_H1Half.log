@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/H1_331_Lean.zip!/H1Half.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Half.lean
+'_private.H1Half.0.RumorH1.Half.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Half.dies_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Half.0.RumorH1.Half.blocks' depends on axioms: [propext, Quot.sound]
+'RumorH1.Half.dies_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Half.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Half.dies_iff_square' depends on axioms: [propext, Classical.choice, Quot.sound]

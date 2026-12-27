@@ -1,0 +1,10 @@
+'DirectedSeam.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSeam.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSeam.lexSmall' does not depend on any axioms
+'DirectedSeam.lexFull' does not depend on any axioms
+'DirectedSeam.isoZero' does not depend on any axioms
+'DirectedSeam.isoOne' does not depend on any axioms
+'DirectedSeam.physicalLex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSeam.physicalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSeam.physicalOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSeam.both' depends on axioms: [propext, Classical.choice, Quot.sound]

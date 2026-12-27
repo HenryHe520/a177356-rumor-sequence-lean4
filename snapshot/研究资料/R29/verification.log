@@ -1,0 +1,87 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+'RumorH1.Columns.col_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_pos' depends on axioms: [propext, Quot.sound]
+'RumorH1.Columns.words_head' depends on axioms: [propext]
+'RumorH1.Columns.col_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_nil' depends on axioms: [propext, Quot.sound]
+'RumorH1.Columns.col_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.unit_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.bill_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.zero_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.one_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.hits_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.first_one' depends on axioms: [propext, Quot.sound]
+'RumorH1.Renewal.signal_iff_dies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.signal_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Renewal.allDie_iff_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ParityTest.lower' depends on axioms: [propext, Quot.sound]
+'RumorH1.ParityTest.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ParityTest.hits_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ParityTest.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ParityTest.inconsistent_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ParityTest.allDie_iff_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SquareBand.twoFirst_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SquareBand.history_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SquareBand.band_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SquareBand.probe_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.SquareBand.square_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 40 modules, 28 public theorems audited
+Direct product checks: 1870
+Both integer columns, forced unit bits and survival equivalence: 893952 horizons
+Seed 207 1 rows m,A,B,bill0,hits,parity,compatible
+(219, 0, 1, 0, 0, 0, True)
+(230, 1, 0, 1, 0, 0, True)
+(12230, 19, 0, 18, 1, 1, False)
+Seed 4926 2464 rows m,A,B,bill0,hits,parity,compatible
+(4927, 0, 1, 0, 0, 0, True)
+(5448, 1, 0, 1, 0, 0, True)
+(5531, 1, 2, 1, 0, 0, True)
+(6936, 3, 0, 3, 0, 0, True)
+Seed 32 2 rows m,A,B,bill0,hits,parity,compatible
+(79, 0, 1, 0, 0, 0, True)
+(235, 0, 2, 0, 0, 0, True)
+(392, 2, 0, 1, 1, 1, False)
+PASS independent coefficient tests

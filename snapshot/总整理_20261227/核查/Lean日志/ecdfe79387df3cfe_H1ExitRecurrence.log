@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1ExitRecurrence.lean
+'_private.H1ExitRecurrence.0.RumorH1.ExitRecurrence.digit_zero_or_one' depends on axioms: [propext]
+'_private.H1ExitRecurrence.0.RumorH1.ExitRecurrence.digit_restart' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitRecurrence.0.RumorH1.ExitRecurrence.exitAt_restart_iff' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitRecurrence.0.RumorH1.ExitRecurrence.bits_eq_of_digit_eq' depends on axioms: [propext, Quot.sound]
+'_private.H1ExitRecurrence.0.RumorH1.ExitRecurrence.exists_minimal_pos_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RumorH1.ExitRecurrence.mismatch_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitRecurrence.zero_or_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitRecurrence.zero_or_exit_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ExitRecurrence.dies_iff_eventually_no_exit' depends on axioms: [propext, Classical.choice, Quot.sound]

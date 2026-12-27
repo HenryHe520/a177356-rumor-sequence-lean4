@@ -1,0 +1,12 @@
+q 3 all within 1/q 3 exact integral 1
+q 7 all within 1/q 3 exact integral 1
+q 15 all within 1/q 3 exact integral 1
+q 31 all within 1/q 3 exact integral 1
+q 63 all within 1/q 3 exact integral 3
+q 127 all within 1/q 3 exact integral 1
+q 157 all within 1/q 11 exact integral 1
+q 255 all within 1/q 3 exact integral 1
+exact slope identities 16383 near-integer shift checks 386
+Fourier products and bit changes 480
+local block comparisons 109425
+nontrivial matched prefix comparisons 2477 odd-part comparisons 2187

@@ -1,0 +1,9 @@
+h n 3 3 mean mass 0.5 increment 0.4375 odd/even gap 0.25
+h n 4 3 mean mass 0.5 increment 0.375 odd/even gap 0.125
+h n 5 4 mean mass 0.375 increment 0.265625 odd/even gap 0.0625
+h n 6 5 mean mass 0.5 increment 0.3017578 odd/even gap 0.1015625
+h n 7 6 mean mass 0.5 increment 0.2285156 odd/even gap 0.0742188
+h n 8 6 mean mass 0.5234375 increment 0.2456055 odd/even gap 0.0537109
+h n 9 7 mean mass 0.4980469 increment 0.2255554 odd/even gap 0.0773926
+h n 10 8 mean mass 0.5029297 increment 0.1875305 odd/even gap 0.0527954
+{'quarter cycles': 10000, 'moments': 699048, 'lifted sums': 73488, 'frequency tests': 3376, 'formal pairs': 699040} ok

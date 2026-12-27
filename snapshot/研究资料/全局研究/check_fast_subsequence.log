@@ -1,0 +1,14 @@
+u,R,w 1 1 1 j0,K,M 0 1 1 shift 0 checked 1618689
+u,R,w 1/3 2 1 j0,K,M 6 6 18 shift 0 checked 1249944
+u,R,w 4/3 2 1 j0,K,M 2 6 18 shift 1 checked 165635
+u,R,w 1/3 2 2 j0,K,M 6 6 12 shift 0 checked 1249944
+u,R,w 1/7 3 3 j0,K,M 1260 1260 3780 shift 0 checked 213149
+u,R,w 1/5 4 4 j0,K,M 60 60 240 shift 0 checked 962289
+u,R,w 3/5 4 4 j0,K,M 24 60 1200 shift 1 checked 87755
+u,R,w 1/9 6 6 j0,K,M 6 6 12 shift 0 checked 165635
+u,R,w 1/3 4 12 j0,K,M 6 6 24 shift 0 checked 1249944
+u,R,w 1/7 6 18 j0,K,M 1260 1260 22680 shift 0 checked 66265
+u,R,w 1/15 8 4 j0,K,M 60 60 240 shift 0 checked 87755
+u,R,w 2/15 8 4 j0,K,M 40 60 3600 shift 1 checked 87755
+u,R,w 1/13 12 6 j0,K,M 900900 900900 5405400 shift 0 checked 13564
+families 55 needed prime shift 3 terms 12790573

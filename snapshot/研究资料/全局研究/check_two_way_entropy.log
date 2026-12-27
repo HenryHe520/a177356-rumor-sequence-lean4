@@ -1,0 +1,4 @@
+direction 1 cutoffs, dyadics, stopped 2769 636 0
+direction -1 cutoffs, dyadics, stopped 2769 599 26
+disjoint selections, covered intervals 1800 123091
+binary machines incl. direction and initial state 64 words tested 16384 type groups 1620

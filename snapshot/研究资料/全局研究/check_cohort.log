@@ -1,0 +1,12 @@
+naive 2048 pair batch 1 seeds 254 live 214 dead 40
+naive 4096 pair batch 17 seeds 510 live 427 dead 83
+naive 8192 pair batch 64 seeds 1022 live 740 dead 282
+naive 16384 pair batch 103 seeds 2046 live 917 dead 1129
+aggregate rows 31 distinct marked layers 34 marked starts 1725339
+four largest layers [(227462111, 698006), (302467995, 590192), (86394911, 314430), (5494683, 120121)]
+unfinished second segment 6267 [(7328, 'V'), (14040, 'V'), (17855, 'U'), (29752, 'V'), (40030, 'V'), (155942, 'V'), (460536, 'Z')]
+unfinished second segment 202751 [(215648, 'V'), (338366, 'V'), (504799, 'U'), (539947, 'U'), (1025582, 'V'), (1047128, 'V'), (3254286, 'Z')]
+unfinished second segment 461995 [(462502, 'V'), (486054, 'V'), (550939, 'U'), (659488, 'V'), (1025582, 'V'), (1047128, 'V'), (3254286, 'Z')]
+from 536870912 317170336 starts 1404 events [(753950542, 'Z')]
+from 536870912 533538242 starts 11871069 events [(753950542, 'V'), (1449322158, 'Z')]
+OK

@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Rounding.lean
+'RumorH1.Rounding.step_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.range_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Rounding.0.RumorH1.Rounding.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.slope_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.unit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Rounding.no_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

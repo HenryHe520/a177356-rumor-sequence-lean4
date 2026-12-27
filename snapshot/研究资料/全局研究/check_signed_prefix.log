@@ -1,0 +1,7 @@
+tables {'upper': 560, 'lower': 448}
+forced prefix 1000 -357 32 steps 2950 latest offset 2593 positions 390 states 780
+forced prefix 1536 -112 693 steps 4555 latest offset 4443 positions 806 states 1612
+forced prefix 9999 -2376 2132 steps 29935 latest offset 27559 positions 4509 states 9018
+block H 777 radius 3 span 3057 unresolved []
+block H 1536 radius 3 span 6090 unresolved []
+block H 1777 radius 3 span 7054 unresolved []

@@ -1,0 +1,80 @@
+nu 1 h 2 classes 2
+nu 2 h 2 classes 1
+nu 3 h 4 classes 2
+nu 4 h 4 classes 1
+nu 5 h 8 classes 8
+nu 6 h 12 classes 64
+nu 7 h 8 classes 2
+nu 8 h 12 classes 16
+nu 9 h 12 classes 8
+nu 10 h 12 classes 4
+nu 11 h 16 classes 32
+nu 12 h 16 classes 16
+nu 13 h 16 classes 8
+nu 14 h 16 classes 4
+nu 15 h 16 classes 2
+nu 16 h 20 classes 16
+nu 17 h 20 classes 8
+nu 18 h 20 classes 4
+nu 19 h 24 classes 32
+nu 20 h 24 classes 16
+nu 21 h 24 classes 8
+nu 22 h 24 classes 4
+fringe 2 scanned 2 gap 0 power -2
+fringe 4 scanned 13 gap 2 power -1
+fringe 6 scanned 32 gap 10 power -1
+fringe 10 scanned 288 gap 69 power 1
+fringe 12 scanned 324 gap 290 power 1
+fringe 14 scanned 1216 gap 722 power 2
+fringe 18 scanned 11808 gap 1225 power 5
+fringe 20 scanned 4980 gap 4926 power 5
+fringe 22 scanned 19792 gap 19210 power 5
+fringe 26 scanned 307744 gap 5077 power 11
+fringe 28 scanned 20420 gap 20346 power 11
+fringe 30 scanned 81504 gap 41310 power 12
+fringe 38 scanned 10583552 gap 382882 power 17
+fringe 42 scanned 6126752 gap 133621 power 22
+fringe 44 scanned 534660 gap 534546 power 22
+fringe 46 scanned 2138368 gap 74294 power 27
+fringe 50 scanned 1189472 gap 155737 power 30
+fringe 52 scanned 623156 gap 623022 power 30
+fringe 54 scanned 2492304 gap 1271610 power 31
+fringe 58 scanned 20346656 gap 564469 power 36
+fringe 60 scanned 2258116 gap 2257962 power 36
+fringe 62 scanned 9032096 gap 408110 power 41
+lift 23 26 18 26 4 min choices 2
+lift 27 30 18 30 2 min choices 2
+lift 31 36 26 38 8 min choices 2
+lift 37 42 26 42 4 min choices 2
+lift 43 46 26 46 2 min choices 2
+lift 47 50 38 50 4 min choices 2
+lift 51 54 38 54 2 min choices 2
+lift 55 58 38 58 4 min choices 2
+lift 59 62 38 62 2 min choices 2
+lift 63 64 46 78 2 min choices 2
+two-bit endings covered
+paired gap 3 8 [4, 2, 2]
+paired gap 4 8 [4, 2, 2]
+paired gap 5 16 [8, 4, 2, 2]
+paired gap 6 16 [12, 2, 2]
+paired gap 7 16 [8, 4, 2, 2]
+paired gap 8 16 [12, 2, 2]
+paired gap 9 16 [12, 2, 2]
+paired gap 10 16 [12, 2, 2]
+paired gap 11 24 [16, 4, 2, 2]
+paired gap 12 24 [16, 4, 2, 2]
+paired gap 13 24 [16, 4, 2, 2]
+paired gap 14 24 [16, 4, 2, 2]
+paired gap 15 24 [16, 4, 2, 2]
+paired gap 16 24 [20, 2, 2]
+paired gap 17 24 [20, 2, 2]
+paired gap 18 24 [20, 2, 2]
+paired gap 19 32 [24, 4, 2, 2]
+paired gap 20 32 [24, 4, 2, 2]
+paired gap 21 32 [24, 4, 2, 2]
+paired gap 22 32 [24, 4, 2, 2]
+paired gap 23 32 [28, 2, 2]
+paired gap 24 32 [28, 2, 2]
+paired gap 25 32 [28, 2, 2]
+paired gap 26 32 [28, 2, 2]
+certified v through 134217726

@@ -1,0 +1,9 @@
+b 1 range 2 10000 prime count 1229 last prime 9973 max gap 36 first at 9551 9587 span 512 admissible starts 1 first pair 2184 2200
+through 537133057 candidates 8
+through 1074003969 candidates 15
+through 1610874881 candidates 33
+through 2147745793 candidates 39
+through 2684616705 candidates 50
+through 3221487617 candidates 56
+through 3758358529 candidates 63
+b 2 range 2 4294967296 prime count 203280221 last prime 4294967291 max gap 336 first at 3842610773 3842611109 span 512 admissible starts 75 first pair 160018722 160018752

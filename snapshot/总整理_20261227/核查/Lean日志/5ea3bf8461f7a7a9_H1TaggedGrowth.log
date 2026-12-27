@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R34/H1TaggedGrowth.lean
+'RumorH1.TaggedGrowth.one_lower' depends on axioms: [propext, Quot.sound]
+'RumorH1.TaggedGrowth.one_upper' depends on axioms: [propext, Quot.sound]
+'RumorH1.TaggedGrowth.one_marks' depends on axioms: [propext, Quot.sound]
+'RumorH1.TaggedGrowth.lower' depends on axioms: [propext, Quot.sound]
+'RumorH1.TaggedGrowth.upper' depends on axioms: [propext, Quot.sound]
+'RumorH1.TaggedGrowth.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

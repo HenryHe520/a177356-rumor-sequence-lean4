@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1CoalesceCounterexample.lean
+'RumorH1.Coalesce49.runScale_add' depends on axioms: [propext, Quot.sound]
+'RumorH1.Coalesce49.orbit1_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce49.orbit1_6n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce49.orbit2_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce49.orbit2_6n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Coalesce49.runScale_zero_future' depends on axioms: [propext, Quot.sound]
+'RumorH1.Coalesce49.non_coalescing_coset_49' depends on axioms: [propext, Classical.choice, Quot.sound]

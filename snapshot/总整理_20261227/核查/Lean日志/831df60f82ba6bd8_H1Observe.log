@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Observe.lean
+'RumorH1.Observe.unbounded_true' depends on axioms: [propext, Quot.sound]
+'_private.H1Observe.0.RumorH1.Observe.raw_zero_of_dies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Observe.0.RumorH1.Observe.all_dies_common_time' depends on axioms: [propext, Quot.sound]
+'_private.H1Observe.0.RumorH1.Observe.step_eventually_large' depends on axioms: [propext, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWordOn_and_longUnitDies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWord_and_longUnitDies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.theorem_8_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.allDie_iff_obsWord_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.mem_D' depends on axioms: [propext, Quot.sound]
+'RumorH1.Observe.allDie_iff_cohorts_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Observe.section_10_1' depends on axioms: [propext, Classical.choice, Quot.sound]

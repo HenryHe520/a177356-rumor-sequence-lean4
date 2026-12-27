@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R36/H1TailLift.lean
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

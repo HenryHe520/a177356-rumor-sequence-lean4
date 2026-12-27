@@ -1,0 +1,18 @@
+h 1 third 5/2 var_over_h2 1/4
+h 2 third 4 var_over_h2 0
+h 3 third 7 var_over_h2 1/12
+h 4 third 10 var_over_h2 1/16
+h 5 third 29/2 var_over_h2 9/100
+h 6 third 19 var_over_h2 1/12
+h 7 third 391/16 var_over_h2 67/784
+h 8 third 239/8 var_over_h2 39/512
+h 9 third 589/16 var_over_h2 35/432
+additive_faces 74648
+direct_triples_checked 4399360
+face_directions 6561
+first_difference_words 3029220
+high_lift_values 87376
+subgroup_comparisons 1620
+subgroup_lifts 3584
+third_moments 9
+OK

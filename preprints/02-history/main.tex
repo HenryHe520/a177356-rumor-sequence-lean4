@@ -1,0 +1,395 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor,fancyhdr,titlesec}
+\definecolor{navy}{HTML}{1B4378}
+\definecolor{slate}{HTML}{424C5B}
+\definecolor{rulegray}{HTML}{B4BFC9}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,bookmarksnumbered=true,
+  pdfauthor={Henry He},pdftitle={Reverse multiplicity and one-sided prediction for the binary rumor sequence},
+  pdfkeywords={rumor sequence, A177356, entropy, reverse multiplicity, finite-state prediction, Lean 4}]{hyperref}
+\usepackage{bookmark}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape\color{slate}Reverse multiplicity and one-sided prediction}
+\fancyhead[R]{\footnotesize\scshape\color{slate}Henry He}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{rulegray}\hrule height \headrulewidth width \headwidth \vskip-\headrulewidth}}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{16pt plus 4pt minus 3pt}{6pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 3pt minus 2pt}{4pt plus 1pt}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2em}
+\linespread{1.05}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\HH}{\mathsf H}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\lgl}{\log_2}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\name}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\repo}{\url{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+  {\LARGE\bfseries Reverse multiplicity and one-sided prediction\\[3pt]
+  for the binary rumor sequence\par}
+  \vspace{4mm}
+  {\large Henry He}\\[3pt]
+  {\small\itshape Beijing Institute of Technology, Beijing, China}\\[3pt]
+  {\small \href{https://orcid.org/0009-0002-4021-070X}{ORCID 0009-0002-4021-070X}
+  \enspace$\cdot$\enspace Preprint v1\enspace$\cdot$\enspace\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\end{center}
+\vspace{1mm}
+\begin{quote}\small
+\noindent\textbf{Abstract.}
+How many binary quotient words can lead to the same terminal state in a running modulus recursion? We prove that even the relaxed congruence for a history of length $h$ has at most $2^{o(h)}$ solutions, uniformly in the terminal layer and residue. A collision count at a fixed word combines with an entropy estimate across several window lengths inside a single maximal fiber. The resulting bound has two consequences. A cohort of order $t$ retains $t^{1-o(1)}$ distinct endpoints after $O(\log t)$ steps. On every integer orbit a deterministic rule can recover the most recent quotient bit from a fixed number of low bits of the layer and state with arbitrarily small long-run error. In the opposite direction a previously established entropy bound obstructs prediction on any surviving orbit. We give a Lean~4 verification of the finite decoder inequalities. The universal termination question remains open.
+\end{quote}
+
+\section{The inverse problem}\label{sec:intro}
+
+In the binary case of the running modulus recursion of Dearden and Metzger~\cite{dm}, take integers $t\ge1$ and $1\le z_t\le t$. At each subsequent layer $m>t$, define
+\begin{equation}\label{eq:step}
+ 2z_{m-1}=m b_m+z_m,\qquad 0\le z_m<m,\qquad b_m\in\bits.
+\end{equation}
+The bit $b_m$ is the quotient on entry into layer $m$. After the first zero all states and bits vanish. For $z_t=1$ the number of steps to this first zero, when finite, is the term $a(t)$ of OEIS A177356~\cite{oeis}. We use \textbf{H1} for the assertion that every allowed integer seed eventually reaches zero.
+
+Suppose we know $z_S=r$ and ask for the preceding $h$ bits, with $S\ge t+h$. Encode the most recent bit at the low end, so that $x_j=b_{S-j}$ and $x=\sum_{0\le j<h}2^jx_j$. Iterating~\eqref{eq:step} gives the integer equality
+\begin{equation}\label{eq:exact}
+ 2^h z_{S-h}=r+Sx-W(x),\qquad W(x)=\sum_{0\le j<h}j\,2^j x_j.
+\end{equation}
+For arbitrary integers $S,r$ set
+\begin{align}
+ F_{S,h}(x)&=Sx-W(x)\pmod {2^h},\nonumber\\
+ L_h(S,r)&=\#\{0\le x<2^h:F_{S,h}(x)\equiv-r\pmod {2^h}\},
+ &M_h&=\max_{S,r} L_h(S,r).\label{eq:hist}
+\end{align}
+Each word of length $h$ is identified with an integer in $[0,2^h)$. We have $M_0=L_0(S,r)=1$. Both parameters may be reduced modulo $2^h$ in the maximum. We call the words in~\eqref{eq:hist} \emph{formal histories}. They satisfy the divisibility requirement in~\eqref{eq:exact} with no restrictions on intermediate states.
+
+Earlier work~\cite[\S7]{he} bounded the fraction of residues admitting any history at all. The present question concerns the largest number of words above one residue. Its answer also bounds how much information about the past one can lose in a forward step.
+
+\begin{thm}[Uniform reverse multiplicity]\label{thm:main}
+For $\ell_1 u=\lgl u$ and $\ell_{j+1}u=\lgl(\ell_j u)$, as $h\to\infty$,
+\begin{equation}\label{eq:rate}
+ \log_2 M_h=O\left(h\,\frac{\ell_3 h}{\ell_2 h}\right)=o(h).
+\end{equation}
+\end{thm}
+
+\begin{thm}[Recovery of the entering bit]\label{thm:decoder}
+For each $K\ge1$ there is a function $g_K:(\ZZ/2^K\ZZ)^2\to\bits$ independent of the seed such that, for all $s\ge t+K$ and $D\ge1$, the number
+\[
+ E=\#\{m:s<m\le s+D,\quad g_K(m\bmod 2^K,z_m\bmod 2^K)\ne b_m\}
+\]
+satisfies
+\begin{equation}\label{eq:mistakes}
+ K E\le D\lgl M_K+\sum_{j=1}^{K-1}\lgl M_j .
+\end{equation}
+Consequently, for each $\varepsilon>0$ there exist fixed $K$ and $D_0$ for which $E/D\le\varepsilon$ on every such interval of length $D\ge D_0$.
+\end{thm}
+
+The two results are unconditional. In Section~\ref{sec:forward} we compare the second with the forward prediction bound of~\cite[\S6]{he}. The comparison only applies to a hypothetical orbit that always stays positive.
+
+\section{Collision counts and a finite entropy bound}\label{sec:entropy}
+
+All entropies and logarithms are in bits. For a finite random variable $U$ with masses $p_u$, write $\HH(U)=-\sum_{u:p_u>0}p_u\lgl p_u$. Conditional entropy is the average over conditioning values, and $I(U;V)=\HH(V)-\HH(V\mid U)$. We use the chain rule, the bound by the logarithm of the support size, and the fact that conditioning decreases entropy on average. These follow by factoring joint probabilities and applying concavity of the logarithm.
+
+\subsection{An average with the word fixed}
+For $k\ge1$ let
+\[
+ R_k(a,y)=\#\{0\le x<2^k:F_{a,k}(x)=F_{a,k}(y)\}.
+\]
+This is the size of the fiber containing $y$. The next identity holds for each $y$ separately, which will allow the distribution of words to be arbitrary.
+
+\begin{lem}\label{lem:avg}
+For every integer $y$ in $[0,2^k)$,
+\[
+ 2^{-k}\sum_{a=0}^{2^k-1}R_k(a,y)=1+k/2 .
+\]
+\end{lem}
+\begin{proof}
+Fix $x\ne y$ and let $d$ be the exponent of $2$ in $x-y$. The low $d$ bits agree, so $W(x)-W(y)$ is divisible by $2^d$. The congruence
+\[
+ a(x-y)\equiv W(x)-W(y)\pmod {2^k}
+\]
+has exactly one solution modulo $2^{k-d}$ after division by $2^d$, since the remaining coefficient of $a$ is odd. Its probability under a uniform $a$ modulo $2^k$ is $2^{d-k}$. There are $2^{k-d-1}$ choices of $x$ with this $d$. Each $d=0,\ldots,k-1$ contributes $1/2$, and $x=y$ contributes one.
+\end{proof}
+
+\begin{lem}[Correlated observations]\label{lem:joint}
+Suppose $(A,Y)$ has an arbitrary joint law $P$ on pairs of $k$-bit words with $A$ uniform. Then
+\begin{equation}\label{eq:decouple}
+ \EE_P\lgl R_k(A,Y)\le I(A;Y)+\lgl(1+k/2).
+\end{equation}
+\end{lem}
+\begin{proof}
+Let $Q$ be the product of the two marginals. By Lemma~\ref{lem:avg}, $\EE_Q R_k=1+k/2$. On the support of $P$, both $Q$ and $R_k$ are positive. Since $I(A;Y)=\EE_P\lgl(P/Q)$ by expansion, Jensen's inequality gives
+\[
+ \EE_P\lgl R_k-I(A;Y)
+ =\EE_P\lgl\left(R_k\frac{Q}{P}\right)
+ \le\lgl\sum_{P(a,y)>0}R_k(a,y)Q(a,y)
+ \le\lgl(1+k/2).
+\]
+\end{proof}
+
+\subsection{Observing different lengths in the same fiber}
+
+Take $H=2^n$ with $n\ge1$. Fix one $S,r$ attaining $M_H$, and choose a word $X=(X_0,\ldots,X_{H-1})$ uniformly from the corresponding fiber in~\eqref{eq:hist}. Let $J$ be independent and uniform on $\{0,\ldots,H-1\}$. For $1\le w\le H$ define
+\[
+ Y_w=\sum_{i=0}^{w-1}2^i X_{(J+i)\bmod H},\qquad
+ e_w=\frac{\HH(Y_w)}w,\qquad
+ \theta=\frac{\HH(X)}H=\frac{\lgl M_H}H.
+\]
+The random phase $A_k=(S-J)\bmod 2^k$ is uniform for $1\le k\le n$, since $2^k\mid H$. It can be correlated with $Y_k$ even though $X$ and $J$ are independent.
+
+\begin{prop}[Finite window inequality]\label{prop:window}
+For integers $1\le k\le n$, $q\ge2$ with $qk\le H$, the same choice of $X,J$ satisfies
+\begin{equation}\label{eq:window}
+ \theta\le e_k-e_{qk}+\frac1q+\frac{\lgl(1+k/2)}k+\frac{2(k-1)}H .
+\end{equation}
+\end{prop}
+\begin{proof}
+Reveal the context $C=(J,X_0,\ldots,X_{J-1})$. First consider $J+k\le H$. In the defining congruence for the fiber, the integer
+\[
+ U_J=r+\sum_{i<J}(S-i)2^iX_i
+\]
+is divisible by $2^J$. After moving the known low part to the right and dividing by $2^J$ we obtain $F_{A_k,k}(Y_k)\equiv-U_J/2^J\bmod 2^k$. Hence, conditional on this context, $Y_k$ lies in a fixed fiber whose size is $R_k(A_k,Y_k)$ for every possible value of $Y_k$. The $k-1$ values of $J$ that cross the end of the word have conditional entropy at most $k$. Since $\lgl R_k\ge0$, Lemma~\ref{lem:joint} gives
+\begin{equation}\label{eq:upper}
+ \HH(Y_k\mid C)\le I(A_k;Y_k)+\lgl(1+k/2)+k(k-1)/H.
+\end{equation}
+
+For the opposite inequality put $d_i=\HH(X_i\mid X_0,\ldots,X_{i-1})$, so $0\le d_i\le1$ and $\sum_i d_i=H\theta$. For $J=j$ with $j+k\le H$ the chain rule gives the conditional entropy $\sum_{i=j}^{j+k-1}d_i$ after averaging over the revealed prefix. Summing these expressions over $0\le j\le H-k$ counts each $d_i$ at most $k$ times. Relative to counting each $d_i$ exactly $k$ times, there are $kH-k(H-k+1)=k(k-1)$ omissions. Discarding the nonnegative entropy of the other windows yields
+\begin{equation}\label{eq:lower}
+ \HH(Y_k\mid C)\ge k\theta-k(k-1)/H.
+\end{equation}
+
+Finally split $Y_{qk}$ into $q$ consecutive blocks of length $k$. For the block at offset $ik$ its phase is $(A_k-ik)\bmod 2^k$, even across the circular join, since $2^k\mid H$. This phase is a bijective function of $A_k$, and shifting $J$ by $ik$ modulo $H$ preserves its uniform distribution independently of $X$. Each block thus has conditional entropy $\HH(Y_k\mid A_k)$ given $A_k$. By the chain rule,
+\[
+ qk e_{qk}\le\HH(A_k)+q\HH(Y_k\mid A_k)
+ =k+q\bigl(ke_k-I(A_k;Y_k)\bigr).
+\]
+Hence $I(A_k;Y_k)/k\le e_k-e_{qk}+1/q$. Combining this with~\eqref{eq:upper} and~\eqref{eq:lower} proves~\eqref{eq:window}.
+\end{proof}
+
+\section{The maximum and its effect on coalescence}\label{sec:cohort}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $H=2^n$ take integers $q\ge2$ and $d\ge1$ with $q^{d-1}\le n$ and $q^d\le H$. Apply Proposition~\ref{prop:window} at $k=1,q,\ldots,q^{d-1}$. The contributions $e_k-e_{qk}$ sum to $e_1-e_{q^d}\le1$. This cancellation uses a common maximal fiber for all the observations. Moreover,
+\[
+ \sum_{i=0}^{d-1}\frac{\lgl(1+q^i/2)}{q^i}
+ \le \sum_{i=0}^\infty\frac{i+1}{2^i}=4 ,
+\]
+because $\lgl(1+x/2)/x$ decreases for $x>0$ by concavity of $\lgl(1+x/2)$ and its value zero at the origin. Averaging now gives
+\begin{equation}\label{eq:dyadic}
+ \frac{\lgl M_H}{H}\le\frac5d+\frac1q+\frac{2n}H.
+\end{equation}
+For large $n$, put $q=\lceil\lgl n\rceil$ and $d=\lfloor\lgl n/\lgl q\rfloor$. Then $q^d\le n$, and the right side is $O((\lgl\lgl n)/\lgl n)$.
+
+For positive integers $a,b$, split any word at its low $a$ bits. The identity
+\[
+ F_{S,a+b}(u+2^a v)\equiv Su-W(u)+2^a\bigl((S-a)v-W(v)\bigr)\pmod{2^{a+b}}
+\]
+shows that there are at most $M_a$ choices of $u$ and then at most $M_b$ choices of $v$. Thus $M_{a+b}\le M_aM_b$. For general large $h$, use $H=2^{\lfloor(\lgl h)/2\rfloor}$, $h=pH+r'$ with $0\le r'<H$. Then
+\[
+ \frac{\lgl M_h}h\le\frac{\lgl M_H}H+\frac{H}{h}.
+\]
+Here $n=\lfloor(\lgl h)/2\rfloor$, so $(\lgl\lgl n)/\lgl n=O(\ell_3 h/\ell_2 h)$ and the last error is $O(h^{-1/2})$. This proves~\eqref{eq:rate}.
+\end{proof}
+
+\subsection{Image sizes and actual endpoints}
+
+Write $D(S,h)$ for the cardinality of the image of $F_{S,h}$. Counting all $2^h$ input words gives $D(S,h)\ge 2^h/M_h$. For $S\ge h$, Theorem~\ref{thm:main} and the support estimate in~\cite[\S7]{he} therefore give
+\[
+ 2^{h-o(h)}\le D(S,h)\ll 2^h\left(\frac{\log_2(2+h)}{h}\right)^{43/171}.
+\]
+Thus the image occupies a vanishing fraction of the residue classes but has exponential growth rate one in base two. For fixed $r$ we can instead count the layers permitting a history ending with quotient one. Each odd $x<2^h$ determines exactly one class of $S$ modulo $2^h$ for~\eqref{eq:hist}, since $x$ is invertible. There are at least $2^{h-1}/M_h$ such layer classes for $h\ge1$.
+
+\begin{cor}[Logarithmic windows]\label{cor:cohort}
+Let $B\subseteq\{1,\ldots,t\}$ consist of distinct initial states at layer $t$. After $h\ge1$ steps of~\eqref{eq:step}, the number of distinct positive endpoints is at least
+\begin{equation}\label{eq:cohort}
+ \frac{|B|}{M_h}-1 .
+\end{equation}
+If $|B|=t^{1-o(1)}$ and $h=O(\log t)$ as $t\to\infty$, there are still $t^{1-o(1)}$ distinct positive endpoints.
+\end{cor}
+\begin{proof}
+Fix a terminal state, including possibly zero. Each initial state leading to it gives a word counted in~\eqref{eq:hist}, and the endpoint and word determine the initial state by~\eqref{eq:exact}. This also holds when an earlier visit to zero forces all subsequent bits to be zero. Each endpoint thus accounts for at most $M_h$ seeds. Excluding the zero endpoint costs at most one. Finally $\lgl M_h=o(\log t)$ uniformly for $1\le h\le C\log t$ with fixed $C$, by separating bounded $h$ from large $h$ in Theorem~\ref{thm:main}.
+\end{proof}
+
+\section{A decoder using only low bits}\label{sec:decoder}
+
+\subsection{The rule}
+For $j\ge1$ and $c\in\bits$ define
+\begin{equation}\label{eq:branch}
+ A_j(c;m,r)=
+ \begin{cases}
+ L_{j-1}\bigl(m-1,(r+mc)/2\bigr),&2\mid r+mc,\\
+ 0,&2\nmid r+mc .
+ \end{cases}
+\end{equation}
+Splitting $x=c+2y$ in~\eqref{eq:hist} uses $W(c+2y)=2W(y)+2y$ and gives
+\begin{equation}\label{eq:split}
+ L_j(m,r)=A_j(0;m,r)+A_j(1;m,r).
+\end{equation}
+This identity counts formal histories with prescribed low bit. In particular $A_j(c;m,r)$ only uses $m,r$ modulo $2^j$, since division of an even integer by two loses just one bit of precision.
+
+For each $c$ the rule computes a product over depths,
+\[
+ T_K(c;m,r)=\prod_{j=1}^K A_j(c;m,r).
+\]
+Set $g_K$ equal to one if $T_K(1;m,r)>T_K(0;m,r)$ and zero otherwise. Both products depend only on the two residues modulo $2^K$. This defines a single lookup table for every layer and every seed.
+
+\paragraph{Example.}
+From $z_3=1$ the next three states are $2,4,2$. At $m=6$, $r=2$, the candidates for $z_5$ are $1$ and $4$. Both extend one step farther back, to $3$ and $2$ respectively at layer $4$. An odd state at an even layer has no predecessor. Hence for $K=3$ the two lists of branch counts are $(1,1,0)$ and $(1,1,2)$. The rule recovers $b_6=1$ even though the final step alone allowed both branches.
+
+\subsection{The cost of an error}
+Let $\Phi_K(m,r)=\prod_{j=0}^{K-1}L_j(m,r)$. On an orbit satisfying~\eqref{eq:step}, write $\Phi_m=\Phi_K(m,z_m)$ with $K$ fixed, and let $\delta_m$ be one if the decoder errs and zero otherwise.
+
+\begin{lem}\label{lem:step}
+At every step $m>t$,
+\begin{equation}\label{eq:price}
+ 2^{K\delta_m}\Phi_{m-1}\le \Phi_m L_K(m,z_m).
+\end{equation}
+\end{lem}
+\begin{proof}
+Write $a_j=A_j(b_m;m,z_m)$ and $d_j=A_j(1-b_m;m,z_m)$. The actual transition gives $a_j=L_{j-1}(m-1,z_{m-1})$. Thus $\prod_{j=1}^K a_j=\Phi_{m-1}$ and, by~\eqref{eq:split}, $\prod_{j=1}^K(a_j+d_j)=\Phi_m L_K(m,z_m)$. This proves~\eqref{eq:price} for a correct guess. In case of error the actual product is no larger than its competitor. Multiplying $4a_jd_j\le(a_j+d_j)^2$ over all depths gives
+\[
+ \left(2^K\prod_j a_j\right)^2
+ \le 4^K\prod_j a_jd_j
+ \le\left(\prod_j(a_j+d_j)\right)^2.
+\]
+Taking the nonnegative square root gives the claim even when a factor vanishes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:decoder}]
+The actual path witnesses $L_j(m,z_m)\ge1$ whenever $m\ge t+j$. All potentials from $s$ to $s+D$ are therefore positive. Multiply~\eqref{eq:price} for $m=s+1,\ldots,s+D$ and cancel the intervening potentials to obtain
+\begin{equation}\label{eq:tel}
+ 2^{K E}\Phi_s
+ \le\Phi_{s+D}\prod_{m=s+1}^{s+D} L_K(m,z_m)
+ \le M_K^D \prod_{j=0}^{K-1} M_j .
+\end{equation}
+Since $\Phi_s\ge1$ and $M_0=1$, taking logarithms proves~\eqref{eq:mistakes}. Also $M_j\le2^j$, so
+\[
+ \frac ED\le\frac{\lgl M_K}{K}+\frac{K-1}{2D}.
+\]
+By Theorem~\ref{thm:main} choose $K$ large enough to make the first term at most $\varepsilon/2$, then $D_0$ large enough to do the same for the second.
+\end{proof}
+
+The order of these choices matters. The assertion concerns arbitrarily small error for large fixed tables. It makes no assertion of exact recovery at every layer, and the table can have $2^{2K}$ entries.
+
+\section{What the same information reveals about the future}\label{sec:forward}
+
+This section states explicitly the input from the earlier paper. Suppose an orbit of~\eqref{eq:step} survives forever. For every fixed $v\ge1$, the empirical entropy of the next $v$ bits under a uniform sample of $N$ consecutive positions starting at a fixed position satisfies
+\begin{equation}\label{eq:prior}
+ \liminf_{N\to\infty}\HH_N(b_{m+1},\ldots,b_{m+v})\ge v/2 .
+\end{equation}
+This is the block entropy assertion of~\cite[\S6]{he}. A change of the fixed starting position affects the empirical law by $O(1/N)$ in total variation. Theorem~\ref{thm:main} and Theorem~\ref{thm:decoder} above do not use~\eqref{eq:prior}.
+
+Fix $k\ge1$ and $\ell\ge0$, take $m$ uniformly in $\{t+k,\ldots,t+k+N-1\}$, and write
+\[
+ P_m=m\bmod 2^k,\qquad Z_m=z_m\bmod 2^k,\qquad
+ B_m^\ell=(b_{m+1},\ldots,b_{m+\ell}).
+\]
+The tuple $B_m^0$ is empty. All entropies below refer to this empirical sampling.
+
+\begin{prop}\label{prop:forward}
+Under~\eqref{eq:prior} at every fixed length,
+\begin{align}
+ \liminf_{N\to\infty}\HH_N(Z_m,B_m^\ell\mid P_m)
+ &\ge (k+\ell)/2-\lgl M_k,\label{eq:joint}\\
+ \liminf_{N\to\infty}\HH_N(b_{m+\ell+1}\mid P_m,Z_m,B_m^\ell)
+ &\ge 1/2 .\label{eq:cond}
+\end{align}
+In particular, any fixed binary prediction rule using $(P_m,Z_m,B_m^\ell)$ for $b_{m+\ell+1}$ has limiting inferior error proportion at least $p_*$, where $0<p_*<1/2$ and
+\[
+ h_2(p_*)=1/2,\qquad h_2(p)=-p\lgl p-(1-p)\lgl(1-p).
+\]
+\end{prop}
+\begin{proof}
+First fix $v\ge1$. Split a word of length $qv$ beginning at $m-k+1$ into $q$ successive $v$-bit blocks, with $q$ fixed. Include $P_m$ at a cost of at most $k$ bits. For block $i$, conditioning on $P_m$ is equivalent to conditioning on $P_{m+iv}$ because translation by $iv$ is invertible modulo $2^k$. The empirical block and phase law differs from that of block zero and its phase by $O(qv/N)$ in total variation. Continuity of entropy on the fixed finite alphabets and subadditivity now give
+\[
+ \HH_N(B_{m-k}^{qv})
+ \le k+q\,\HH_N(B_{m-k}^v\mid P_m)+o(1).
+\]
+Take the lower limit in $N$ using~\eqref{eq:prior}, divide by $q$, and let $q\to\infty$. This yields a lower bound $v/2$ for the limiting inferior conditional block entropy. Take $v=k+\ell$. Given $P_m,Z_m$, the first $k$ bits of this block, read in reverse order, are among at most $M_k$ candidates by~\eqref{eq:exact}. The remaining $\ell$ bits are $B_m^\ell$. The chain rule therefore gives~\eqref{eq:joint}.
+
+For the second assertion set $U_m=(P_m,Z_m,B_m^\ell)$. The data $(U_m,b_{m+\ell+1})$ determine $U_{m+1}$, because $z_{m+1}\equiv2z_m-(m+1)b_{m+1}\bmod 2^k$. For $\ell=0$ the input bit supplies $b_{m+1}$, and for $\ell>0$ it enters at the end of the stored block. For fixed $q$, the chain rule thus gives
+\begin{align*}
+ \HH_N(B_{m+\ell}^q)
+ &\le 2k+\ell+\sum_{i=0}^{q-1}\HH_N(b_{m+\ell+i+1}\mid U_{m+i})\\
+ &=2k+\ell+q\,\HH_N(b_{m+\ell+1}\mid U_m)+o(1).
+\end{align*}
+Here we used the same continuity argument for fixed shifts. Applying~\eqref{eq:prior}, then letting $q$ tend to infinity, proves~\eqref{eq:cond}. Given $U_m$, the error indicator of any fixed predictor determines the target and conversely. Its unconditional entropy is $h_2(e_N)$ for empirical error $e_N$, an upper bound for the conditional entropy. The monotonicity of $h_2$ on $[0,1/2]$ gives the stated lower bound.
+\end{proof}
+
+For $\ell=0$ the state information is exactly the pair used by the reverse decoder. Predicting $b_{m+1}$ and reconstructing $b_m$ are different tasks. Their contrasting bounds give no contradiction to survival.
+
+\section{Formal scope and finite checks}\label{sec:lean}
+\setlength{\parskip}{0pt}
+\renewcommand{\paragraph}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+
+The companion file \name{BackwardRead.lean} imports \name{Std}. Its predicate \name{Valid} requires the bit bound and affine identity in~\eqref{eq:step}. It defines \name{hist} on natural numbers by~\eqref{eq:branch}--\eqref{eq:split}. For $j\le m$ and $r\ge0$, induction on $j$ identifies \name{hist j m r} with $L_j(m,r)$ since all recursive steps occur at positive layers. This identification is a paper argument.
+
+The following table lists all 16 public theorems in the namespace \name{BackwardRead}. The archived Lean~4.33.1 check reports only \name{propext} and \name{Quot.sound} among their axiom dependencies.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.38\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Mathematical content & Lean declaration names\\
+\midrule
+Products and comparison &
+\name{product_mono}, \name{product_eq}, \name{price}\\[3pt]
+Branches and count bounds &
+\name{hist_step}, \name{true_branch}, \name{hist_bound}, \name{branch_sum}\\[3pt]
+Product score, Lemma~\ref{lem:step}, and positivity &
+\name{score_price}, \name{step_price}, \name{positive}\\[3pt]
+Telescoping and the integer bound in~\eqref{eq:tel} &
+\name{telescope}, \name{mistake_bound}\\[3pt]
+Periodicity and low-bit input &
+\name{hist_lift}, \name{score_lift}, \name{guess_lift}, \name{low_only}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The formal statement \name{mistake_bound} takes a depth-dependent upper bound for the recursive counts as a hypothesis. The identification above permits the choice $j\mapsto M_j$. The entropy argument, the estimate for $M_h$, the logarithmic and asymptotic consequences, and Section~\ref{sec:forward} are mathematical arguments outside that Lean file.
+
+\paragraph{Finite checks.}
+The companion script \name{check_information.py} enumerates all $1\,398\,100$ triples $(h,S,r)$ with $1\le h\le10$ and $0\le S,r<2^h$. It compares the recursion with the direct map $x\mapsto W(x)-Sx\bmod 2^h$. Its output in \name{information.log} gives
+\[
+\begin{array}{c|rrrrrrrrrr}
+ h&1&2&3&4&5&6&7&8&9&10\\ \hline
+ M_h&2&2&4&4&8&8&16&16&16&16\\
+ \min_S D(S,h)&1&2&2&4&6&12&18&36&72&144\\
+ \max_S D(S,h)&2&2&4&8&16&24&48&80&160&256
+\end{array}
+\]
+These data illustrate the difference between the size of a single fiber and the number of occupied residues. They play no role in the asymptotic proof.
+
+\paragraph{Reproduction.}
+In the companion materials under \name{snapshot/}, locate \name{BackwardRead.lean} and \name{check_information.py} by filename. From their directory, run \name{lean BackwardRead.lean} with Lean~4.33.1 and \name{python check_information.py} with Python~3.10 or later. The script uses the standard library. See note G558 and the \href{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}{project repository on GitHub}.
+
+\paragraph{AI assistance.}
+OpenAI language models assisted with proof exploration, Lean tactics, numerical checks, and preparation of this manuscript. The formal scope is specified above.
+
+\begin{thebibliography}{9}\small
+\bibitem{dm}
+B.~Dearden and J.~Metzger,
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Dearden/dearden3.pdf}{Running modulus recursions},
+\emph{Journal of Integer Sequences} \textbf{13} (2010), Article 10.1.6.
+
+\bibitem{he}
+H.~He, \emph{Strict half-entropy and sparse reachability for the binary rumor sequence (OEIS A177356)}, Zenodo preprint (2026).
+\href{https://doi.org/10.5281/zenodo.25295580}{doi:10.5281/zenodo.25295580}.
+
+\bibitem{oeis}
+J.~Metzger, \href{https://oeis.org/A177356}{Sequence A177356},
+\emph{The On-Line Encyclopedia of Integer Sequences} (2010).
+\end{thebibliography}
+\end{document}

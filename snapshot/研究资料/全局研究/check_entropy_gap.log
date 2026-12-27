@@ -1,0 +1,10 @@
+case 1 single endpoints 16 max 660 free pairs 8 all pass
+  (A,B) [(-531, -452), (-451, -580), (-80, -660), (0, -788), (128, -1111), (208, -1239)]
+case 2 single endpoints 12 max 662 free pairs 8 all pass
+  (A,B) [(-190, -589), (-73, -662), (0, -988), (0, -779), (117, -1061), (190, -1178)]
+case 3 single endpoints 12 max 664 free pairs 8 all pass
+  (A,B) [(-180, -553), (-111, -664), (-69, -664), (0, -926), (0, -775), (69, -1037), (111, -1037), (180, -1148)]
+case 4 single endpoints 12 max 651 free pairs 8 all pass
+  (A,B) [(-160, -651), (0, -811), (160, -1142)]
+s=1..256, (s,eta,theta,e) [(1, 1, 1, 2), (1, -1, 0, 2)]
+1,4 graph, steps 5 max paths to end 4

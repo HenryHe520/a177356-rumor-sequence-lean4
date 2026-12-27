@@ -1,0 +1,8 @@
+integer profiles and units 4060 1794
+strict jump count and translated subintervals 770 59380
+two threshold recurrences 20700
+large integer frozen coefficients 480
+n 16 median absolute norm ratio at 1.25n,2.25n,3.25n 4.47657 8.403176 14.412195
+n 32 median absolute norm ratio at 1.25n,2.25n,3.25n 8.568541 18.866797 38.859926
+n 64 median absolute norm ratio at 1.25n,2.25n,3.25n 16.75892 44.194185 108.12498
+n 128 median absolute norm ratio at 1.25n,2.25n,3.25n 30.472719 98.272732 320.55243

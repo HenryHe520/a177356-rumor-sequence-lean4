@@ -1,0 +1,14 @@
+h 11 total 6180 max excess 28 runs 1
+v2 -1 phases 2047 minimum 0 zero 2
+v2 0 phases 1024 minimum 64 zero 0
+v2 1 phases 512 minimum 64 zero 0
+v2 2 phases 256 minimum 2712 zero 0
+v2 3 phases 128 minimum 72 zero 0
+v2 4 phases 64 minimum 2524 zero 0
+v2 5 phases 32 minimum 128 zero 0
+v2 6 phases 16 minimum 104 zero 0
+v2 7 phases 8 minimum 200 zero 0
+v2 8 phases 4 minimum 460 zero 0
+v2 9 phases 2 minimum 0 zero 2
+v2 10 phases 1 minimum 8 zero 0
+done phase_11_1

@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R30/H1RecordGain.lean
+'RumorH1.RecordGain.beat_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.mark_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1RecordGain.0.RumorH1.RecordGain.first_positive' depends on axioms: [propext, Quot.sound]
+'RumorH1.RecordGain.burst_of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordGain.burst_no_best' does not depend on any axioms
+'RumorH1.RecordGain.all_iff_no_burst' depends on axioms: [propext, Classical.choice, Quot.sound]

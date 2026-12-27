@@ -1,0 +1,10 @@
+mod 32 valid targets [0, 6, 8, 14, 22, 24, 30] T after 4 [6, 14, 22, 28, 30]
+forbidden even steps after 4 [6, 14, 20, 22, 30]
+l 5 support 7 wrong-shift max overlap per valuation 0.0 0.5 0.0
+l 7 support 24 wrong-shift max overlap per valuation 0.0 0.375 0.0
+l 9 support 67 wrong-shift max overlap per valuation 0.0 0.3594 0.0
+l 11 support 208 wrong-shift max overlap per valuation 0.0 0.2969 0.0
+l 13 support 814 wrong-shift max overlap per valuation 0.0 0.2969 0.0
+direct starts 39939
+sampled rows 1500 H 128 hits 5709 matched using shifts 0 2 4 697 5709 691
+exactly equal sets after alignment 1257 eliminations for errors +1,+2 5709 3687

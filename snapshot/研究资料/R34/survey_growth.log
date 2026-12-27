@@ -1,0 +1,8 @@
+horizon 4194304 seeds 524286 by number of completed segments and outcome [((0, 'open'), 321229), ((0, 'zero'), 153145), ((1, 'open'), 9931), ((1, 'zero'), 22987), ((2, 'open'), 191), ((2, 'zero'), 15912), ((3, 'zero'), 800), ((4, 'zero'), 80), ((5, 'zero'), 11)]
+segments 1 seeds with at least k 49912 distinct words 4 with repeats 4101 minimum F 3 maximum F 10 digits (3,) seed/end (219, 1503)
+segments 2 seeds with at least k 16994 distinct words 8 with repeats 2046 minimum F 9 maximum F 30 digits (0, 3) seed/end (207, 1503)
+segments 3 seeds with at least k 891 distinct words 7 with repeats 126 minimum F 27 maximum F 90 digits (0, 3, 0) seed/end (207, 2943)
+segments 4 seeds with at least k 91 distinct words 6 with repeats 25 minimum F 81 maximum F 270 digits (0, 3, 0, 0) seed/end (207, 6059)
+segments 5 seeds with at least k 11 distinct words 3 with repeats 6 minimum F 243 maximum F 810 digits (0, 3, 0, 0, 0) seed/end (207, 6619)
+largest single repeat count 3
+PASS growth bounds and direct witness replay

@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R29/H1Columns.lean
+'RumorH1.Columns.col_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_pos' depends on axioms: [propext, Quot.sound]
+'_private.H1Columns.0.RumorH1.Columns.extend_append' depends on axioms: [propext]
+'_private.H1Columns.0.RumorH1.Columns.extend_map' depends on axioms: [propext]
+'RumorH1.Columns.words_head' depends on axioms: [propext]
+'_private.H1Columns.0.RumorH1.Columns.head_calc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Columns.0.RumorH1.Columns.head_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_nil' depends on axioms: [propext, Quot.sound]
+'RumorH1.Columns.col_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Columns.col_step' depends on axioms: [propext, Classical.choice, Quot.sound]

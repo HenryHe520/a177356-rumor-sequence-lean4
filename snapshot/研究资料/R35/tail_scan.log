@@ -1,0 +1,18 @@
+horizon 4194304 complete first edges 49912 distinct endpoints 1033
+endpoint maximum c, status Counter({(0, 'dead'): 547, (0, 'open'): 416, (1, 'dead'): 49, (2, 'dead'): 10, (1, 'open'): 9, (3, 'dead'): 2})
+first segment c, status Counter({(0, 'dead'): 36086, (0, 'open'): 9725, (1, 'dead'): 3557, (1, 'open'): 397, (2, 'dead'): 145, (3, 'dead'): 2})
+endpoint 1503 counts {2: 6, 3: 1} last mirror pairs [(320, 342)] death or 0 if unknown 12230
+endpoint 2671 counts {2: 1} last mirror pairs [(1760, 1984)] death or 0 if unknown 4854
+endpoint 6059 counts {2: 10} last mirror pairs [(2536, 4854), (2592, 4854), (2894, 4488), (3008, 4992)] death or 0 if unknown 12230
+endpoint 11951 counts {2: 1} last mirror pairs [(9550, 10982)] death or 0 if unknown 460536
+endpoint 17855 counts {2: 4} last mirror pairs [(7328, 14040), (12376, 14040)] death or 0 if unknown 460536
+endpoint 18911 counts {2: 3} last mirror pairs [(7014, 12230), (8224, 12230)] death or 0 if unknown 155942
+endpoint 54223 counts {2: 49, 3: 1} last mirror pairs [(25368, 33654), (27320, 33654)] death or 0 if unknown 155942
+endpoint 131567 counts {2: 1} last mirror pairs [(106432, 127384)] death or 0 if unknown 460536
+endpoint 227099 counts {2: 51} last mirror pairs [(95478, 202784), (97582, 202784), (106870, 202784), (127272, 202784), (129070, 202784), (132448, 202784)] death or 0 if unknown 460536
+endpoint 229339 counts {2: 1} last mirror pairs [(212550, 223336)] death or 0 if unknown 460536
+endpoint 504799 counts {2: 17} last mirror pairs [(215648, 338366), (280952, 356062), (312224, 356062), (312392, 356062)] death or 0 if unknown 3254286
+endpoint 550939 counts {2: 1} last mirror pairs [(462502, 486054)] death or 0 if unknown 3254286
+all candidate VVU pairs 15922 distinct endpoints 101 open 15 first open 1523115
+four candidate VVU pairs 6980 distinct endpoints 82 open 12 first open 1523115
+PASS endpoint census and replay

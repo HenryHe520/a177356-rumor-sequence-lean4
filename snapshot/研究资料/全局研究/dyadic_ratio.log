@@ -1,0 +1,14 @@
+unresolved 3 1 4 2.02
+unresolved 3 2 16 1.1627035411399398
+unresolved 3 3 64 1.0908085529195122
+ok 3 4 256 1024 6
+unresolved 5 1 6 2.02
+unresolved 5 2 24 2.02
+ok 5 3 96 384 3
+unresolved 7 1 8 2.02
+unresolved 7 2 32 1.0238952923732352
+ok 7 3 128 512 1
+unresolved 9 1 10 2.02
+ok 9 2 40 160 3
+unresolved 11 1 12 2.02
+ok 11 2 48 192 1

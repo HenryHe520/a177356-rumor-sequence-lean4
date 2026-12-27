@@ -1,0 +1,19 @@
+all path and charge checks 3570 single rows 158 rank-one products 316
+t,m,sets,one-row words,total,probability,mean 3 6 8 0 8 0.0 3.0
+t,m,sets,one-row words,total,probability,mean 3 9 16 0 64 0.0 2.75
+t,m,sets,one-row words,total,probability,mean 3 12 92 48 512 0.09375 3.0625
+t,m,sets,one-row words,total,probability,mean 5 10 32 4 32 0.125 2.625
+t,m,sets,one-row words,total,probability,mean 5 15 369 116 1024 0.1132812 3.1542969
+t,m,sets,one-row words,total,probability,mean 5 20 912 2608 32768 0.0795898 3.6523438
+t,m,sets,one-row words,total,probability,mean 8 16 8 0 256 0.0 4.5
+t,m,sets,one-row words,total,probability,mean 8 24 188 0 65536 0.0 4.875
+t,m,sets,one-row words,total,probability,mean 8 32 1580 8448 16777216 0.0005035 3.8679047
+t,m,sets,one-row words,total,probability,mean 12 24 188 0 4096 0.0 4.875
+t,m,sets,one-row words,total,probability,mean 12 36 6964 34800 16777216 0.0020742 3.9202576
+t,m,sets,one-row words,total,probability,mean 12 48 38976 724507616 68719476736 0.010543 4.0619361
+t,m,sets,one-row words,total,probability,mean 16 32 744 0 65536 0.0 4.4492188
+t,m,sets,one-row words,total,probability,mean 16 48 38920 19776512 4294967296 0.0046046 4.4039838
+t,m,sets,one-row words,total,probability,mean 16 64 138572 3750238110592 281474976710656 0.0133235 4.1995399
+t, trials, at 4t: survivors histogram 32 3000 [(1, 4), (2, 89), (3, 352), (4, 616), (5, 723), (6, 562), (7, 361), (8, 183), (9, 79), (10, 25), (11, 2), (12, 4)]
+t, trials, at 4t: survivors histogram 128 3000 [(1, 11), (2, 119), (3, 366), (4, 578), (5, 693), (6, 524), (7, 368), (8, 197), (9, 87), (10, 37), (11, 17), (12, 2), (14, 1)]
+t, trials, at 4t: survivors histogram 512 3000 [(1, 7), (2, 84), (3, 289), (4, 518), (5, 597), (6, 590), (7, 425), (8, 248), (9, 149), (10, 60), (11, 22), (12, 7), (13, 2), (14, 2)]

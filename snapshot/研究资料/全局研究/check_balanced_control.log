@@ -1,0 +1,11 @@
+balanced words, lengths 1..8, upper digit -> count: {1: 8, 2: 255, 3: 496, 4: 1644}
+U pairs from 2, at most 4000 steps: {'(-1, 2) plus D': 1299, '(-1, 0, 4) plus D': 1299, 'one negative ending in 4': 1299, 'A plus J then V': 54, 'one negative ending in 32 then V': 54}
+power 32 release 28 size 9 V times 3 last contact or power 56 finish 128
+power 64 release 59 size 23 V times 5 last contact or power 142 finish 512
+power 128 release 122 size 35 V times 5 last contact or power 392 finish 1024
+power 256 release 249 size 86 V times 5 last contact or power 392 finish 1024
+power 512 release 504 size 77 V times 5 last contact or power 606 finish 2048
+power 1024 release 1015 size 38 V times 5 last contact or power 1280 finish 4096
+power 2048 release 2038 size 37 V times 4 last contact or power 2118 finish 8192
+power 4096 release 4085 size 110 V times 7 last contact or power 4310 finish 16384
+long pulses: {'groups': 8, 'paths': 415, 'distinct V times across tests': 39, 'max group': 110}

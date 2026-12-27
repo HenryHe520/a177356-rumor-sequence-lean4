@@ -1,0 +1,6 @@
+'Seam.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seam.empty44' does not depend on any axioms
+'Seam.empty35' does not depend on any axioms
+'Seam.empty53' does not depend on any axioms
+'Seam.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seam.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]

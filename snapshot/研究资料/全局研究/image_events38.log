@@ -1,0 +1,96 @@
+checked ordinary starts 10960 single steps 1508096
+layer 311022909472 alive 35 seeds 12040546 absent from upper [12391894888]
+layer 353617531486 alive 16 seeds 8268304 absent from upper []
+layer 396567204446 alive 11 seeds 7926959 absent from upper [102563139218, 294349066010]
+losses {321524705024: 648940, 345064814766: 576084, 353617531486: 2547218, 395822775832: 341345}
+B states [(42796863072, 759914), (58631505344, 514586), (86434497784, 880394), (102218138438, 2087563), (129910068882, 355580), (131390083944, 343846), (265177120504, 340019), (266657135566, 355664), (310132706664, 1532957), (337935699104, 555131), (353770341376, 201305)]
+start 353617531486 end 969355365422 alive 16 covered [False, False, False, False]
+layer 362207466078 alive 16 seconds 45.78
+layer 370797400670 alive 16 seconds 93.45
+change 374310915336 alive 14 zero [] merged [144087190922, 230223724416] covered [False, False, False, False]
+layer 379387335262 alive 14 seconds 144.27
+layer 387977269854 alive 14 seconds 192.58
+change 391127713206 alive 12 zero [] merged [22219593952, 368908119256] covered [True, True, True, False]
+change 395822775832 alive 11 zero [93227802002] merged [] covered [True, True, True, True]
+layer 395822775832 alive 11 seconds 235.27
+layer 396567204446 alive 11 seconds 239.38
+layer 405157139038 alive 11 seconds 285.16
+layer 413747073630 alive 11 seconds 331.86
+layer 422337008222 alive 11 seconds 380.99
+layer 429207571064 alive 11 seconds 415.9
+layer 437797505656 alive 11 seconds 458.7
+layer 446387440248 alive 11 seconds 498.72
+layer 454977374840 alive 11 seconds 536.13
+layer 463567309432 alive 11 seconds 574.32
+layer 472157244024 alive 11 seconds 612.06
+layer 480747178616 alive 11 seconds 649.55
+change 488142059966 alive 10 zero [138693166266, 155008732926, 272308776218] merged [] covered [True, True, True, True]
+layer 489337113208 alive 10 seconds 687.92
+layer 490939436720 alive 10 seconds 695.03
+layer 499529371312 alive 10 seconds 734.64
+change 505769452158 alive 9 zero [] merged [252884726080] covered [True, True, True, True]
+layer 508119305904 alive 9 seconds 773.36
+layer 516709240496 alive 9 seconds 811.57
+layer 525299175088 alive 9 seconds 849.57
+change 529636463544 alive 8 zero [] merged [167355061242] covered [True, True, True, True]
+layer 533889109680 alive 8 seconds 888.61
+layer 542479044272 alive 8 seconds 927.39
+change 546051988768 alive 7 zero [] merged [201127278442] covered [True, True, True, True]
+layer 551068978864 alive 7 seconds 965.39
+layer 559658913456 alive 7 seconds 1003.98
+layer 568248848048 alive 7 seconds 1044.35
+layer 576838782640 alive 7 seconds 1084.7
+layer 577364048638 alive 7 seconds 1087.11
+layer 585953983230 alive 7 seconds 1127.54
+layer 594543917822 alive 7 seconds 1166.33
+layer 603133852414 alive 7 seconds 1204.01
+layer 608231808384 alive 7 seconds 1226.31
+layer 616821742976 alive 7 seconds 1264.19
+layer 619986226720 alive 7 seconds 1278.22
+change 625341777146 alive 5 zero [] merged [264669212014, 360672565134] covered [True, True, True, True]
+layer 628576161312 alive 5 seconds 1317.6
+layer 637166095904 alive 5 seconds 1356.19
+change 638506816218 alive 4 zero [] merged [319253408110] covered [True, True, True, True]
+layer 645756030496 alive 4 seconds 1394.6
+layer 654345965088 alive 4 seconds 1432.33
+layer 662935899680 alive 4 seconds 1470.3
+layer 671525834272 alive 4 seconds 1508.19
+layer 680115768864 alive 4 seconds 1545.78
+layer 688705703456 alive 4 seconds 1583.57
+change 693455239706 alive 3 zero [] merged [346727619854] covered [True, True, True, True]
+layer 697295638048 alive 3 seconds 1621.94
+layer 705885572640 alive 3 seconds 1660.12
+layer 714475507232 alive 3 seconds 1698.03
+layer 723065441824 alive 3 seconds 1735.96
+layer 731655376416 alive 3 seconds 1773.71
+layer 740245311008 alive 3 seconds 1811.58
+layer 748835245600 alive 3 seconds 1849.26
+layer 757425180192 alive 3 seconds 1886.91
+layer 766015114784 alive 3 seconds 1924.91
+layer 774605049376 alive 3 seconds 1963.14
+layer 783194983968 alive 3 seconds 2000.78
+layer 791784918560 alive 3 seconds 2038.25
+layer 800374853152 alive 3 seconds 2076.14
+layer 808964787744 alive 3 seconds 2114.29
+layer 817554722336 alive 3 seconds 2152.26
+layer 826144656928 alive 3 seconds 2190.84
+layer 834734591520 alive 3 seconds 2230.45
+layer 843324526112 alive 3 seconds 2274.46
+layer 851914460704 alive 3 seconds 2314.12
+layer 860504395296 alive 3 seconds 2352.9
+layer 869094329888 alive 3 seconds 2391.66
+layer 877684264480 alive 3 seconds 2431.86
+layer 886274199072 alive 3 seconds 2471.58
+layer 894864133664 alive 3 seconds 2509.77
+change 896633800664 alive 2 zero [] merged [154744602258] covered [True, True, True, True]
+layer 903454068256 alive 2 seconds 2548.78
+layer 912044002848 alive 2 seconds 2587.35
+layer 920633937440 alive 2 seconds 2626.43
+layer 929223872032 alive 2 seconds 2665.44
+layer 937813806624 alive 2 seconds 2704.04
+layer 946403741216 alive 2 seconds 2749.11
+layer 954993675808 alive 2 seconds 2794.93
+layer 963583610400 alive 2 seconds 2837.1
+change 969355365422 alive 1 zero [11129902506, 32075296826, 67313218192, 81308755270, 134500095456, 198608798562, 214924365222, 219117436032, 286304313296, 321542234662, 342487628982] merged [] covered [True, True, True, True]
+layer 969355365422 alive 1 seconds 2866.53
+done 969355365422 [0, 2]

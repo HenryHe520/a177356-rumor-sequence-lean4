@@ -1,0 +1,3 @@
+bilinear decompositions 21840
+mesh steps min max residual 512 16 52792 88623 1097206100000
+upper 6389/10000, alpha>323/500, kappa>273/500, c>43/200

@@ -1,0 +1,20 @@
+iid dimension 1 graph 3 observable 1 span 1 |H| 3
+colors [(0,), (0,), (0,), (1,), (1,), (1,), (2,), (2,), (2,)]
+iid dimension 2 graph 3 observable 1 span 1 |H| 9
+colors [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+first dimension 1 graph 3 observable 3 span 3 |H| 1
+colors [(0,), (0,), (0,), (1,), (1,), (1,), (2,), (2,), (2,)]
+first dimension 2 graph 3 observable 1 span 3 |H| 3
+colors [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+both dimension 1 graph 3 observable 3 span 9 |H| 1
+colors [(0,), (0,), (0,), (1,), (1,), (1,), (2,), (2,), (2,)]
+both dimension 2 graph 3 observable 3 span 9 |H| 1
+colors [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+u dimension 1 graph 1 observable 1 span 4 |H| 1
+colors [(0,), (0,), (0,), (0,)]
+u dimension 2 graph 1 observable 1 span 4 |H| 1
+colors [(0, 0), (0, 0), (0, 0), (0, 0)]
+v dimension 1 graph 3 observable 3 span 4 |H| 1
+colors [(0,), (1,), (2,), (1,)]
+v dimension 2 graph 3 observable 3 span 4 |H| 1
+colors [(0, 0), (1, 0), (2, 2), (1, 2)]

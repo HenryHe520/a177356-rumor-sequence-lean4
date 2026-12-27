@@ -1,0 +1,104 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1Missing
+Building H1WeightLoss
+Building H1Branch
+Building H1Potential
+Building H1Quarter
+Building H1Core
+Building H1Window
+Building H1Return
+Building H1Block
+Building H1Four
+Building H1Bits
+Building H1Dyadic
+Building H1Sharp
+Building H1MatchBounds
+Building H1SmallResidue
+Building H1SecondDiff
+Building H1ExitRecurrence
+Building H1ExitTransition
+Building H1InverseExit
+Building H1ExitGraph
+Building H1ExitSieve
+Building H1ResiduePack
+Building H1FirstHit
+Building H1SmallHit
+Building H1Synthesis
+Building H1UnitChain
+Building H1Fold
+Building H1Support
+Building H1LayerPack
+Building H1Observe
+Building H1PrefixCount
+Building H1Balance
+Building H1Lex
+Building H1SparseLex
+Building H1Excursion
+Building H1Columns
+Building H1Renewal
+Building H1ParityTest
+Building H1MirrorCohort
+Building H1SquareBand
+Building H1KernelSplit
+Building H1Adjacent
+Building H1RecordChain
+Building H1RecordGain
+Building H1TailResidues
+Building H1SignedTail
+Building H1CarryBounds
+Building H1LayerCost
+Building H1MirrorCount
+Building H1ReturnRatio
+Building H1ZeroWindows
+Building H1SparseRefresh
+Building H1ReturnGap
+Building H1ReturnTriple
+Building H1MixedWindow
+Building H1Cells
+Building H1EndpointSupport
+Building H1EndpointFork
+Building H1EndpointChoice
+Building H1LongFork
+Building H1EndpointMass
+Building H1TwoColumn
+Building H1ResetReadout
+Building H1TaggedColumn
+Building H1PlateauProduct
+Building H1TaggedGrowth
+Building H1CarryTemplate
+Building H1RareSpikes
+Building H1PeriodicDigits
+Building H1PeriodTest
+Building H1SpikeBudget
+Building H1BlockBudget
+Building H1ContactSieve
+Building H1RunProduct
+'RumorH1.SpikeBudget.positive' depends on axioms: [propext, Quot.sound]
+'RumorH1.SpikeBudget.mul_cost' depends on axioms: [propext]
+'RumorH1.SpikeBudget.pay' depends on axioms: [propext, Quot.sound]
+'RumorH1.SpikeBudget.spent' depends on axioms: [propext, Quot.sound]
+'RumorH1.SpikeBudget.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.mass_zero' depends on axioms: [propext, Quot.sound]
+'RumorH1.BlockBudget.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.BlockBudget.real_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ContactSieve.unit_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ContactSieve.mirror_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ContactSieve.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ContactSieve.ambiguous' depends on axioms: [propext, Quot.sound]
+'RumorH1.ContactSieve.vv_gap' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.bridge' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.merge' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.upper' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.copies' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.read' depends on axioms: [propext, Quot.sound]
+'RumorH1.RunProduct.sieve' depends on axioms: [propext, Quot.sound]
+
+PASS 74 modules, 22 public theorems audited
+four-step masks tested 32768
+erased label strings 88573
+potential steps 32768
+block endpoints and shift checks 338256
+PASS spike, run product, residue and period tests

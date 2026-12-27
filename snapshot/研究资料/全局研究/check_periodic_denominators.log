@@ -1,0 +1,17 @@
+bound 10000 candidate q 152 maximum 59455 orbits 601
+all phase checks 601
+target denominators > 1 24
+D <= 1000 with q lists
+9 [3]
+25 [5]
+27 [9]
+49 [7, 21]
+147 [21]
+225 [15]
+289 [17]
+363 [11]
+845 [13]
+961 [31]
+D up to limit [9, 25, 27, 49, 147, 225, 289, 363, 845, 961, 1089, 1183, 1323, 1539, 2601, 3549, 4225, 4563, 5125, 5329, 5547, 7225, 8281, 9747]
+largest attained q 273
+largest period 20

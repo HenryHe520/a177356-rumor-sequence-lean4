@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Window.lean
+'RumorH1.Window.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.high_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.no_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Window.h1_iff_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]

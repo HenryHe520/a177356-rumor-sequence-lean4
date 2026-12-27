@@ -1,0 +1,23 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Fold.lean
+'_private.H1Fold.0.RumorH1.Fold.split_end' depends on axioms: [propext]
+'_private.H1Fold.0.RumorH1.Fold.extend_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.rep_zero' depends on axioms: [propext, Quot.sound]
+'RumorH1.Fold.rep_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.top_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.seen_succ' depends on axioms: [propext, Quot.sound]
+'RumorH1.Fold.top_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.unit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.top_or_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.raw_one_at_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.primitive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.primitive_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.primitive_at_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.dies_iff_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.false_primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.top_add' does not depend on any axioms
+'RumorH1.Fold.all_iff_recurrent_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.top_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.rep_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Fold.unit_iff_tent' depends on axioms: [propext, Classical.choice, Quot.sound]

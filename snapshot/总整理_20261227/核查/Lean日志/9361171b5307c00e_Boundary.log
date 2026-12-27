@@ -1,0 +1,26 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/全局研究/Boundary.lean
+'Boundary.val_split' depends on axioms: [propext, Quot.sound]
+'Boundary.next_lt' depends on axioms: [propext, Quot.sound]
+'Boundary.val_le' depends on axioms: [propext, Quot.sound]
+'Boundary.survives' depends on axioms: [propext, Quot.sound]
+'Boundary.dies_next' does not depend on any axioms
+'Boundary.next_form' depends on axioms: [propext, Quot.sound]
+'Boundary.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.safe_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.safe_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.unit_after_hit' depends on axioms: [propext, Quot.sound]
+'Boundary.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.val_split' depends on axioms: [propext, Quot.sound]
+'Boundary.next_lt' depends on axioms: [propext, Quot.sound]
+'Boundary.val_le' depends on axioms: [propext, Quot.sound]
+'Boundary.survives' depends on axioms: [propext, Quot.sound]
+'Boundary.dies_next' does not depend on any axioms
+'Boundary.next_form' depends on axioms: [propext, Quot.sound]
+'Boundary.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.safe_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.safe_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.unit_after_hit' depends on axioms: [propext, Quot.sound]
+'Boundary.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

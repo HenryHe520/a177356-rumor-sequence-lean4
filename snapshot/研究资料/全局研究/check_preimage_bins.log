@@ -1,0 +1,8 @@
+odd positions checked 26208
+m,n,k,ell,B 64 4 1 0 1 reached 16 first per bin 1 unequal by gap [(32, [2, 1]), (16, [2, 1])]
+m,n,k,ell,B 4194304 20 1 0 2 reached 315424 first per bin 8 unequal by gap [(2097152, [16, 15]), (1048576, [16, 15])]
+m,n,k,ell,B 4194304 20 1 1 1 reached 315424 first per bin 4 unequal by gap [(2097152, [8, 8, 7, 8]), (1048576, [8, 8, 8, 7]), (524288, [8, 7, 7, 8])]
+m,n,k,ell,B 8388608 21 2 0 1 reached 630848 first per bin 4 unequal by gap [(4194304, [8, 8, 8, 7]), (2097152, [8, 7, 8, 7]), (524288, [8, 7, 8, 7])]
+m,n,k,ell,B 8388608 21 1 0 1 reached 630848 first per bin 8 unequal by gap [(4194304, [16, 15])]
+m,n,k,ell,B 8388608 20 1 0 1 reached 630848 first per bin 8 unequal by gap [(2097152, [16, 15]), (1048576, [16, 15])]
+passed

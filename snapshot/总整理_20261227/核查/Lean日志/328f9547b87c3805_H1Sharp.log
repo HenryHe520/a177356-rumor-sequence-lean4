@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Sharp.lean
+'RumorH1.Sharp.zeros' depends on axioms: [propext, Quot.sound]
+'RumorH1.Sharp.block' depends on axioms: [propext, Quot.sound]
+'RumorH1.Sharp.exact_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Sharp.stronger_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Sharp.approach_two' depends on axioms: [propext, Classical.choice, Quot.sound]

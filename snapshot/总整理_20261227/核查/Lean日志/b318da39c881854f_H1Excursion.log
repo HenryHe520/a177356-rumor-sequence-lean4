@@ -1,0 +1,5 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R28/H1Excursion.lean
+'_private.H1Excursion.0.RumorH1.Excursion.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Excursion.probe_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Excursion.allDie_iff_word_probe' depends on axioms: [propext, Classical.choice, Quot.sound]

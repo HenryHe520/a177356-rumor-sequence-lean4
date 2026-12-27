@@ -1,0 +1,13 @@
+h, max per corner, max per group 24 40 84
+counts of total histories [(0, 6724254), (4, 2567216), (8, 1673396), (12, 1942198), (16, 1428982), (20, 833924), (24, 621646), (28, 415896), (32, 240272), (36, 140832), (40, 88242), (44, 46340), (48, 25492), (52, 14154), (56, 7166), (60, 3536), (64, 1902), (68, 928), (72, 468), (76, 180), (80, 108), (84, 54), (88, 18), (92, 2), (96, 4), (100, 2), (104, 2), (108, 2)]
+neither, left only, right only, both 6724254 4014308 4014308 2024346
+x 1 formal 0 0 actual at k=0 0 0
+x 6 formal 8 0 actual at k=0 8 0
+x 7 formal 4 20 actual at k=0 4 20
+x 21 formal 0 0 actual at k=0 0 0
+x 122 formal 0 0 actual at k=0 0 0
+x 2786 formal 0 0 actual at k=0 0 0
+x 4922 formal 0 0 actual at k=0 0 0
+x 10277 formal 4 0 actual at k=0 4 0
+x 86450 formal 0 0 actual at k=0 0 0
+six-lift group alone, two-lift group alone 6438754 1589862

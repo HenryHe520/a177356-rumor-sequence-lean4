@@ -1,0 +1,326 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25.4mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools,newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor,fancyhdr,titlesec}
+\definecolor{navy}{HTML}{1B4378}
+\definecolor{muted}{HTML}{4A4A4A}
+\definecolor{rulegray}{HTML}{C6CDD6}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,
+bookmarksnumbered=true,pdfauthor={Henry He},pdftitle={Boundary returns and dyadic expansions for the binary rumor sequence},
+pdfkeywords={OEIS A177356, running modulus, dyadic rationals, greedy expansions, Lean 4}]{hyperref}
+\usepackage{bookmark}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape\color{muted}Boundary returns and dyadic expansions}
+\fancyhead[R]{\footnotesize\scshape\color{muted}Henry He}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{rulegray}\hrule height \headrulewidth width \headwidth \vskip-\headrulewidth}}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{17pt plus 3pt minus 2pt}{7pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 2pt minus 2pt}{4pt plus 1pt}
+\setlength{\parindent}{1.25em}
+\setlist{leftmargin=1.85em,topsep=3pt,itemsep=2.5pt,parsep=0pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{2em}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Hone}{\mathsf{H1}}
+\newcommand{\BE}{\mathsf{B}}
+\newcommand{\CE}{\mathsf{C}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\E}{\mathcal{E}}
+\newcommand{\X}{\mathcal{X}}
+\newcommand{\fracp}[1]{\{#1\}}
+\newcommand{\id}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\projsrc}{\url{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Boundary returns and dyadic expansions\\[3pt] for the binary rumor sequence\par}
+\vspace{4mm}
+{\large Henry He}\\[3pt]
+{\small\itshape Beijing Institute of Technology, Beijing, China}\\[2pt]
+{\small\href{https://orcid.org/0009-0002-4021-070X}{ORCID 0009-0002-4021-070X}\enspace$\cdot$\enspace Preprint v1\enspace$\cdot$\enspace\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\end{center}
+\begin{quote}\small
+\noindent\textbf{Abstract.} For the running modulus recurrence \(z_{m+1}=2z_m\bmod(m+1)\), we separate termination into two requirements. Every orbit must hit \(0\) or \(1\), and the boundary seed \(z_s=s\) must terminate at each even starting layer \(s\ge4\). We prove the equivalence by following complementary pairs. We then retain both constant tails in expansions with weights \(j2^{-j}\). Every orbit hits \(\{0,1,2\}\) if and only if each dyadic number in \((0,2)\) has at least two such expansions. Termination requires directional recurrence. We characterize the relevant binary sequences by a condition on two fractional parts and obtain exact criteria for both assertions at the same approximation threshold. Lean 4 verifies the boundary reduction and the integer core of the expansion argument. The universal termination conjecture remains open.
+\end{quote}
+\noindent{\small\textit{Keywords.} Running modulus recursions, greedy expansions, dyadic rationals, OEIS A177356.}
+\section{Termination and small values}\label{sec:start}
+For integers \(t\ge1\) and \(1\le r\le t\) define a path by
+\begin{equation}\label{eq:orbit}
+ z_t=r,\qquad z_{m+1}=F_m(z_m),\qquad
+ F_m(x)=2x\bmod(m+1),\quad m\ge t .
+\end{equation}
+The remainder lies in \(\{0,\ldots,m\}\). The initial state may equal its layer number, whereas \(z_m<m\) for all \(m>t\). In particular \(F_m(m)=m-1\), so replacing the initial boundary state by zero changes its future for \(m>1\).
+
+Write \(P_c\), for \(c\) a nonnegative integer, for the assertion that every such path has \(z_m\le c\) at some \(m\ge t\). The binary rumor sequence conjecture \(\Hone\) is \(P_0\) \cite{dm,dim}. OEIS~A177356 \cite{oeis} records waiting times for the unit seeds \(r=1\). The scope here includes every legal integer seed. Reapplying \(P_c\) to later tails of any path avoiding zero shows why recurrence enters a question initially phrased as a single hit.
+
+There are two useful ways to keep track of the boundary. First, a residue \(x\) at layer \(m\) has a complementary state \(m+2-x\) when both lie in \([2,m]\). A pair of this form either stays complementary, merges at \(1\), or sends one member to \(0\) and the other to \(2\). This gives two exact reductions to even boundary seeds in Section~\ref{sec:pair}.
+
+Second, Dearden, Iiams and Metzger \cite[Theorem~11 and Corollary~12]{dim} established the connection with greedy expansions, for general bases. We consider the binary weights \(j2^{-j}\) and allow \emph{all} digit strings, including both types of eventually constant tail. In this space complementation reflects the two ends of an interval of length \(m+2\). Sections~\ref{sec:words} and~\ref{sec:order} relate the number and order of expansions to different small-value questions. Section~\ref{sec:torus} expresses their distinction as a minimum versus a maximum of two one-sided lower limits.
+
+\section{Complementary pairs and even starting layers}\label{sec:pair}
+Let \(\BE\) mean that each seed \((s,s)\) with \(s\ge4\) even eventually reaches zero. For a fixed \(t\ge4\), start all \(t\) legal seeds at layer \(t\) and also start a fresh state \(s\) at each even \(s\ge t\). Let \(\CE\) assert that \emph{for each such \(t\)} there exists a common finite \(n\ge t\) at which every original path is zero or has the same positive state as some fresh path started at an even \(s\in[t,n]\). The choice of \(s\) may depend on the original path.
+
+\begin{thm}[Even boundary reduction]\label{thm:red}
+One has \(P_1\Rightarrow\CE\) and
+\[
+ \Hone\quad\Longleftrightarrow\quad P_1\land\BE
+ \quad\Longleftrightarrow\quad \CE\land\BE .
+\]
+In the last conjunction, \(\BE\) can be weakened to termination of all but finitely many of the designated boundary seeds.
+\end{thm}
+\begin{lem}[One step of a pair]\label{lem:pair}
+Suppose \(m\ge4\), \(2\le x,y\le m\) and \(x+y=m+2\). Put \(n=m+1\). Either both new states exceed \(2\) and sum to \(n+2\), or
+\[
+ (F_m(x),F_m(y))\in
+ \begin{cases}
+ \{(0,2),(2,0)\} & \text{if }n\text{ is even},\\
+ \{(1,1)\}       & \text{if }n\text{ is odd}.
+ \end{cases}
+\]
+\end{lem}
+\begin{proof}
+The doubled entries sum to \(2n+2\). At least one loses \(n\) and neither loses \(2n\). If just one loses \(n\), the sum becomes \(n+2\), and both entries are at most \(n-1\). Otherwise the sum is \(2\) and each new entry has the parity of \(n\).
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{thm:red}]
+Assume \(P_1\). An original path which never reaches zero must visit \(1\) infinitely often. Take consecutive such visits at layers \(i<j\), both later than \(t\). A visit produced by a step to \(1\) must occur at an odd layer since \(2z_{i-1}=i+1\). The next state is \(2\) at the even layer \(i+1\).
+
+Let \(s\) be the last layer with state \(2\) between these two visits. This layer is even. Indeed either \(s=i+1\), or \(2z_{s-1}=s+2\) because the predecessor is larger than \(1\). Pair this state with the fresh boundary state \(s\). By Lemma~\ref{lem:pair} the pair remains complementary until \(j\), since in the intervening layers the original path cannot take any of \(0,1,2\). At \(j\) both paths reach \(1\), and they agree thereafter. Taking the maximum over the first zero or one such merger for each of the finitely many original paths proves \(\CE\).
+
+Now assume \(\CE\) and termination of all sufficiently late even boundary seeds. Any path surviving forever could be restarted at a layer \(t\ge4\) later than all exceptional seeds. Its merger supplied by \(\CE\) would force termination. Finally \(\Hone\) implies both \(P_1\) and \(\BE\) directly.
+\end{proof}
+
+\subsection{An invariant for one surviving state}
+The formal proof of the first equivalence uses a local invariant on successive layers. Under \(\BE\), call a state \(x\in[2,m]\), \(m\ge4\), admissible for this invariant when its path survives forever and the path from \(m+2-x\) terminates. These conditions are preserved by one step. Indeed \((0,2)\) contradicts survival of the first path, and \((1,1)\) would give it the fate of the second. After \((2,0)\) the new complement of \(2\) is the new even layer number, so \(\BE\) supplies a terminating replacement. In the remaining case the original complement continues to serve.
+
+In particular, a surviving state \(2\) on an even layer \(s\ge4\) could never subsequently visit \(0\) or \(1\). Under \(P_1\) any surviving path visits \(1\) arbitrarily late, and the next step gives exactly such a state \(2\). This is the contradiction formalized in \id{Boundary.reduction}.
+
+\subsection{Which side survives a return?}
+For \(s\ge4\) even, let \(X_s,Y_s\) denote the respective indicators of survival forever from seeds \((s,2)\) and \((s,s)\). Follow the first path to its first \emph{later} visit to \(\{0,1,2\}\). For a hit of \(1\), record \(n\) as the next layer, where the state is \(2\). For \(0\) and \(2\) use the actual hitting layer \(n\). Here \(n\) is even. Lemma~\ref{lem:pair} gives the following exact table.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+First later visit & \((X_s,Y_s)\) & State of the pair at the event\\
+\midrule
+None & \((1,1)\) & Complementary forever\\
+\(1\), then \(2\) & \((X_n,X_n)\) & Both reach \(1\) and then \(2\)\\
+\(2\) directly & \((X_n,0)\) & \((2,0)\)\\
+\(0\) & \((0,X_n)\) & \((0,2)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Under \(\BE\), if \(X_s=1\), the only possible row is the direct return to \(2\). Applying the table at the new layer forces an infinite chain of direct returns. The merger argument also shows that under \(P_1\) it suffices to check \(\BE\) for layers \(s\) in the second row. The last \(2\) before the second visit to \(1\) in that proof always supplies such a layer.
+
+\section{Expansions with both constant tails}\label{sec:words}
+Let \(\D=\mathbb Z[1/2]\cap(0,2)\). For \(y\in\D\), define
+\[
+ \E(y)=\left\{b=(b_1,b_2,\ldots)\in\{0,1\}^{\mathbb N_{>0}}:
+       \sum_{j\ge1}\frac{j b_j}{2^j}=y\right\}.
+\]
+We work with strings. In particular, an eventually all-one tail counts as written. Complementing all digits reverses lexicographic order and sends \(\E(y)\) bijectively to \(\E(2-y)\). For background on uniqueness of general Kakeya expansions see Lai and Loreti \cite[Proposition~3]{ll}. We give the argument here since the first two weights coincide and the scale at which the residual becomes integral matters.
+
+For a prefix of length \(m\), define its scaled residual by
+\begin{equation}\label{eq:residual}
+ v_m=2^m\left(y-\sum_{j=1}^{m}\frac{j b_j}{2^j}\right),\qquad
+ v_0=y,\qquad v_m=2v_{m-1}-m b_m .
+\end{equation}
+The prefix extends to an expansion exactly when \(0\le v_m\le m+2\). Necessity follows by summing the remaining weights. For sufficiency, the possible values of \(2v_m\) permitting the next digit \(0\) or \(1\) lie, respectively, in \([0,m+3]\) and \([m+1,2m+4]\). These intervals cover \([0,2m+4]\). Iterating a permitted choice yields the prescribed sum because \(2^{-m}(m+2)\to0\). The same covering holds for the open intervals and their open union. Hence every strict interior prefix admits an extension which is not eventually constant. The endpoints \(0\) and \(m+2\) force all later digits to be \(0\) and \(1\), respectively.
+
+Fix \(t\) with \(2^t y\in\mathbb Z\). Then \(v_m\) is integral for \(m\ge t\). In an expansion which is not eventually constant we therefore have \(1\le v_m\le m+1\) for these \(m\). Call such a path of residuals an \emph{interior path}. For \(m>t\), allowing constant tails, both digits are available in exactly these cases.
+\begin{center}
+\begin{tabular}{@{}cccl@{}}
+\toprule
+\(2v_{m-1}\) & \(v_m\) for \(b_m=0\) & \(v_m\) for \(b_m=1\) & Alternatives\\
+\midrule
+\(m\) & \(m\) & \(0\) & Interior or all-zero tail\\
+\(m+1\) & \(m+1\) & \(1\) & Two interior children\\
+\(m+2\) & \(m+2\) & \(2\) & All-one tail or interior\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular, the middle row can occur only at odd \(m\). The greedy choice takes \(1\) whenever possible, giving the lexicographically largest continuation.
+
+\begin{lem}[Tail visits]\label{lem:visits}
+For every integer \(c\ge0\), \(P_c\) holds if and only if every interior path for every \(y\in\D\) has arbitrarily large \(m\) such that
+\begin{equation}\label{eq:visits}
+   v_m\le c\quad\text{or}\quad m+2-v_m\le2 .
+\end{equation}
+The same equivalence holds if one quantifies over all integer paths with \(1\le v_m\le m+1\) and \(v_{m+1}\in\{2v_m,2v_m-(m+1)\}\) from some layer onward.
+\end{lem}
+\begin{proof}
+If a path of the latter kind eventually avoids both conditions, then \(c<v_m<m\) throughout a tail. The recurrence has only one value in \([0,m]\) at the next layer, namely \(F_m(v_m)\). This gives an ordinary path missing \(\{0,\ldots,c\}\).
+
+Conversely, suppose \(P_c\) fails. Discard an initial segment of a counterexample to reach a layer \(t\ge4\) with \(c<r=z_t<t\). Put \(y=r2^{-t}\). Each of the first \(t\) weights is at least \(t2^{-t}\), so the first \(t\) digits are forced to be zero. After them the actual quotient digits from~\eqref{eq:orbit} give the expansion with \(v_m=z_m\), as follows from~\eqref{eq:residual} and the residual bound. This path avoids both endpoints and misses~\eqref{eq:visits} throughout its tail.
+\end{proof}
+
+\begin{prop}[Number of continuations]\label{prop:counts}
+Fix an interior prefix at a layer \(t\ge4\) with \(v_t\in\mathbb Z\). Along any interior extension define \(d_m=\min(v_m,m+2-v_m)\). These distances are independent of the extension and satisfy
+\begin{equation}\label{eq:fold}
+ d_m=\min\{2d_{m-1},m+2-2d_{m-1}\},\qquad m>t .
+\end{equation}
+Let \(u\) count the layers \(m>t\) with \(d_m=1\). If \(u\) is infinite, there are continuum many extensions which are not eventually constant. If \(u\) is finite, there are exactly \(2^u\) such extensions. In the latter case the total number of extensions is countably infinite if there are infinitely many layers with \(d_m=2\) and \(d_{m-1}\ne1\), and finite otherwise.
+\end{prop}
+\begin{proof}
+At the preceding layer replace \(v_{m-1}\), if needed, by its complement \(m+1-v_{m-1}\). Complementation exchanges digits and reflects the next residual, preserving its distance. Starting at \(d_{m-1}\), we have \(2d_{m-1}\le m+1\). The zero digit gives the interior value \(2d_{m-1}\). The only additional interior choice occurs at equality, where the two values \(m+1,1\) have equal distance. This proves~\eqref{eq:fold}.
+
+There are two interior children exactly when \(d_m=1\). At every such layer the choice is free for every interior prefix then present. Each remaining branch with a constant tail corresponds to \(2d_{m-1}=m\), equivalently \(d_m=2\) and \(d_{m-1}\ne1\). Each such branch gives just one eventually constant continuation of the prefix at which it leaves the interior. Counting the free choices and these exits proves the assertion.
+\end{proof}
+
+The fixed prefix matters. For \(y=5/8\), the prefixes \(100\) and \(001\) leave residuals \(1\) and \(2\) at layer \(3\), respectively. Integrality by itself does not identify distances across different prefixes.
+
+\section{Multiplicity and order}\label{sec:order}
+An expansion is \emph{isolated} in \(\E(y)\) if some finite prefix has just one extension there. Every eventually constant expansion is isolated, since it reaches an endpoint. The converse across the dyadic values is equivalent to a small-value assertion.
+
+\begin{thm}[Multiplicity]\label{thm:mult}
+The following are equivalent.
+\begin{enumerate}[label=(\roman*)]
+ \item \(P_2\) holds.
+ \item Every \(y\in\D\) has at least two expansions.
+ \item Every \(y\in\D\) has infinitely many expansions.
+ \item For every \(y\in\D\), each isolated expansion is eventually constant.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+By Lemma~\ref{lem:visits}, \(P_2\) implies infinitely many occurrences of \(d_m\le2\) on each interior path. By Proposition~\ref{prop:counts} there are arbitrarily late branches, since an occurrence with \(d_m=2\) and \(d_{m-1}=1\) is preceded by a branch. This proves (iv). Every \(y\in\D\) admits an expansion which is not eventually constant by the open interval covering. Under (iv) such a point cannot belong to a finite set of expansions, proving (iii), and (iii) implies (ii). Finally if \(P_2\) fails, the counterexample in the proof of Lemma~\ref{lem:visits} has forced initial zeros and \(d_m>2\) thereafter. With no branch at any stage, this expansion is unique.
+\end{proof}
+
+The existence of many extensions records the opportunity to change a digit. At the first differing digit \(m\), a change from \(0\) to \(1\) requires the original residual to be at least \(m\). The next result gives the corresponding order criterion and recovers the greedy equivalence in \cite{dim}.
+
+\newpage
+\begin{thm}[Order and direction]\label{thm:order}
+Each of the following assertions is equivalent to \(\Hone\), with the quantifier over every \(y\in\D\).
+\begin{enumerate}[label=(\roman*)]
+ \item The largest expansion of \(y\) is eventually zero.
+ \item For any expansion \(b\) of \(y\) which is not eventually constant and any prefix length, some strictly larger expansion agrees with \(b\) on that prefix.
+ \item Every such \(b\) has \(m+2-v_m\le2\) infinitely often.
+\end{enumerate}
+In (ii) the larger expansion can be required to be eventually zero. The complementary statements use the least expansion, an eventually all-one tail, strictly smaller extensions, and \(v_m\le2\), respectively.
+\end{thm}
+\begin{proof}
+Given \(\Hone\), follow a greedy continuation after any interior prefix. If it remains interior up to an integral layer \(m\), the residual there is at most \(m+1\). When it equals \(m+1\), the greedy step gives \(m+1\) at layer \(m+1\), which is a legal seed. When it is already at most \(m\), the greedy rule is exactly~\eqref{eq:orbit}. A greedy step from the open interval can never reach the upper endpoint, since the one digit is available whenever the zero digit would reach that endpoint. Thus the continuation eventually reaches zero. Starting from the empty prefix gives (i). Starting from the specified prefix gives (ii), since the maximal continuation differs from \(b\).
+
+Conversely (i) implies \(\Hone\), because a surviving path would give the greedy, strictly positive expansion in Lemma~\ref{lem:visits} with \(c=0\). Under (ii), at the first difference, say \(m\), the original digit is \(0\) and \(1\) is feasible. Consequently \(v_m=2v_{m-1}\ge m\), proving (iii) as the common prefix can be arbitrarily long. By Lemma~\ref{lem:visits}, (iii) implies \(P_0\). Complementation now gives all the reflected versions.
+\end{proof}
+
+\section{Two fractional parts and a common threshold}\label{sec:torus}
+For a nondyadic \(\alpha\in(0,1)\) use its unique ordinary binary digits \(b_j\). Set
+\[
+ \rho(\alpha)=\sum_{j\ge1}j b_j 2^{-j},\qquad
+ u_m=\fracp{2^m\alpha},\qquad
+ \theta_m=\fracp{(m+2)2^m\alpha},
+\]
+where \(\{x\}\) denotes the fractional part. This \(\rho\) agrees on nondyadic inputs with the function of \cite[Theorem~1]{dim} for base two. Define \(\X\) by the following test on nondyadic \(\alpha\in(0,1)\). For all sufficiently large \(m\), the pair \((u_m,\theta_m)\) must belong to
+\begin{equation}\label{eq:halves}
+ \big((0,\tfrac12)\times(\tfrac12,1)\big)
+ \ \cup\
+ \big((\tfrac12,1)\times(0,\tfrac12)\big).
+\end{equation}
+These coordinates update by \((u,\theta)\mapsto(\{2u\},\{2\theta+2u\})\).
+
+\begin{thm}[Dyadic value criterion]\label{thm:dyad}
+For every nondyadic \(\alpha\in(0,1)\) and each integer \(t\ge0\),
+\[
+ 2^t\rho(\alpha)\in\mathbb Z
+ \quad\Longleftrightarrow\quad
+ (u_m,\theta_m)\text{ satisfies \eqref{eq:halves} for all }m\ge t .
+\]
+Thus \(\X=\{\alpha\in(0,1)\setminus\mathbb Z[1/2]:\rho(\alpha)\in\D\}\), and each member of \(\X\) is irrational.
+\end{thm}
+\begin{proof}
+Take \(y=\rho(\alpha)\) and use the same digits in~\eqref{eq:residual}. Summing the tail gives
+\begin{align}
+ v_m&=m u_m+\rho(u_m),\label{eq:tail}\\
+ (m+2)u_m-v_m
+ &=2u_m-\rho(u_m)
+ =\tfrac12 b_{m+1}-\tfrac14\rho(u_{m+2}).\label{eq:error}
+\end{align}
+Indeed the second digit has coefficient zero in \(2u_m-\rho(u_m)\). The tail \(\rho(u_{m+2})\) lies strictly between \(0\) and \(2\). Thus the error in~\eqref{eq:error} belongs to \((-1/2,0)\) when \(u_m<1/2\), and to \((0,1/2)\) otherwise. If \(2^t y\) is integral, each \(v_m\) is integral for \(m\ge t\). Since \(\theta_m=\{(m+2)u_m\}\), this gives~\eqref{eq:halves}.
+
+Conversely suppose~\eqref{eq:halves} holds for all \(m\ge t\). Let \(a_m\) be the nearest integer to \((m+2)u_m\), with error \(e_m=(m+2)u_m-a_m\). By the open half intervals, the nearest integer is unique and \(e_m\) has exactly the signed bounds above. With \(b=b_{m+1}\) we have \(u_{m+1}=2u_m-b\), so
+\begin{equation}\label{eq:nowrap}
+ a_{m+1}-2a_m+(m+1)b=2e_m+2u_m-e_{m+1}-2b .
+\end{equation}
+If \(0<u_m<1/4\), then \(b=0\), \(2e_m\in(-1,0)\), \(2u_m\in(0,1/2)\), and \(-e_{m+1}\in(0,1/2)\). If \(1/4<u_m<1/2\), the latter two intervals become \((1/2,1)\) and \((-1/2,0)\). In both cases the right side is strictly between \(-1\) and \(1\). For \(u_m>1/2\), replace \(\alpha\) by \(1-\alpha\). This sends \(u_j\) to \(1-u_j\), \(e_j\) to \(-e_j\) for \(j\ge t\), and \(b\) to \(1-b\), negating the right side. All endpoint cases are excluded. Since the left side is an integer, it vanishes.
+
+It follows that \(a_{m+1}-v_{m+1}=2(a_m-v_m)\). Both sequences grow at most linearly, hence \(a_m=v_m\) for \(m\ge t\). Integrality of \(v_t\) in~\eqref{eq:residual} proves the converse.
+
+Finally, if \(\alpha\) were rational and nondyadic, a sufficiently late \(u_m\) would have an odd reduced denominator \(q>1\). Its period \(p\) under doubling satisfies \(1\le p\le q-1\) by permutation of the nonzero residues modulo \(q\). Equation~\eqref{eq:tail} gives \(v_{m+p}-v_m=p u_m\in\mathbb Z\), forcing \(q\mid p\), a contradiction.
+\end{proof}
+
+For \(\alpha\in\X\) define the two one-sided approximation constants
+\[
+ L_0(\alpha)=\liminf_{m\to\infty}m u_m,\qquad
+ L_1(\alpha)=\liminf_{m\to\infty}m(1-u_m).
+\]
+\begin{thm}[Directional criterion]\label{thm:direction}
+Each \(L_i\) lies in \(\{1,2,\ldots\}\cup\{+\infty\}\). We have
+\begin{align*}
+ P_2&\quad\Longleftrightarrow\quad
+ \text{for every }\alpha\in\X,\quad \min(L_0(\alpha),L_1(\alpha))\le2,\\
+ \Hone&\quad\Longleftrightarrow\quad
+ \text{for every }\alpha\in\X,\quad \max(L_0(\alpha),L_1(\alpha))\le2.
+\end{align*}
+In the second equivalence one can require just \(L_1(\alpha)\le2\) for every \(\alpha\in\X\).
+\end{thm}
+\begin{proof}
+The digits of the members of \(\X\) are exactly the expansions of dyadic values in \((0,2)\) which are not eventually constant, by Theorem~\ref{thm:dyad}. Since the first \(k\) digits of \(x\) vanish for \(0<x<2^{-k}\), we have \(\rho(x)\le(k+2)2^{-k}\) there. Thus along any subsequence with \(m u_m\) bounded, \(v_m-mu_m=\rho(u_m)\to0\). In view of \(v_m\ge m u_m\) this implies equality of the two lower limits, including the infinite case. Complementation gives
+\[
+ L_0(\alpha)=\liminf_m v_m,\qquad L_1(\alpha)=\liminf_m(m+2-v_m).
+\]
+Both residuals are eventually positive integers. Consequently each lower limit is at most \(2\) precisely when the corresponding residual is at most \(2\) infinitely often. Lemma~\ref{lem:visits} with \(c=2\) gives the minimum criterion. Theorem~\ref{thm:order} gives the \(L_1\) criterion. Since \(\X\) is invariant under complementation, the same universal assertion also gives the \(L_0\) criterion.
+\end{proof}
+
+For \(\alpha\in\X\) and \(2^m\rho(\alpha)\in\mathbb Z\), the folded distance is
+\[
+ d_m=\left\lceil (m+2)\,\lVert 2^m\alpha\rVert\right\rceil ,
+\]
+where \(\lVert x\rVert\) is distance to the nearest integer. Indeed, when \(u_m<1/2\),~\eqref{eq:error} gives \(v_m=\lceil(m+2)u_m\rceil<(m+3)/2\). Integrality gives \(v_m\le(m+2)/2\), and complementation handles the other side. The width \(2/(m+2)\) thus describes a visit to either end exactly. The argument has yet to force infinitely many visits in the prescribed direction for every \(\alpha\in\X\).
+
+\newpage
+\section{Formal verification and scope}
+Two standalone files in the research snapshot use only \id{Std} in Lean~4.33.1. Each contains twelve named theorems and ends with an axiom query for each theorem. The recorded dependencies lie in \(\{\id{propext},\id{Classical.choice},\id{Quot.sound}\}\). The following entries identify the precise formal content.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.17}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.46\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Lean declaration & Mathematical content\\
+\midrule
+\id{Boundary.pair} & Complementary step of Lemma~\ref{lem:pair}.\\
+\id{Boundary.safe_next}, \id{Boundary.after_two} & Preservation of the invariant and the lower bound after an even-layer \(2\).\\
+\id{Boundary.reduction} & \(\Hone\iff P_1\land\BE\) in Theorem~\ref{thm:red}.\\
+\id{TwoEnds.hit_iff_visits} & Lemma~\ref{lem:visits} for arbitrary integer interior paths.\\
+\id{TwoEnds.complement}, \id{TwoEnds.folded} & Reflection of integer paths and formula~\eqref{eq:fold}.\\
+\id{TwoEnds.two_closed}, \id{TwoEnds.two_interior} & Branch conditions for integral residuals.\\
+\id{TwoEnds.no_wrap}, \id{TwoEnds.sign_recurrence} & The bound and exact recurrence in~\eqref{eq:nowrap} with errors and coordinates scaled to integers.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The proofs involving \(\CE\), infinite expansions, the number of continuations, and approximation of real numbers are mathematical arguments in this paper. In particular the integer sign lemma only concerns common-scale integer inputs. The interval argument in Theorem~\ref{thm:dyad} treats arbitrary real coordinates separately.
+
+\paragraph{Source files.} In \id{snapshot/} of the companion materials, locate \id{Boundary.lean} and \id{TwoEnds.lean} by name. From their directory, run \id{lean Boundary.lean} and \id{lean TwoEnds.lean} using Lean~4.33.1. The earlier formalization \cite{he} treats positive representatives and sparse observation sets. These two modules can be checked independently of that earlier build.
+
+\noindent Project repository: \projsrc
+
+\paragraph{AI assistance.} Large language models assisted the research and preparation of this manuscript, including proof development, Lean tactics, literature checks, drafting and typesetting. The verification claims above are restricted to the stated Lean declarations.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{dm} B.~Dearden and J.~Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Dearden/dearden3.pdf}{Running modulus recursions}, \emph{Journal of Integer Sequences} \textbf{13} (2010), Article 10.1.6.
+\bibitem{dim} B.~Dearden, J.~Iiams and J.~Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL14/Dearden/dearden3r.pdf}{A function related to the rumor sequence conjecture}, \emph{Journal of Integer Sequences} \textbf{14} (2011), Article 11.2.3.
+\bibitem{he} H.~He, \emph{Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)}, Zenodo preprint (2026), \href{https://doi.org/10.5281/zenodo.25295580}{doi:10.5281/zenodo.25295580}.
+\bibitem{ll} A.~C.~Lai and P.~Loreti, \emph{Optimal expansions of Kakeya sequences}, \href{https://arxiv.org/abs/2211.11307}{arXiv:2211.11307} (2022).
+\bibitem{oeis} The OEIS Foundation Inc., \href{https://oeis.org/A177356}{Entry A177356}, \emph{The On-Line Encyclopedia of Integer Sequences}.
+\end{thebibliography}
+\endgroup
+\end{document}

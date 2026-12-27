@@ -1,0 +1,36 @@
+n 3 atoms 3 gap 5 adjacent small False
+n 4 atoms 4 gap 8 adjacent small False
+n 5 atoms 5 gap 16 adjacent small True
+n 6 atoms 11 gap 16 adjacent small False
+n 7 atoms 21 gap 16 adjacent small False
+n 8 atoms 37 gap 18 adjacent small False
+n 9 atoms 64 gap 20 adjacent small False
+n 10 atoms 107 gap 32 adjacent small True
+n 11 atoms 213 gap 28 adjacent small False
+n 12 atoms 363 gap 32 adjacent small False
+n 13 atoms 661 gap 36 adjacent small False
+n 14 atoms 1174 gap 48 adjacent small True
+n 15 atoms 2624 gap 32 adjacent small False
+n 16 atoms 4757 gap 40 adjacent small False
+n 17 atoms 8960 gap 36 adjacent small False
+n 18 atoms 16384 gap 40 adjacent small False
+n 19 atoms 30144 gap 60 adjacent small True
+n 20 atoms 58112 gap 56 adjacent small False
+n 21 atoms 108352 gap 56 adjacent small False
+n 22 atoms 210368 gap 64 adjacent small False
+n 23 atoms 402176 gap 60 adjacent small False
+parent intervals 939337 direct dyadic checks 131053
+family a 2 k 3 trajectory length 13 n bits 11 last 1
+family a 3 k 7 trajectory length 30 n bits 24 last 1
+family a 4 k 15 trajectory length 63 n bits 49 last 1
+family a 5 k 31 trajectory length 128 n bits 98 last 1
+family a 6 k 63 trajectory length 257 n bits 195 last 1
+family a 7 k 127 trajectory length 514 n bits 388 last 1
+family a 8 k 255 trajectory length 1027 n bits 773 last 1
+family a 9 k 511 trajectory length 2052 n bits 1542 last 1
+family a 10 k 1023 trajectory length 4101 n bits 3079 last 1
+family a 11 k 2047 trajectory length 8198 n bits 6152 last 1
+family a 12 k 4095 trajectory length 16391 n bits 12297 last 1
+family a 13 k 8191 trajectory length 32776 n bits 24586 last 1
+family a 14 k 16383 trajectory length 65545 n bits 49163 last 1
+signed transfers 5460

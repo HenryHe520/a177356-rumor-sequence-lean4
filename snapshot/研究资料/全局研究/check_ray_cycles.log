@@ -1,0 +1,7 @@
+slope 3 17 P 8 width 3 T mod b 0
+slope 3 35 P 12 width 3 T mod b 1
+slope 7 39 P 12 width 7 T mod b 3
+slope 9 91 P 12 width 9 T mod b 8
+slope 25 117 P 12 width 25 T mod b 8
+cycles 9253 full 3835 full width > 1 505 extra differences 609 direct mod checks 18467
+ordinary ray walks 9456 unshifted zeros 1140 even denominators unshifted 1536 through origin 583

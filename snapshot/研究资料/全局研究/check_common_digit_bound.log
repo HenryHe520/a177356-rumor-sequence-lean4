@@ -1,0 +1,3 @@
+grid 2048 iterations 12 max_ratio 0.8408561400371054 strictly_below 0.8409
+checked (41/50)*(8409/10000)^2 < 2^(-393/500)
+product_and_folding_checks 216

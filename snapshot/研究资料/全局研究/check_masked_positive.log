@@ -1,0 +1,11 @@
+checked words 238680
+count-only split fails 110 9 144 [0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 2, 1, 1, 1, 2, 1, 0, 1, 1, 1, 1, 2, 2, 2, 2, 1, 2, 2, 0, 1, 1, 0, 2] 0 132 133
+D,cap,u,last,roots,max_in_group,max_total 11 9 110 144 111 5 13
+two sets for r=u [[111, 113, 116, 117, 119, 121, 123, 124, 126, 127, 128, 133, 135, 136, 138, 139, 144], [112, 114, 116, 119, 120, 122, 124, 125, 126, 128, 129, 134, 135, 137, 138, 144]]
+D,cap,u,last,roots,max_in_group,max_total 11 9 1100 1134 1101 8 19
+D,cap,u,last,roots,max_in_group,max_total 11 9 11000 11056 11001 9 34
+D,cap,u,last,roots,max_in_group,max_total 15 12 15000 15046 15001 12 30
+D,cap,u,last,roots,max_in_group,max_total 23 17 23000 23070 23001 15 39
+D,cap,u,last,roots,max_in_group,max_total 23 17 46000 46070 46001 15 40
+D,cap,u,last,roots,max_in_group,max_total 31 22 62000 62094 62001 19 49
+total roots 158217

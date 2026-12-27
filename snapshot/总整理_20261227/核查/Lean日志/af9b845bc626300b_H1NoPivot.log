@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R26/H1NoPivot.lean
+'RumorH1.NoPivot.no_single' depends on axioms: [propext, Quot.sound]
+'RumorH1.NoPivot.exact_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1NoPivot.0.RumorH1.NoPivot.grows' depends on axioms: [propext, Quot.sound]
+'_private.H1NoPivot.0.RumorH1.NoPivot.tiny' depends on axioms: [propext, Quot.sound]
+'RumorH1.NoPivot.no_single' depends on axioms: [propext, Quot.sound]
+'RumorH1.NoPivot.exact_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]

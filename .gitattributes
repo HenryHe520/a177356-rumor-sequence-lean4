@@ -1,0 +1,10 @@
+# Preserve the exact bytes checked by the two release manifests.
+* -text
+*.zip binary
+*.npz binary
+*.png binary
+*.pdf binary
+*.bin binary
+*.olean binary
+snapshot/** -text
+preprints/** -text

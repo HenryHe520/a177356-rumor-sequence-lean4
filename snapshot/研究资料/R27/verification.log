@@ -1,0 +1,86 @@
+A177356 H1 — Round 27 Clean Verification & Axiom Audit
+Started (UTC): 2026-12-20T04:51:14+00:00
+
+=== STATIC HYGIENE CHECKS (R27 MODULES) ===
+STATIC PASS H1PrefixCount.lean (namespace=RumorH1.PrefixCount, public_theorems=18)
+STATIC PASS H1Balance.lean (namespace=RumorH1.Balance, public_theorems=16)
+STATIC PASS H1MirrorCohort.lean (namespace=RumorH1.MirrorCohort, public_theorems=12)
+STATIC PASS H1ThirdLock.lean (namespace=RumorH1.ThirdLock, public_theorems=9)
+
+Lean executable: %USERPROFILE%\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Topological build closure: 34 modules (30 trunk + 4 R27)
+
+=== CLEAN FROM-SCRATCH COMPILATION ===
+[31/34] R27 PASS H1MirrorCohort.lean (4.50s, 0 warnings, 0 stdout)
+[32/34] R27 PASS H1PrefixCount.lean (2.47s, 0 warnings, 0 stdout)
+[33/34] R27 PASS H1Balance.lean (2.16s, 0 warnings, 0 stdout)
+[34/34] R27 PASS H1ThirdLock.lean (2.79s, 0 warnings, 0 stdout)
+All 34 modules compiled cleanly with 0 warnings.
+
+=== AXIOM AUDIT (55 PUBLIC R27 THEOREMS) ===
+  'RumorH1.PrefixCount.weight_append_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.weight_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.words_length' depends on axioms: [propext, Quot.sound]
+  'RumorH1.PrefixCount.mem_words' depends on axioms: [propext, Quot.sound]
+  'RumorH1.PrefixCount.words_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.valid_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_zero' depends on axioms: [propext]
+  'RumorH1.PrefixCount.Mh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_eq_one_of_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.non_greedy_misses_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.two_le_Mh_iff_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.obsWord_iff_Mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.polyCoeff_eq_countP' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.Mh_eq_polyWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.PrefixCount.total_window_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.Mh_eq_posMh_add_polyCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.posMh_eq_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.Mh_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.topUnits_eq_runUnits_of_alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.two_pow_runUnits_le_Mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.balAt_parity' depends on axioms: [propext, Quot.sound]
+  'RumorH1.Balance.balAt_mirror' depends on axioms: [propext, Quot.sound]
+  'RumorH1.Balance.bal_center_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.bal_step' depends on axioms: [propext, Quot.sound]
+  'RumorH1.Balance.natAbs_bal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.signedSum_eq_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.bal_eq_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.unit_segment_signedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.unit_return_balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.unit_zero_balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.Balance.unit_first_zero_endpoints_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.mirrorAt_zero' depends on axioms: [propext, Quot.sound]
+  'RumorH1.MirrorCohort.mirror_step_trichotomy' depends on axioms: [propext, Quot.sound]
+  'RumorH1.MirrorCohort.first_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.mirror_pair_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.mirror_zero_pred_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.mem_dedup' depends on axioms: [propext, Quot.sound]
+  'RumorH1.MirrorCohort.dedup_nodup' depends on axioms: [propext, Quot.sound]
+  'RumorH1.MirrorCohort.cohort_card_drop_of_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.dyadic_cohort_drop_of_mirror_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.allDie_iff_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.allDie_iff_sparse_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.MirrorCohort.allDie_iff_sparse_r5_five_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.ThirdLock.run3_restart' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.run3_add' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.run3_le' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.run3_mod3' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.run3_ge_four_forever' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.one_third_ge_four_from_step_two' depends on axioms: [propext, Quot.sound]
+  'RumorH1.ThirdLock.no_formal_word_in_unit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.ThirdLock.bits3_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'RumorH1.ThirdLock.third_visits_below_two_and_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== PYTHON EXACT DIAGNOSTICS ===
+R27 Python exact diagnostics: ALL ASSERTIONS PASSED.
+  - Mainline A: 12880 seeds x 128 steps = 1648640 updates verified;
+    (207, 1) early finite non-greedy zero at layer 230 (23 steps) vs greedy death at layer 12230.
+  - Mainline B: 2498 eligible unit layers < 20000 verified;
+    mirror-zero odd predecessors mod 16: {'5': 519, '7': 363, '13': 342, '15': 262}.
+  - R5 / K_N & 1/3 Lock: dyadic K_N verified up to N=16384; (16, 1/3) lock W_k >= 4 verified to 1,000,000 steps.
+
+RESULT: PASS (4/4 clean R27 modules, 0 warnings, 55/55 axiom checks, 126.96s)

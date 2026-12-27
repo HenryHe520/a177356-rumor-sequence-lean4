@@ -1,0 +1,1 @@
+[('d_max', 4), ('d_min', 0), ('dyadic_q', 3728), ('e_max', 0), ('e_min', -3), ('max_strip_times_R', Fraction(25798461, 4194304)), ('nonpositive_error', 19823), ('positive_error', 20177), ('samples', 40000), ('short_relations', 160000)]

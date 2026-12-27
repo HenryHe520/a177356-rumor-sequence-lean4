@@ -1,0 +1,46 @@
+﻿编号	中文题名	标签	TeX行号	形式化范围	模块原件	声明全名	首行	版本键
+引理 2.1	纯周期参照的分母	lem:den	188	分母整除的数论部分有形式证明。	release_bundle/lean/H1Squarefree.lean	RumorH1.Squarefree.periodic_denom_dvd	700	5cbd42434459796b
+推论 2.2	有限长度的非消失	cor:ew	199	核对缩放的有限非零式，转为最终周期障碍见正文。	release_bundle/lean/H1Squarefree.lean	RumorH1.Squarefree.ew_ne_zero_squarefree	1112	5cbd42434459796b
+推论 2.2	有限长度的非消失	cor:ew	199	核对缩放的有限非零式，转为最终周期障碍见正文。	release_bundle/lean/H1SecondDiff.lean	RumorH1.SecondDiff.ew_ne_zero_of_bits	917	081790b0f1ced243
+定理 3.1	任意正位移的重叠	thm:lag	214	先读二阶差分，再读统一位移界。	release_bundle/lean/H1SecondDiff.lean	RumorH1.SecondDiff.second_diff_power_bound	927	081790b0f1ced243
+定理 3.1	任意正位移的重叠	thm:lag	214	先读二阶差分，再读统一位移界。	release_bundle/lean/H1SecondDiff.lean	RumorH1.SecondDiff.universal_lag_bound	983	081790b0f1ced243
+定理 3.2	二次幂位移与小余数	thm:dy	232	两起点、单轨道和锐性分开查。	release_bundle/lean/H1SmallResidue.lean	RumorH1.SmallResidue.dyadic_small_residue_min	370	df730385a9567397
+定理 3.2	二次幂位移与小余数	thm:dy	232	两起点、单轨道和锐性分开查。	release_bundle/lean/H1SmallResidue.lean	RumorH1.SmallResidue.dyadic_two_scale_upper	391	df730385a9567397
+定理 3.2	二次幂位移与小余数	thm:dy	232	两起点、单轨道和锐性分开查。	release_bundle/lean/H1SmallResidue.lean	RumorH1.SmallResidue.same_orbit_dyadic_unified	526	df730385a9567397
+定理 3.2	二次幂位移与小余数	thm:dy	232	两起点、单轨道和锐性分开查。	release_bundle/lean/H1Sharp.lean	RumorH1.Sharp.approach_two	137	328f9547b87c3805
+说明 3.3	三倍二次幂位移		251	核对附加假设。	release_bundle/lean/H1TripleLag.lean	RumorH1.TripleLag.same_orbit_b3	165	786936c83a517c8c
+引理 4.1	形式小命中	lem:hit	265	最短形式见证有单独的充要条件。	release_bundle/lean/H1SmallHit.lean	RumorH1.SmallHit.raw_forces_small	218	ac5aece56e84faff
+引理 4.1	形式小命中	lem:hit	265	最短形式见证有单独的充要条件。	release_bundle/lean/H1SmallHit.lean	RumorH1.SmallHit.first_small_iff_min_raw	241	ac5aece56e84faff
+命题 4.2	正代表和折叠	prop:fold	278	有向边界判据与无向折叠都可定位。	release_bundle/lean/H1Fold.lean	RumorH1.Fold.positive_iff	106	080def32f3d64a20
+命题 4.2	正代表和折叠	prop:fold	278	有向边界判据与无向折叠都可定位。	release_bundle/lean/H1Fold.lean	RumorH1.Fold.all_iff_recurrent_boundary	284	080def32f3d64a20
+命题 4.2	正代表和折叠	prop:fold	278	有向边界判据与无向折叠都可定位。	release_bundle/lean/H1Fold.lean	RumorH1.Fold.rep_fold	312	080def32f3d64a20
+定理 4.3	任意历史长度与预定短字	thm:word	291	量词允许随商字和参数选择层号。	release_bundle/lean/H1Universal.lean	RumorH1.Universal.history_and_word	175	9f1e1dba0bfd2fec
+定理 4.3	任意历史长度与预定短字	thm:word	291	量词允许随商字和参数选择层号。	release_bundle/lean/H1Excursion.lean	RumorH1.Excursion.clear_word	13	9d7390c97218caf6
+定理 4.3	任意历史长度与预定短字	thm:word	291	量词允许随商字和参数选择层号。	release_bundle/lean/H1Excursion.lean	RumorH1.Excursion.no_formal_hit	54	9d7390c97218caf6
+引理 5.1	同一斜率的截距	lem:I	335	整数情形 $Q=1$ 有形式证明，其他允许分母查正文。	release_bundle/lean/H1Grid.lean	RumorH1.Grid.same_I	119	96483bf813d1cc6e
+引理 5.2	匹配字的分母界	lem:q	346	形式证明覆盖 $Q=1$。	release_bundle/lean/H1Grid.lean	RumorH1.Grid.denominator_bound	167	96483bf813d1cc6e
+命题 5.3	选择计数	prop:price	361	整数选择不等式已经形式化，推广用正文。	release_bundle/lean/H1Bands.lean	RumorH1.Bands.selected	207	59bd8905929bc457
+定理 5.4	严格半熵	thm:strict	382	整数 $Q=1$ 的严格平方界及等价式在 Lean，平方自由推广含纸笔部分。	release_bundle/lean/H1Strict.lean	RumorH1.Strict.strict_square	78	cfd33a3a7e1ac678
+定理 5.4	严格半熵	thm:strict	382	整数 $Q=1$ 的严格平方界及等价式在 Lean，平方自由推广含纸笔部分。	release_bundle/lean/H1Half.lean	RumorH1.Half.dies_iff_square	242	6c39c14c603c3989
+说明 5.5	精确舍入与二进代价		391	$Q=1$ 的辅助结果。	release_bundle/lean/H1Rounding.lean	RumorH1.Rounding.no_multiple	139	fd44cae9cd8ad047
+说明 5.5	精确舍入与二进代价		391	$Q=1$ 的辅助结果。	release_bundle/lean/H1Cutoff.lean	RumorH1.Cutoff.selected_cut	95	6353bf71fa44b830
+说明 5.5	精确舍入与二进代价		391	$Q=1$ 的辅助结果。	release_bundle/lean/H1BinaryCost.lean	RumorH1.BinaryCost.price_lower	124	0037d43f4af19a7f
+定理 6.1	区间经验条件熵	thm:local	406	整数局部计数在 Lean，熵、覆盖及极限在论文。	release_bundle/lean/H1Prices.lean	RumorH1.Prices.peak_bound	22	04b681790c38a16b
+定理 6.1	区间经验条件熵	thm:local	406	整数局部计数在 Lean，熵、覆盖及极限在论文。	release_bundle/lean/H1Prices.lean	RumorH1.Prices.local_bound	103	04b681790c38a16b
+定理 6.1	区间经验条件熵	thm:local	406	整数局部计数在 Lean，熵、覆盖及极限在论文。	release_bundle/lean/H1Prices.lean	RumorH1.Prices.mark_bound	121	04b681790c38a16b
+推论 6.2	严重偏置的长段	cor:bias	429	这是用局部计数推出的纸笔估计。	release_bundle/lean/H1Prices.lean	RumorH1.Prices.local_bound	103	04b681790c38a16b
+推论 6.3	块熵与有限状态预测	cor:predict	443	概率与信息论推论见论文，关联的计数入口如下。	release_bundle/lean/H1Prices.lean	RumorH1.Prices.mark_bound	121	04b681790c38a16b
+引理 7.1	平坦重数迫使整除	lem:flat	466	有限组合结论。	release_bundle/lean/H1Missing.lean	RumorH1.Missing.flat_dvd	257	ef685f5f020e9f83
+引理 7.2	反向权重的缺层	lem:loss	475	有限整数不等式。	release_bundle/lean/H1WeightLoss.lean	RumorH1.WeightLoss.loss	181	0cecc14aef65b773
+定理 7.3	反向模像的统一上界	thm:support	495	$1/4$ 的显式形式已核查，更强渐近指数另用分析。此处 $D(S,h)$ 数模像。	release_bundle/lean/H1Potential.lean	RumorH1.Potential.finite_bound	126	f866ee1ad9eb9a8c
+定理 7.3	反向模像的统一上界	thm:support	495	$1/4$ 的显式形式已核查，更强渐近指数另用分析。此处 $D(S,h)$ 数模像。	release_bundle/lean/H1Quarter.lean	RumorH1.Quarter.support_quarter	121	94ce2d5cdd90f038
+定理 7.3	反向模像的统一上界	thm:support	495	$1/4$ 的显式形式已核查，更强渐近指数另用分析。此处 $D(S,h)$ 数模像。	release_bundle/lean/H1Support.lean	RumorH1.Support.allowed_bound	40	cb00d412bce874a8
+命题 8.1	两类稀疏终层	prop:layers	544	模标签单射有形式证明，渐近计数见论文。	release_bundle/lean/H1LayerPack.lean	RumorH1.LayerPack.key_size	73	4c4c2a4b604c0087
+命题 8.1	两类稀疏终层	prop:layers	544	模标签单射有形式证明，渐近计数见论文。	release_bundle/lean/H1LayerPack.lean	RumorH1.LayerPack.key_injective_mod	137	4c4c2a4b604c0087
+命题 8.1	两类稀疏终层	prop:layers	544	模标签单射有形式证明，渐近计数见论文。	release_bundle/lean/H1SmallHit.lean	RumorH1.SmallHit.unit_layer_mod16	401	ac5aece56e84faff
+定理 8.2	稀疏观测的等价归约	thm:reduce	571	等价式已形式化，两个条件尚未分别对全体证明。	release_bundle/lean/H1Observe.lean	RumorH1.Observe.theorem_8_2	176	831df60f82ba6bd8
+定理 8.2	稀疏观测的等价归约	thm:reduce	571	等价式已形式化，两个条件尚未分别对全体证明。	release_bundle/lean/H1Observe.lean	RumorH1.Observe.allDie_iff_obsWord_unbounded	181	831df60f82ba6bd8
+定理 8.2	稀疏观测的等价归约	thm:reduce	571	等价式已形式化，两个条件尚未分别对全体证明。	release_bundle/lean/H1Observe.lean	RumorH1.Observe.section_10_1	285	831df60f82ba6bd8
+推论 8.3	单位首返图	cor:chain	582	等价归约。	release_bundle/lean/H1UnitChain.lean	RumorH1.UnitChain.h1_iff_word_noChain	131	3d00b3f770784078
+命题 9.1	初值三分之一的障碍	prop:third	628	Lean 有指定非零式。全体预测与模条件结论还用正文。	release_bundle/lean/H1Squarefree.lean	RumorH1.Squarefree.ew_ne_zero_one_third	1149	5cbd42434459796b
+定理 9.2	精确维数的分离族	thm:cantor	653	构造和维数是纸笔证明。排除整数使用严格平方界。	release_bundle/lean/H1Strict.lean	RumorH1.Strict.strict_square	78	cfd33a3a7e1ac678

@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1Synthesis.lean
+'RumorH1.Synthesis.keptWord_of_hasSmallWord' depends on axioms: [propext, Quot.sound]
+'RumorH1.Synthesis.h1_iff_keptWord_and_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

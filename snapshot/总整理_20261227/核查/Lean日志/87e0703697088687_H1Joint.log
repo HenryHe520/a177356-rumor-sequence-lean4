@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R26/H1Joint.lean
+'RumorH1.Joint.four_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.bound' depends on axioms: [propext, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.step' depends on axioms: [propext, Quot.sound]
+'RumorH1.Joint.price_true' depends on axioms: [propext, Quot.sound]
+'RumorH1.Joint.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Joint.safe_last_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.flip_before' depends on axioms: [propext, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.flip_price' depends on axioms: [propext, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.odd_color' depends on axioms: [propext, Quot.sound]
+'RumorH1.Joint.switch_pair' depends on axioms: [propext, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.large_before' depends on axioms: [propext, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.spread' depends on axioms: [propext, Quot.sound]
+'RumorH1.Joint.last_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Joint.0.RumorH1.Joint.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Joint.four_half' depends on axioms: [propext, Classical.choice, Quot.sound]

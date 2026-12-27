@@ -1,0 +1,14 @@
+h 1 cases through this length 8
+h 2 cases through this length 72
+h 3 cases through this length 584
+h 4 cases through this length 632
+h 5 cases through this length 728
+h 6 cases through this length 920
+All cyclic sets agree with the signed description.
+boxes 256 power 1 max 44739243 / 33554432 ratio 1.3333333432674408
+boxes 256 power 2 max 45105276 / 33554432 ratio 1.344241976737976
+boxes 256 power 4 max 44037683 / 33554432 ratio 1.3124252259731293
+boxes 256 power 8 max 38900276 / 33554432 ratio 1.1593185663223267
+boxes 256 power 12 max 34019297 / 33554432 ratio 1.013854056596756
+boxes 256 power 16 max 29772134 / 33554432 ratio 0.8872787356376648
+boxes 256 power 20 max 26055464 / 33554432 ratio 0.7765133380889893

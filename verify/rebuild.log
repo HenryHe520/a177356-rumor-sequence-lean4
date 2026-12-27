@@ -1,6 +1,6 @@
 H1 release_bundle clean audit
 Started (UTC): 2026-12-16T14:19:10+00:00
-Lean executable: C:\Users\何如\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe
+Lean executable: %USERPROFILE%\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe
 Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
 Scanned Lean modules: 52
 
@@ -60,7 +60,7 @@ STATIC PASS H1Window.lean
 Static summary: modules=52, forbidden_token_hits=0, line_start_debug_directive_hits=0, failing_files=0
 Topological build order: H1Coalesce27 -> H1CoalesceCounterexample -> H1Core -> H1Missing -> H1WeightLoss -> H1Branch -> H1Potential -> H1Quarter -> H1Window -> H1Return -> H1Block -> H1Four -> H1Bits -> H1Dyadic -> H1Sharp -> H1MatchBounds -> H1SmallResidue -> H1SecondDiff -> H1Complexity -> H1ExitRecurrence -> H1ExitTransition -> H1InverseExit -> H1ExitGraph -> H1ExitSieve -> H1ResiduePack -> H1FirstHit -> H1SmallHit -> H1Squarefree -> H1Synthesis -> H1TripleLag -> H1UnitChain -> H1Fold -> H1ReturnGap -> H1ReturnTriple -> H1Six -> H1Slope -> H1Entropy -> H1Spacing -> H1Half -> H1Strict -> H1Support -> H1LayerPack -> H1Observe -> H1Universal -> H1Excursion -> H1Grid -> H1Bands -> H1Prices -> H1Rounding -> H1Distinct -> H1Cutoff -> H1BinaryCost
 Public theorem declarations discovered: 417 (unique: 417)
-Fresh temporary build directory: C:\Users\何如\AppData\Local\Temp\H1_release_v2qbqwo3
+Fresh temporary build directory: %USERPROFILE%\AppData\Local\Temp\H1_release_v2qbqwo3
 
 === CLEAN FROM-SCRATCH MODULE BUILD ===
 [01/52] H1Coalesce27: returncode=0 warnings=0 stdout_bytes=0 elapsed=1.321s

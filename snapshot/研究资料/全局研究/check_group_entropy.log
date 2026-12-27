@@ -1,0 +1,15 @@
+recursion checked 3360
+alpha=7/10 D 1 first zero L 3 previous sufficient L 3
+alpha=7/10 D 2 first zero L 4 previous sufficient L 5
+alpha=7/10 D 3 first zero L 4 previous sufficient L 7
+alpha=7/10 D 4 first zero L 5 previous sufficient L 10
+alpha=7/10 D 8 first zero L 6 previous sufficient L 19
+alpha=7/10 D 16 first zero L 7 previous sufficient L 38
+alpha=7/10 D 32 first zero L 8 previous sufficient L 75
+alpha=7/10 D 64 first zero L 10 previous sufficient L 150
+alpha=7/10 D 128 first zero L 11 previous sufficient L 299
+alpha=7/10 D 256 first zero L 12 previous sufficient L 598
+alpha=7/10 D 512 first zero L 13 previous sufficient L 1195
+alpha=7/10 D 1024 first zero L 14 previous sufficient L 2390
+row minor checks 2000
+cyclic identities with shifted exponents 4000

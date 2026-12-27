@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R33/H1TwoColumn.lean
+'_private.H1TwoColumn.0.RumorH1.TwoColumn.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1TwoColumn.0.RumorH1.TwoColumn.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1TwoColumn.0.RumorH1.TwoColumn.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1TwoColumn.0.RumorH1.TwoColumn.shift' depends on axioms: [propext, Quot.sound]
+'_private.H1TwoColumn.0.RumorH1.TwoColumn.part_step' depends on axioms: [propext, Quot.sound]
+'RumorH1.TwoColumn.pair_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.TwoColumn.single_column' depends on axioms: [propext, Classical.choice, Quot.sound]

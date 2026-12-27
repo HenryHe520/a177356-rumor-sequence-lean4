@@ -1,0 +1,26 @@
+1 height 1 at last 1 T 1 witness 1 dist 1,1 pairs 0 0 time 0.706
+2 height 1 at last 1 T 2 witness 1 dist 0,4 pairs 0 0 time 0.706
+3 height 2 at last 2 T 5 witness 4,1 dist 0,6,2 pairs 4 2 time 0.707
+4 height 2 at last 2 T 2 witness 4,3 dist 0,9,7 pairs 8 3 time 0.707
+5 height 3 at last 3 T 27 witness c,10,1 dist 0,14,17,1 pairs 32 11 time 0.708
+6 height 3 at last 3 T 58 witness 10,2c,1 dist 0,24,37,3 pairs 64 15 time 0.71
+7 height 3 at last 3 T 121 witness 3c,40,1 dist 0,36,85,7 pairs 128 35 time 0.716
+8 height 3 at last 3 T 248 witness 3c,c0,1 dist 0,42,199,15 pairs 256 53 time 0.751
+9 height 3 at last 3 T 333 witness 40,100,3 dist 0,75,378,59 pairs 768 227 time 0.827
+10 height 3 at last 3 T 332 witness 40,300,3 dist 0,104,787,133 pairs 1536 339 time 1.089
+11 height 4 at last 4 T 283 witness 40,300,400,7 dist 0,208,1481,350,9 pairs 5312 1313 time 2.072
+12 height 4 at last 4 T 1594 witness 40,400,b00,17 dist 0,374,2867,833,22 pairs 10624 1969 time 2.073
+13 height 4 at last 4 T 1627 witness 100,c00,1000,5 dist 0,748,5441,1934,69 pairs 25664 4583 time 2.074
+14 height 4 at last 4 T 10618 witness 100,1000,2c00,25 dist 0,1260,10777,4197,150 pairs 51328 6873 time 2.078
+15 height 4 at last 4 T 10617 witness 100,3c00,4000,25 dist 0,2114,21156,9189,309 pairs 99584 14618 time 2.085
+16 height 4 at last 4 T 37624 witness 100,3c00,c000,65 dist 0,2898,42727,19288,623 pairs 199168 21931 time 2.099
+17 height 4 at last 4 T 93005 witness 300,4000,10000,1f dist 0,5755,82216,41430,1671 pairs 471040 72170 time 2.133
+18 height 4 at last 4 T 33100 witness 300,4000,30000,5f dist 0,8794,163253,86594,3503 pairs 942080 108226 time 2.212
+19 height 5 at last 5 T 123547 witness 1540,4000,30000,40000,81b dist 0,17588,315674,180862,10145,19 pairs 2366144 366218 time 2.392
+20 height 5 at last 5 T 515386 witness 3d40,4000,40000,b0000,3b dist 0,30840,615657,379925,22114,40 pairs 4732288 549435 time 2.79
+21 height 5 at last 4 T 1715833 witness 4000,2b940,100000,b dist 0,61680,1181160,807486,46746,80 pairs 10103808 1140671 time 3.737
+22 height 5 at last 4 T 2771618 witness 6c00,50000,100000,239 dist 0,99641,2323078,1676093,95332,160 pairs 20207616 1711926 time 5.82
+23 height 5 at last 4 T 2744983 witness 34000,41540,400000,81b dist 0,195947,4515921,3483264,193156,320 pairs 39659520 3455678 time 10.37
+24 height 5 at last 4 T 8693070 witness 24000,52740,400000,1837 dist 0,346521,8903349,7139526,387180,640 pairs 79319040 5182572 time 20.051
+25 height 5 at last 5 T 13274261 witness 38700,84000,400000,1000000,5b dist 0,690418,17411472,14602895,848217,1430 pairs 174684160 17614760 time 40.546
+direct layer checks 4094 ok

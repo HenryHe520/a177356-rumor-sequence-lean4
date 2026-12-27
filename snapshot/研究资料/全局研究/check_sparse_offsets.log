@@ -1,0 +1,6 @@
+p, k, h = 10 1169 4 {'wrap': 396, 'positive shift': 0, 'negative shift': 0, 'equations': 450}
+p, k, h = 12 3618 5 {'wrap': 294, 'positive shift': 336, 'negative shift': 336, 'equations': 336}
+p, k, h = 13 9085 7 {'wrap': 270, 'positive shift': 273, 'negative shift': 273, 'equations': 273}
+p, shifts, t, size, edge, gap, coverage = 10007 [6185] 33 34 1 206 238
+p, shifts, t, size, edge, gap, coverage = 30030 [10010, 18018] 6 15 0 2002 105
+p, shifts, t, size, edge, gap, coverage = 200003 [82843, 146412] 24 325 26 152 2275

@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R27/H1ThirdLock.lean
+'RumorH1.ThirdLock.run3_restart' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.run3_add' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.run3_le' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.run3_mod3' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.run3_ge_four_forever' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.one_third_ge_four_from_step_two' depends on axioms: [propext, Quot.sound]
+'RumorH1.ThirdLock.no_formal_word_in_unit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ThirdLock.bits3_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.ThirdLock.third_visits_below_two_and_splits' depends on axioms: [propext, Classical.choice, Quot.sound]

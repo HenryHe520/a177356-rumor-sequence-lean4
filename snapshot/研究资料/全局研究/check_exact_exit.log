@@ -1,0 +1,7 @@
+n 10 tested 1200 max exact steps 14 returns 23 first 10 coarse misses 1001 max coarse error 14 extra 14 bits exact 1200
+n 14 tested 1200 max exact steps 11 returns 2 first 18 coarse misses 983 max coarse error 13 extra 14 bits exact 1200
+n 18 tested 1200 max exact steps 14 returns 0 first None coarse misses 1004 max coarse error 11 extra 14 bits exact 1200
+n 23 tested 1200 max exact steps 17 returns 0 first None coarse misses 936 max coarse error 14 extra 14 bits exact 1200
+n 31 tested 1200 max exact steps 25 returns 0 first None coarse misses 952 max coarse error 12 extra 14 bits exact 1200
+n 49 tested 1200 max exact steps 43 returns 0 first None coarse misses 940 max coarse error 11 extra 14 bits exact 1200
+n 80 tested 1200 max exact steps 74 returns 0 first None coarse misses 979 max coarse error 12 extra 14 bits exact 1200

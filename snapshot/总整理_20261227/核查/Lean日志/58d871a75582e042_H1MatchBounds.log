@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/A177356_H1_archive_R01-R23.zip!/A177356_H1/H1MatchBounds.lean | 历史存档/归档包/A177356_H1_density.zip!/H1MatchBounds.lean | 历史存档/归档包/A177356_H1_R24_Lean.zip!/H1MatchBounds.lean | 历史存档/归档包/H1_331_Lean.zip!/H1MatchBounds.lean | 历史存档/归档包/H1_351_Lean.zip!/H1MatchBounds.lean | 历史存档/归档包/H1_complexity_Lean.zip!/H1MatchBounds.lean | 历史存档/归档包/H1_Gemini.zip!/H1MatchBounds.lean
+'RumorH1.MatchBounds.le_two_pow' depends on axioms: [propext, Quot.sound]
+'RumorH1.MatchBounds.same_orbit_no_two_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MatchBounds.same_orbit_length_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MatchBounds.sharp_match_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MatchBounds.le_two_pow' depends on axioms: [propext, Quot.sound]
+'RumorH1.MatchBounds.same_orbit_no_two_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MatchBounds.same_orbit_length_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.MatchBounds.sharp_match_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

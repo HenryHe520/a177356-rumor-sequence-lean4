@@ -1,0 +1,14 @@
+h 1 count at 1/4 2 max row 2 diag average 1/2
+h 2 count at 1/4 4 max row 2 diag average 1/2
+h 3 count at 1/4 6 max row 2 diag average 1/2
+h 4 count at 1/4 36 max row 6 diag average 1/2
+h 5 count at 1/4 118 max row 14 diag average 1/2
+h 6 count at 1/4 612 max row 42 diag average 1/2
+h 7 count at 1/4 1684 max row 62 diag average 1/2
+h 8 count at 1/4 7048 max row 158 diag average 1/2
+(5, 8) C 18/5 mean reciprocal 5/8 sync 1/4
+(8, 10) C 165/64 mean reciprocal 73/256 sync 0
+(12, 11) C 439/128 mean reciprocal 65/256 sync 0
+(20, 12) C 145741/20480 mean reciprocal 8543/30720 sync 0
+(31, 12) C 21733/3968 mean reciprocal 181691/1290240 sync 0
+(40, 12) C 4629/1280 mean reciprocal 15/176 sync 0

@@ -1,0 +1,11 @@
+h,d,lang 12 1 2 sum min,shift(+,-),max 12368 1280 0 162640865501698237 logZ upper 1304 L .5 13112 / 4096 = 3.201171875 time 0.08
+h,d,lang 12 2 2 sum min,shift(+,-),max 12368 1504 0 488130244131930 logZ upper 1519 L .5 13426 / 4096 = 3.277832031 time 0.07
+h,d,lang 12 3 2 sum min,shift(+,-),max 12368 1648 0 1017621071760529 logZ upper 1664 L .5 13520 / 4096 = 3.30078125 time 0.07
+h,d,lang 12 4 2 sum min,shift(+,-),max 12368 1760 0 45330150658162 logZ upper 1772 L .5 13472 / 4096 = 3.2890625 time 0.07
+h,d,lang 12 5 2 sum min,shift(+,-),max 12368 1840 0 3351648756034291 logZ upper 1858 L .5 13318 / 4096 = 3.251464844 time 0.07
+h,d,lang 14 2 2 sum min,shift(+,-),max 49520 5760 0 3869879614087148 logZ upper 5780 L .5 54344 / 16384 = 3.316894531 time 1.06
+h,d,lang 14 3 2 sum min,shift(+,-),max 49520 6288 0 562668149039536 logZ upper 6305 L .5 55181 / 16384 = 3.367980957 time 1.0
+h,d,lang 14 4 2 sum min,shift(+,-),max 49520 6672 0 19329462569590 logZ upper 6685 L .5 55548 / 16384 = 3.390380859 time 1.05
+h,d,lang 14 5 2 sum min,shift(+,-),max 49520 6960 0 219557994253477484 logZ upper 6986 L .5 55550 / 16384 = 3.39050293 time 1.01
+h,d,lang 15 4 2 sum min,shift(+,-),max 99088 13216 0 126861234916510 logZ upper 13232 L .5 111696 / 32768 = 3.408691406 time 4.33
+h,d,lang 15 5 2 sum min,shift(+,-),max 99088 13792 0 48175890369116096 logZ upper 13817 L .5 111923 / 32768 = 3.415618896 time 4.36

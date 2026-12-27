@@ -1,0 +1,7 @@
+edge reflections 282486 near pairs 468282 wrap pairs 20460
+t 229 H 3 sizes [4, 2, 2, 2, 2, 2, 2, 2, 4, 2, 4] entrances 11993
+t 313 H 4 sizes [2, 4, 4, 4, 4, 2, 2, 2, 2, 4] entrances 7361
+t 411 H 2 sizes [2, 2, 2, 2, 2, 2, 2, 2, 2, 2] entrances 4555
+t 449 H 1 sizes [1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2] entrances 7627
+t 555 H 0 sizes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] entrances 2239
+full input paths 1349120 contacts 65969 entrances 33775 continuation tests 64388

@@ -1,0 +1,8 @@
+h,b 4 4 sum min,shift(+,-),max 40 0 0 288243570492572672 logZ upper 17 rate 1.0625 L .5 2.359375 time 0.0
+h,b 8 4 sum min,shift(+,-),max 768 176 0 403019838282264 logZ upper 187 rate 0.73046875 L .5 2.942382812 time 0.0
+h,b 10 4 sum min,shift(+,-),max 3088 608 0 2159407462157622 logZ upper 623 rate 0.60839844 L .5 2.988525391 time 0.01
+h,b 12 4 sum min,shift(+,-),max 12368 2448 0 57196913851698 logZ upper 2460 rate 0.60058594 L .5 2.994384766 time 0.07
+h,b 13 4 sum min,shift(+,-),max 24748 4880 0 95215707018433416 logZ upper 4904 rate 0.59863281 L .5 2.996337891 time 0.23
+h,b 14 4 sum min,shift(+,-),max 49520 9776 0 3931524175103584 logZ upper 9796 rate 0.59790039 L .5 2.99798584 time 0.97
+h,b 15 4 sum min,shift(+,-),max 99088 19552 0 439321072748493814 logZ upper 19580 rate 0.59753418 L .5 2.999542236 time 4.74
+h,b 16 4 sum min,shift(+,-),max 198272 39136 0 32635051172574 logZ upper 39151 rate 0.59739685 L .5 3.001041412 time 19.91

@@ -1,0 +1,9 @@
+extension identities (including zero rows) 2779840
+actual initial states, independent group cuts 94672 116
+gap endpoints and exact factorial moment counts 81924
+j, mean layers, variance, median maximal ratio, void fraction 4 1.5 0.25 2.5 0.0
+j, mean layers, variance, median maximal ratio, void fraction 8 2.3125 0.3398438 3.0 0.0
+j, mean layers, variance, median maximal ratio, void fraction 12 2.7773438 0.4797211 3.0 0.0
+j, mean layers, variance, median maximal ratio, void fraction 16 3.1651611 0.740422 3.6666667 0.0
+j, mean layers, variance, median maximal ratio, void fraction 20 3.4659729 0.8565463 4.0 0.0
+finite census only, not an estimate of limiting constants

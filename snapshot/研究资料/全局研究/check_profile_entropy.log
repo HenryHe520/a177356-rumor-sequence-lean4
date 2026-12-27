@@ -1,0 +1,5 @@
+odd slope tests 2510 odd directions by delay [(1, 252), (2, 112), (3, 64), (4, 42), (5, 18), (6, 12), (7, 2)] max N^2 error 0.20837558185611366
+even slope full modulus tests 696
+lifted lattice directions 5000
+determinant-one direction changes 12000 max rescaled remainder 15.220245003262798
+cost arrays 34096 admissible 45 admissible with nonperiodic input at this lag 16

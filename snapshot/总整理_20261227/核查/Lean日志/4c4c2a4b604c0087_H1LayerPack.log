@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+release_bundle/lean/H1LayerPack.lean
+'_private.H1LayerPack.0.RumorH1.LayerPack.double_mod' depends on axioms: [propext, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.sums_mod' depends on axioms: [propext, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.mass_mod' depends on axioms: [propext]
+'RumorH1.LayerPack.allowed_shift' depends on axioms: [propext, Quot.sound]
+'RumorH1.LayerPack.key_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.index_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.cop' depends on axioms: [propext, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.ordered_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerPack.key_injective_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1LayerPack.0.RumorH1.LayerPack.last_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerPack.ticket_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerPack.long_ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.LayerPack.h1_iff_kept_long' depends on axioms: [propext, Classical.choice, Quot.sound]

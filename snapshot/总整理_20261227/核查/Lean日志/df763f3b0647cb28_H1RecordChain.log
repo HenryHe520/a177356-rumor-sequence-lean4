@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R30/H1RecordChain.lean
+'RumorH1.RecordChain.chain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.rows_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.all_iff_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.exact_at' depends on axioms: [propext, Quot.sound]
+'RumorH1.RecordChain.monotone_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.monotone_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1RecordChain.0.RumorH1.RecordChain.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.often_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.RecordChain.all_iff_often' depends on axioms: [propext, Classical.choice, Quot.sound]

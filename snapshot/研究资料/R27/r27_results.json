@@ -1,0 +1,268 @@
+{
+  "mainline_a": {
+    "seeds_checked_160": 12880,
+    "step_updates_160": 1648640,
+    "regression_32_2": {
+      "46": {
+        "z": 2,
+        "Mh": 1,
+        "posMh": 1,
+        "zeroMh": 0
+      },
+      "79": {
+        "z": 1,
+        "Mh": 2,
+        "posMh": 2,
+        "zeroMh": 0
+      },
+      "234": {
+        "z": 118,
+        "Mh": 2,
+        "posMh": 2,
+        "zeroMh": 0
+      },
+      "235": {
+        "z": 1,
+        "Mh": 4,
+        "posMh": 4,
+        "zeroMh": 0
+      },
+      "392": {
+        "z": 0,
+        "Mh": 6,
+        "posMh": 4,
+        "zeroMh": 2
+      }
+    },
+    "early_finite_rep_207_1": {
+      "non_greedy_zero_layer": 230,
+      "non_greedy_steps": 23,
+      "word_23": "00000001001011111110111",
+      "greedy_zero_layer": 12230,
+      "greedy_steps": 12023
+    }
+  },
+  "mainline_b": {
+    "eligible_below_20000": 2498,
+    "links_to_unit": 1131,
+    "links_to_zero": 1367,
+    "unit_links_with_internal_z2": 344,
+    "mirror_zero_odd_predecessor_mod16_counts": {
+      "5": 519,
+      "7": 363,
+      "13": 342,
+      "15": 262
+    }
+  },
+  "r5_and_third": {
+    "dyadic_K_N": {
+      "2": {
+        "size": 1,
+        "mirror_pairs": 0,
+        "unpaired": 1,
+        "elements": [
+          2
+        ]
+      },
+      "4": {
+        "size": 1,
+        "mirror_pairs": 0,
+        "unpaired": 1,
+        "elements": [
+          2
+        ]
+      },
+      "8": {
+        "size": 2,
+        "mirror_pairs": 0,
+        "unpaired": 2,
+        "elements": [
+          2,
+          8
+        ]
+      },
+      "16": {
+        "size": 1,
+        "mirror_pairs": 0,
+        "unpaired": 1,
+        "elements": [
+          2
+        ]
+      },
+      "32": {
+        "size": 3,
+        "mirror_pairs": 0,
+        "unpaired": 3,
+        "elements": [
+          10,
+          24,
+          32
+        ]
+      },
+      "64": {
+        "size": 6,
+        "mirror_pairs": 3,
+        "unpaired": 0,
+        "elements": [
+          26,
+          34,
+          56,
+          74,
+          96,
+          104
+        ]
+      },
+      "128": {
+        "size": 4,
+        "mirror_pairs": 2,
+        "unpaired": 0,
+        "elements": [
+          64,
+          66,
+          192,
+          194
+        ]
+      },
+      "256": {
+        "size": 4,
+        "mirror_pairs": 2,
+        "unpaired": 0,
+        "elements": [
+          24,
+          32,
+          482,
+          490
+        ]
+      },
+      "512": {
+        "size": 4,
+        "mirror_pairs": 2,
+        "unpaired": 0,
+        "elements": [
+          442,
+          482,
+          544,
+          584
+        ]
+      },
+      "1024": {
+        "size": 5,
+        "mirror_pairs": 2,
+        "unpaired": 1,
+        "elements": [
+          472,
+          906,
+          930,
+          1120,
+          1578
+        ]
+      },
+      "2048": {
+        "size": 5,
+        "mirror_pairs": 2,
+        "unpaired": 1,
+        "elements": [
+          554,
+          1378,
+          1656,
+          2442,
+          3544
+        ]
+      },
+      "4096": {
+        "size": 3,
+        "mirror_pairs": 1,
+        "unpaired": 1,
+        "elements": [
+          482,
+          6528,
+          7712
+        ]
+      },
+      "8192": {
+        "size": 3,
+        "mirror_pairs": 0,
+        "unpaired": 3,
+        "elements": [
+          24,
+          9258,
+          9560
+        ]
+      },
+      "16384": {
+        "size": 6,
+        "mirror_pairs": 1,
+        "unpaired": 4,
+        "elements": [
+          2600,
+          3552,
+          13952,
+          15042,
+          22298,
+          29218
+        ]
+      }
+    },
+    "third_orbit_16_1_3_visits_lt2_1M": [
+      [
+        1,
+        17,
+        "2/3"
+      ],
+      [
+        2,
+        18,
+        "4/3"
+      ],
+      [
+        217,
+        233,
+        "5/3"
+      ],
+      [
+        937,
+        953,
+        "5/3"
+      ],
+      [
+        9140,
+        9156,
+        "4/3"
+      ],
+      [
+        46345,
+        46361,
+        "5/3"
+      ],
+      [
+        287641,
+        287657,
+        "5/3"
+      ]
+    ],
+    "third_orbit_mirror_snaps_1M": [
+      {
+        "enter_step": 3192,
+        "enter_layer": 3208,
+        "exit_step": 9140,
+        "exit_layer": 9156,
+        "duration": 5948,
+        "exit_pair": [
+          "4/3",
+          "2/3"
+        ]
+      },
+      {
+        "enter_step": 46930,
+        "enter_layer": 46946,
+        "exit_step": 287641,
+        "exit_layer": 287657,
+        "duration": 240711,
+        "exit_pair": [
+          "5/3",
+          "1/3"
+        ]
+      }
+    ]
+  }
+}

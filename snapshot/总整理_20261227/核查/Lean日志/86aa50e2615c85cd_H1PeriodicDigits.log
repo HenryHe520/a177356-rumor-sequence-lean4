@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R34/H1PeriodicDigits.lean
+'RumorH1.PeriodicDigits.telescope' depends on axioms: [propext, Quot.sound]
+'_private.H1PeriodicDigits.0.RumorH1.PeriodicDigits.unique_rep' depends on axioms: [propext, Quot.sound]
+'RumorH1.PeriodicDigits.state_period' depends on axioms: [propext, Quot.sound]
+'RumorH1.PeriodicDigits.period' depends on axioms: [propext, Quot.sound]
+'RumorH1.PeriodicDigits.complement_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.PeriodicDigits.complement' depends on axioms: [propext, Classical.choice, Quot.sound]

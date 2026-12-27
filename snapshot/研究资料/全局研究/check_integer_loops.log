@@ -1,0 +1,26 @@
+group and terminal checks 192
+24 strict comparisons, reverse nodes 1616052 nonzero r at L=12 104 histogram [(1, 7), (2, 19), (3, 20), (4, 18), (5, 19), (6, 14), (7, 6), (8, 1)]
+L 1 count 1 log2(C)/L 0.0 mean w/L 0.0 mean J/L 0.0
+L 2 count 3 log2(C)/L 0.79248125 mean w/L 0.666666667 mean J/L 0.333333333
+L 3 count 3 log2(C)/L 0.528320834 mean w/L 0.444444444 mean J/L 0.222222222
+L 4 count 3 log2(C)/L 0.396240625 mean w/L 0.333333333 mean J/L 0.166666667
+L 5 count 3 log2(C)/L 0.3169925 mean w/L 0.266666667 mean J/L 0.133333333
+L 6 count 13 log2(C)/L 0.616739953 mean w/L 0.58974359 mean J/L 0.230769231
+L 7 count 13 log2(C)/L 0.528634245 mean w/L 0.505494505 mean J/L 0.197802198
+L 8 count 41 log2(C)/L 0.669694001 mean w/L 0.554878049 mean J/L 0.243902439
+L 9 count 41 log2(C)/L 0.595283556 mean w/L 0.493224932 mean J/L 0.216802168
+L 10 count 105 log2(C)/L 0.671424552 mean w/L 0.628571429 mean J/L 0.337142857
+L 11 count 105 log2(C)/L 0.610385956 mean w/L 0.571428571 mean J/L 0.306493506
+L 12 count 105 log2(C)/L 0.55952046 mean w/L 0.523809524 mean J/L 0.280952381
+L 13 count 105 log2(C)/L 0.516480424 mean w/L 0.483516484 mean J/L 0.259340659
+L 14 count 535 log2(C)/L 0.647385363 mean w/L 0.656074766 mean J/L 0.292389853
+L 15 count 535 log2(C)/L 0.604226339 mean w/L 0.612336449 mean J/L 0.272897196
+L 16 count 1031 log2(C)/L 0.625614289 mean w/L 0.626454898 mean J/L 0.302012609
+L 24 count 15597 log2(C)/L 0.580374206 mean w/L 0.611421 mean J/L 0.280673634
+L 32 count 858125 log2(C)/L 0.615963384 mean w/L 0.628180626 mean J/L 0.298319155
+L 64 count 391942610929 log2(C)/L 0.601747679 mean w/L 0.654524271 mean J/L 0.322249208
+L 128 count 58384709399056791758351 log2(C)/L 0.590843818 mean w/L 0.663847467 mean J/L 0.32731991
+L 256 bits 151 log2(C)/L 0.588586884 mean w/L 0.665743125 mean J/L 0.331411038
+L 512 bits 301 log2(C)/L 0.586283257 mean w/L 0.665996916 mean J/L 0.331922843
+L 1024 bits 600 log2(C)/L 0.585715947 mean w/L 0.666517168 mean J/L 0.332528527
+L 2048 bits 1199 log2(C)/L 0.585185121 mean w/L 0.666567671 mean J/L 0.333063705

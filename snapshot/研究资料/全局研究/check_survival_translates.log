@@ -1,0 +1,6 @@
+digit pairs checked 32752
+designs, paths, maximum word length, maximum layer bits, total steps 25 4800 1098 2069 1775232
+short carry runs, peak length 1728 1003
+finite integer span, input coordinates before and after merging, t,M,layers,min r,step,max r,dimension 12 12 1012 7603 6 50 3 605 13
+finite integer span, input coordinates before and after merging, t,M,layers,min r,step,max r,dimension 16 16 1012 7603 4 50 3 605 17
+finite integer span, input coordinates before and after merging, t,M,layers,min r,step,max r,dimension 20 19 1012 7603 6 50 3 605 20

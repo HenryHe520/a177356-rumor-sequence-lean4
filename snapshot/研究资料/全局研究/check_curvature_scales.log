@@ -1,0 +1,5 @@
+h 128 J 2 totals {'anchor_atomic': 77, 'symmetric': 539, 'samples': 755, 'anchors': 104, 'split': 17, 'death': 3}
+h 256 J 3 totals {'anchor_atomic': 82, 'split': 107, 'death': 3, 'symmetric': 734, 'samples': 989, 'anchors': 112}
+h 511 J 3 totals {'anchor_atomic': 88, 'symmetric': 616, 'samples': 819, 'anchors': 111, 'split': 23, 'death': 3}
+h 1024 J 5 totals {'anchor_atomic': 88, 'split': 128, 'death': 4, 'symmetric': 792, 'samples': 1143, 'anchors': 128}
+h 2048 J 6 totals {'anchor_atomic': 89, 'symmetric': 617, 'samples': 1039, 'anchors': 136, 'split': 48, 'death': 5, 'outside_first_tie_cell': 7}

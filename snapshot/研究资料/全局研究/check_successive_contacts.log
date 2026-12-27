@@ -1,0 +1,12 @@
+checked 20,000 jumps at arbitrary heights
+exact graph comparisons: 27 matches counted with repeats: 1
+graph examples: [(15760, 15792, 15816, 'UV')]
+{'D values': 347284, 'quadratics': 2841856, 'ranges': 533947, 'W computed': 95805238, 'formal': 2}
+through 128 quadratics 3780881
+range 9 128 offset 5 nonempty []
+{'D values': 392704, 'quadratics': 3780881, 'ranges': 111344, 'W computed': 601932}
+through 256 quadratics 710040
+through 384 quadratics 2954896
+through 512 quadratics 7749572
+range 129 512 offset 2 nonempty []
+{'D values': 993281, 'quadratics': 7749572, 'ranges': 6037, 'W computed': 4478}

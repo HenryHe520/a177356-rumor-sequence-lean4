@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R28/H1Lex.lean
+'RumorH1.Lex.exact_nil' depends on axioms: [propext, Quot.sound]
+'RumorH1.Lex.exact_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.skip_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Lex.0.RumorH1.Lex.next_le' depends on axioms: [propext, Quot.sound]
+'RumorH1.Lex.greedy_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.greedy_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Lex.best_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]

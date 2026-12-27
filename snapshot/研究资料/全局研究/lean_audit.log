@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'BackwardRead.product_mono' depends on axioms: [propext, Quot.sound]
+'BackwardRead.product_eq' depends on axioms: [propext, Quot.sound]
+'BackwardRead.price' depends on axioms: [propext, Quot.sound]
+'BackwardRead.hist_step' depends on axioms: [propext]
+'BackwardRead.true_branch' depends on axioms: [propext, Quot.sound]
+'BackwardRead.hist_bound' depends on axioms: [propext, Quot.sound]
+'BackwardRead.branch_sum' depends on axioms: [propext]
+'BackwardRead.score_price' depends on axioms: [propext, Quot.sound]
+'BackwardRead.step_price' depends on axioms: [propext, Quot.sound]
+'BackwardRead.positive' depends on axioms: [propext, Quot.sound]
+'BackwardRead.telescope' depends on axioms: [propext, Quot.sound]
+'BackwardRead.mistake_bound' depends on axioms: [propext, Quot.sound]
+'BackwardRead.hist_lift' depends on axioms: [propext, Quot.sound]
+'BackwardRead.score_lift' depends on axioms: [propext, Quot.sound]
+'BackwardRead.guess_lift' depends on axioms: [propext, Quot.sound]
+'BackwardRead.low_only' depends on axioms: [propext, Quot.sound]
+PASS BackwardRead.lean, 16 public theorems

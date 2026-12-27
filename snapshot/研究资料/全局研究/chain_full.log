@@ -1,0 +1,59 @@
+eligible odd layers 16777214 per octave 0 seed 177356 batch 128
+at 32 starts 2 live groups 1 peak 1 ops 4 scores [(0, 1)] sec 0.437
+at 64 starts 6 live groups 4 peak 4 ops 76 scores [(0, 3), (1, 1)] sec 0.437
+at 128 starts 14 live groups 8 peak 8 ops 540 scores [(0, 8)] sec 0.437
+at 256 starts 30 live groups 9 peak 9 ops 2492 scores [(0, 8), (1, 1)] sec 0.437
+at 512 starts 62 live groups 11 peak 12 ops 7036 scores [(0, 3), (1, 7), (2, 1)] sec 0.437
+at 1024 starts 126 live groups 19 peak 20 ops 18684 scores [(0, 15), (1, 3), (2, 1)] sec 0.437
+event 1503 127 1
+at 2048 starts 254 live groups 24 peak 32 ops 51580 scores [(0, 19), (1, 3), (2, 1), (3, 1)] sec 0.437
+event 2671 1647 1
+at 4096 starts 510 live groups 37 peak 43 ops 140028 scores [(0, 30), (1, 5), (3, 2)] sec 0.437
+at 8192 starts 1022 live groups 63 peak 65 ops 382716 scores [(0, 52), (1, 9), (2, 1), (3, 1)] sec 0.438
+event 11951 9259 1
+at 16384 starts 2046 live groups 82 peak 92 ops 1038076 scores [(0, 71), (1, 6), (2, 4), (3, 1)] sec 0.438
+event 17855 6267 1
+event 18911 6459 1
+at 32768 starts 4094 live groups 125 peak 131 ops 2871164 scores [(0, 116), (1, 5), (2, 2), (3, 1), (4, 1)] sec 0.439
+at 65536 starts 8190 live groups 166 peak 184 ops 8096380 scores [(0, 150), (1, 11), (2, 3), (4, 1), (5, 1)] sec 0.442
+pending 65536 6267 22520 5
+at 131072 starts 16382 live groups 265 peak 276 ops 22738556 scores [(0, 249), (1, 12), (2, 2), (4, 1), (5, 1)] sec 0.447
+pending 131072 6267 50280 5
+event 131567 104655 1
+event 227099 74811 1
+event 229339 211195 1
+at 262144 starts 32766 live groups 340 peak 381 ops 64503676 scores [(0, 314), (1, 22), (2, 3), (5, 1)] sec 0.462
+pending 262144 6267 160714 5
+event 504799 202751 1
+event 504799 280591 1
+at 524288 starts 65534 live groups 485 peak 530 ops 181553148 scores [(0, 454), (1, 25), (2, 5), (3, 1)] sec 0.497
+event 550939 461995 1
+at 1048576 starts 131070 live groups 688 peak 756 ops 512127356 scores [(0, 654), (1, 30), (2, 3), (5, 1)] sec 0.604
+pending 1048576 461995 163224 5
+at 2097152 starts 262142 live groups 1042 peak 1052 ops 1444038780 scores [(0, 1000), (1, 35), (2, 6), (5, 1)] sec 0.89
+pending 2097152 461995 1995680 5
+at 4194304 starts 524286 live groups 1438 peak 1482 ops 4070773628 scores [(0, 1382), (1, 49), (2, 7)] sec 1.674
+event 5494683 1715823 1
+at 8388608 starts 1048574 live groups 2046 peak 2121 ops 11501491580 scores [(0, 1983), (1, 54), (2, 8), (4, 1)] sec 5.549
+event 8438699 7511051 1
+event 9356459 3543103 1
+event 9356459 4039983 1
+event 11940367 6350783 1
+event 15817707 8994815 1
+event 15817707 13794223 1
+at 16777216 starts 2097150 live groups 2867 peak 2977 ops 32485736572 scores [(0, 2786), (1, 72), (2, 6), (3, 3)] sec 22.213
+event 30736619 22565611 1
+at 33554432 starts 4194302 live groups 4053 peak 4174 ops 91759171708 scores [(0, 3957), (1, 87), (2, 5), (3, 4)] sec 68.375
+event 48101867 44694303 1
+event 49349083 32343979 1
+event 54912155 49366347 1
+at 67108864 starts 8388606 live groups 5779 peak 5896 ops 259475839612 scores [(0, 5672), (1, 93), (2, 10), (3, 4)] sec 192.526
+event 72796187 65285871 1
+event 86394911 28495707 1
+event 93142315 76297995 1
+event 95648235 86843071 1
+event 97084379 83111451 1
+event 107398635 69125071 1
+event 115189659 96786303 1
+at 134217728 starts 16777214 live groups 8170 peak 8281 ops 733746834812 scores [(0, 8051), (1, 113), (2, 3), (3, 2), (4, 1)] sec 483.351
+END no second completed segment through cutoff 134217728

@@ -1,0 +1,7 @@
+no odd carry 2 [0] 2
+no odd carry 4 [0, 2] 4
+no odd carry 10 [0, 2, 6, 8] 8
+counts 448
+fourier rows, coefficients, max ratio 444 1790868 1.0000000000000002
+direct sets, visited points, new partners 489 29551628 {'zero': 32, 'upper': 60} [(7, 2, 3, 70, 50, 'zero'), (7, 2, 3, 102, 50, 'zero'), (7, 2, 3, 38, 46, 'zero')]
+formal borrows {'upper': 42, 'zero': 14}

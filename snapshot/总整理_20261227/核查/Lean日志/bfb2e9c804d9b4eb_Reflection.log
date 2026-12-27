@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/专题调研/Reflection.lean
+'ReflectionSurvey.hit_iff_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionSurvey.after' depends on axioms: [propext, Quot.sound]
+'ReflectionSurvey.shift' does not depend on any axioms
+'ReflectionSurvey.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionSurvey.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionSurvey.hit_iff_break' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,56 @@
+scalar comparisons 900
+cuts 2382 batches 204 threads 5
+batches done 1 seconds 64.51
+batches done 5 seconds 64.51
+batches done 9 seconds 131.43
+batches done 13 seconds 194.99
+batches done 17 seconds 258.81
+batches done 21 seconds 322.15
+batches done 25 seconds 322.17
+batches done 29 seconds 386.16
+batches done 33 seconds 450.2
+batches done 37 seconds 514.04
+batches done 41 seconds 578.59
+batches done 45 seconds 578.81
+batches done 49 seconds 643.09
+batches done 53 seconds 706.44
+batches done 57 seconds 772.29
+batches done 61 seconds 835.87
+batches done 65 seconds 836.25
+batches done 69 seconds 899.93
+batches done 73 seconds 962.74
+batches done 77 seconds 1025.85
+batches done 81 seconds 1090.67
+batches done 85 seconds 1091.12
+batches done 89 seconds 1155.09
+batches done 93 seconds 1207.06
+batches done 97 seconds 1257.88
+batches done 101 seconds 1308.73
+batches done 105 seconds 1309.05
+batches done 109 seconds 1360.75
+batches done 113 seconds 1411.95
+batches done 117 seconds 1462.35
+batches done 121 seconds 1513.09
+batches done 125 seconds 1513.52
+batches done 129 seconds 1567.56
+batches done 133 seconds 1621.05
+batches done 137 seconds 1671.61
+batches done 141 seconds 1721.98
+batches done 145 seconds 1722.42
+batches done 149 seconds 1773.48
+batches done 153 seconds 1828.04
+batches done 157 seconds 1885.53
+batches done 161 seconds 1947.5
+batches done 165 seconds 1948.12
+batches done 169 seconds 2006.18
+batches done 173 seconds 2060.87
+batches done 177 seconds 2115.37
+batches done 181 seconds 2165.55
+batches done 185 seconds 2166.11
+batches done 189 seconds 2216.76
+batches done 193 seconds 2267.84
+batches done 197 seconds 2319.27
+batches done 201 seconds 2354.51
+mark 19150097643616 2 strict-positive
+mark 19464741184734 19464741184734 strict-positive
+checked 10221915237088 steps in 2354.53

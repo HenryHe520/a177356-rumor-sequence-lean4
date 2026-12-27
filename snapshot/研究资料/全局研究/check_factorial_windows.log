@@ -1,0 +1,19 @@
+b 3 coset sizes 1 1 max index bits 17
+b 4 coset sizes 2 2 max index bits 38
+b 5 coset sizes 4 4 max index bits 87
+b 6 coset sizes 8 8 max index bits 200
+b 7 coset sizes 16 16 max index bits 457
+b 8 coset sizes 32 32 max index bits 1034
+phase bits 7 systems 500 coordinate checks 4741
+phase bits 13 systems 500 coordinate checks 4662
+phase bits 24 systems 500 coordinate checks 4706
+phase bits 48 systems 500 coordinate checks 4754
+R n k h 1 5 32 5 equations 45 left 9 wrap 0 negative E 0
+R n k h 1 7 128 7 equations 45 left 9 wrap 0 negative E 0
+R n k h 1 10 1024 10 equations 45 left 9 wrap 0 negative E 0
+R n k h 1 12 4096 12 equations 45 left 9 wrap 0 negative E 0
+R n k h 1 9 2045 7 equations 55 left 10 wrap 0 negative E 51
+R n k h 2 5 929 5 equations 72 left 16 wrap 28 negative E 0
+R n k h 2 6 4228 4 equations 30 left 10 wrap 10 negative E 30
+R n k h 3 4 3856 4 equations 45 left 15 wrap 30 negative E 44
+R n k h 4 3 3491 3 equations 84 left 24 wrap 90 negative E 0

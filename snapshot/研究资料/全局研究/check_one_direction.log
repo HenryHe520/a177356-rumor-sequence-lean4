@@ -1,0 +1,24 @@
+cycle 1 layers 2 single 3 roots 4 mean 1.5 roots/H 2.0 start0 2
+cycle 2 layers 4 single 5 roots 10 mean 1.25 roots/H 1.25 start0 2
+cycle 3 layers 8 single 11 roots 24 mean 1.375 roots/H 1.0 start0 2
+cycle 4 layers 16 single 22 roots 56 mean 1.375 roots/H 0.875 start0 4
+cycle 5 layers 32 single 43 roots 122 mean 1.34375 roots/H 0.7625 start0 4
+cycle 6 layers 64 single 82 roots 264 mean 1.28125 roots/H 0.6875 start0 8
+cycle 7 layers 128 single 166 roots 584 mean 1.296875 roots/H 0.6517857 start0 4
+cycle 8 layers 256 single 332 roots 1280 mean 1.296875 roots/H 0.625 start0 8
+cycle 9 layers 512 single 683 roots 2792 mean 1.3339844 roots/H 0.6059028 start0 7
+cycle 10 layers 1024 single 1384 roots 6048 mean 1.3515625 roots/H 0.590625 start0 14
+cycle 11 layers 2048 single 2803 roots 12948 mean 1.3686523 roots/H 0.5747514 start0 28
+cycle 12 layers 4096 single 5660 roots 27600 mean 1.3818359 roots/H 0.5615234 start0 56
+cycle 13 layers 8192 single 11415 roots 58448 mean 1.3934326 roots/H 0.5488281 start0 112
+cycle 14 layers 16384 single 22895 roots 123392 mean 1.3973999 roots/H 0.5379464 start0 224
+cycle 15 layers 32768 single 45684 roots 259122 mean 1.394165 roots/H 0.5271851 start0 42
+cycle 16 layers 65536 single 90881 roots 542920 mean 1.386734 roots/H 0.5177689 start0 84
+cycle 17 layers 131072 single 183224 roots 1134348 mean 1.3978882 roots/H 0.5090817 start0 127
+cycle 18 layers 262144 single 367737 roots 2365712 mean 1.4028053 roots/H 0.5013597 start0 254
+cycle 19 layers 524288 single 734040 roots 4918776 mean 1.4000702 roots/H 0.49378 start0 508
+sample 32 32768 mean 1.3909302 se 0.0048689 roots/H 0.4408875 se 0.002434 quarters [np.float64(0.110809), np.float64(0.294159), np.float64(0.412109), np.float64(0.573853)]
+sample 64 32768 mean 1.4542236 se 0.0054617 roots/H 0.4059057 se 0.0024435 quarters [np.float64(0.108246), np.float64(0.294312), np.float64(0.454193), np.float64(0.597473)]
+sample 96 16384 mean 1.4664917 se 0.0078982 roots/H 0.3901291 se 0.0034394 quarters [np.float64(0.102173), np.float64(0.298828), np.float64(0.456116), np.float64(0.609375)]
+sample 122 16384 mean 1.4787598 se 0.0080039 roots/H 0.3770512 se 0.0033706 quarters [np.float64(0.0979), np.float64(0.29834), np.float64(0.45874), np.float64(0.623779)]
+OK

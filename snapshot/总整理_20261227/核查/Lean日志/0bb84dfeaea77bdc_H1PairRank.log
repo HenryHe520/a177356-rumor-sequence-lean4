@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R36/H1PairRank.lean
+'PairDebt.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.expands' depends on axioms: [propext, Quot.sound]
+'PairDebt.drops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.paid_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.active_floor' depends on axioms: [propext, Quot.sound]
+'PairDebt.cutoff' depends on axioms: [propext, Quot.sound]

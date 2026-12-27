@@ -1,0 +1,12 @@
+k C w0 w1 limits 0.5465547021957408 0.5623769657106322 0.17371918291831567 0.2569976919052808 1.210242304222757 1.345890839241536
+top flips 98292
+four-factor max sample 0.2365507588738928 bound 0.24048494156391084
+matrix blocks 672
+n r h actual formal expected 7 0 8 63 64 64
+n r h actual formal expected 7 1 9 85 88 64
+n r h actual formal expected 8 0 9 126 128 128
+n r h actual formal expected 8 1 10 120 120 128
+n r h actual formal expected 9 0 10 255 256 256
+n r h actual formal expected 9 1 12 262 264 256
+n r h actual formal expected 10 0 12 510 512 512
+n r h actual formal expected 10 1 13 536 536 512

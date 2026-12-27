@@ -1,0 +1,4 @@
+certified floor prefix by two exact squares, n = 10000000
+discarded by h <= n (small n): 0
+survivors modulus 2^s {8: 195937, 16: 1471, 24: 9, 32: 1, 48: 1, 64: 1}
+actual solutions: [2]

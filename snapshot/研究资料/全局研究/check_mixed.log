@@ -1,0 +1,16 @@
+bit_flip_terms 296920
+conditional_logs 906
+frequency_masses 510
+level_target_checks 43740
+lift_pairs 116496
+linearized_slopes 3556
+mixed_shift_terms 28080
+mixed_word_means 18720
+out_of_range_words 247
+real_endpoints 22081
+two_endpoint_modes 276032
+max_float_error lift_sum 8.88e-16
+max_float_error mixed_product 8.88e-15
+max_float_error two_endpoint_fourier 1.94e-15
+max_float_error unit_mass 1.22e-15
+all checks passed

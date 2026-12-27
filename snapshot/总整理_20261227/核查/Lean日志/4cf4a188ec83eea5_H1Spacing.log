@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+历史存档/归档包/H1_331_Lean.zip!/H1Spacing.lean | 历史存档/归档包/H1_351_Lean.zip!/H1Spacing.lean
+'_private.H1Spacing.0.RumorH1.Spacing.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Spacing.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Spacing.fits_mono' does not depend on any axioms
+'RumorH1.Spacing.fits_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Spacing.fits_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Spacing.no_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1Spacing.0.RumorH1.Spacing.to_segment' depends on axioms: [propext, Quot.sound]
+'RumorH1.Spacing.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Spacing.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]

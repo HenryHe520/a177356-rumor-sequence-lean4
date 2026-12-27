@@ -1,0 +1,19 @@
+mask vs paths 968 terminal sites 91960 full strips 508 extra eliminations on short strips 18
+independent no-new-pair sites 6812
+h first_pivot first_other left even_total other_classes_if_few
+1 0 0 2 2 []
+2 1 0 3 4 []
+3 0 0 6 8 []
+4 1 2 9 16 [4, 20]
+5 0 0 18 32 []
+6 0 0 36 64 []
+7 0 0 72 128 []
+8 1 9 134 256 [24, 72, 120, 184, 312, 360, 376, 472, 488]
+9 0 0 268 512 []
+10 1 0 535 1024 []
+11 0 0 1070 2048 []
+12 0 0 2140 4096 []
+13 0 0 4280 8192 []
+14 0 0 8560 16384 []
+15 0 0 17120 32768 []
+16 1 42 34197 65536 [2032, 4080, 6128, 8176, 12272, 16368, 18416, 20464]

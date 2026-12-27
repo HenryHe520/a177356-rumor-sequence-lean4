@@ -1,0 +1,29 @@
+direct checks 931
+h 16 K 96 layers 300 B zero 0 12B beyond cutoff 7 nonempty steps 938 seconds 0.93
+median of within-layer sample medians (new,all, capped) [4.0909, 5.0]
+threshold 2.0 used 300 new,all [0.31823, 0.26976] rmse [0.21941, 0.18295] limit 0.13534
+threshold 4.0 used 300 new,all [0.50191, 0.45101] rmse [0.15919, 0.11826] limit 0.36788
+threshold 5.77078 used 300 new,all [0.59691, 0.55003] rmse [0.12036, 0.08311] limit 0.5
+threshold 8.0 used 300 new,all [0.67569, 0.63448] rmse [0.08975, 0.06029] limit 0.60653
+threshold 12.0 used 293 new,all [0.75935, 0.72518] rmse [0.05943, 0.04382] limit 0.71653
+h 32 K 96 layers 200 B zero 0 12B beyond cutoff 7 nonempty steps 812 seconds 2.81
+median of within-layer sample medians (new,all, capped) [4.6594, 5.1429]
+threshold 2.0 used 200 new,all [0.25797, 0.22927] rmse [0.15651, 0.13215] limit 0.13534
+threshold 4.0 used 200 new,all [0.46083, 0.43188] rmse [0.11794, 0.09379] limit 0.36788
+threshold 5.77078 used 200 new,all [0.56479, 0.53781] rmse [0.0908, 0.07206] limit 0.5
+threshold 8.0 used 200 new,all [0.64932, 0.6251] rmse [0.06913, 0.05784] limit 0.60653
+threshold 12.0 used 193 new,all [0.74023, 0.72059] rmse [0.05218, 0.04853] limit 0.71653
+h 64 K 80 layers 140 B zero 0 12B beyond cutoff 9 nonempty steps 761 seconds 10.48
+median of within-layer sample medians (new,all, capped) [5.2014, 5.3485]
+threshold 2.0 used 140 new,all [0.20625, 0.19232] rmse [0.10022, 0.08745] limit 0.13534
+threshold 4.0 used 140 new,all [0.4217, 0.40723] rmse [0.08807, 0.07813] limit 0.36788
+threshold 5.77078 used 140 new,all [0.53536, 0.52125] rmse [0.06961, 0.06214] limit 0.5
+threshold 8.0 used 138 new,all [0.63034, 0.61812] rmse [0.06072, 0.05764] limit 0.60653
+threshold 12.0 used 131 new,all [0.73311, 0.72338] rmse [0.05139, 0.04993] limit 0.71653
+h 128 K 64 layers 100 B zero 0 12B beyond cutoff 11 nonempty steps 662 seconds 26.64
+median of within-layer sample medians (new,all, capped) [5.5219, 5.5801]
+threshold 2.0 used 100 new,all [0.18734, 0.18031] rmse [0.08375, 0.0757] limit 0.13534
+threshold 4.0 used 100 new,all [0.39875, 0.39188] rmse [0.07227, 0.06613] limit 0.36788
+threshold 5.77078 used 99 new,all [0.51531, 0.50931] rmse [0.06793, 0.0653] limit 0.5
+threshold 8.0 used 95 new,all [0.62615, 0.62023] rmse [0.06361, 0.06128] limit 0.60653
+threshold 12.0 used 89 new,all [0.72805, 0.72349] rmse [0.06022, 0.05852] limit 0.71653

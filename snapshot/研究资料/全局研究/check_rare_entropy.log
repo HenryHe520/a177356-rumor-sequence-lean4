@@ -1,0 +1,5 @@
+quadratic cases 700 phase identities 71350
+fixed mask subwords 402996 nonempty occurrence masks 6076
+directions 1824 exit lengths [(1, 950), (2, 410), (3, 204), (4, 120), (5, 64), (6, 42), (7, 20), (8, 8), (9, 6)]
+successive positions 5516 post-exit windows 1868
+averaging tests 1000

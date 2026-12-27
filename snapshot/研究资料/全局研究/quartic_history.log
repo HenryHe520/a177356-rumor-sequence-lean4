@@ -1,0 +1,90 @@
+mesh 4 59 child forms 2013
+cutoff 68 k 4 1 0 exp 0.58542286 cost 26.22547
+cutoff 28 k 4 1 1 exp 0.56067428 cost 32.21508
+cutoff 24 k 4 1 2 exp 0.55443734 cost 31.83426
+cutoff 48 k 4 1 3 exp 0.57803768 cost 33.03276
+cutoff 60 k 4 1 4 exp 0.58305204 cost 29.22849
+cutoff 40 k 4 1 5 exp 0.57332852 cost 31.58761
+cutoff 28 k 4 1 6 exp 0.56109796 cost 26.75307
+cutoff 76 k 4 1 7 exp 0.58682202 cost 29.34879
+cutoff 60 k 4 1 8 exp 0.5827543 cost 29.78881
+cutoff 28 k 4 1 9 exp 0.55860187 cost 32.51631
+cutoff 24 k 4 1 10 exp 0.5544635 cost 32.92885
+cutoff 44 k 4 1 11 exp 0.57529918 cost 34.84192
+cutoff 52 k 4 1 12 exp 0.57988021 cost 31.21067
+cutoff 40 k 4 1 13 exp 0.57230331 cost 32.44946
+cutoff 28 k 4 1 14 exp 0.56566054 cost 24.68504
+cutoff 120 k 4 1 15 exp 0.59191487 cost 26.74162
+cutoff 40 k 4 3 1 exp 0.57465619 cost 32.27174
+cutoff 24 k 4 3 2 exp 0.55738733 cost 29.89401
+cutoff 32 k 4 3 3 exp 0.56783544 cost 32.45578
+cutoff 36 k 4 3 4 exp 0.57171448 cost 30.41594
+cutoff 104 k 4 3 5 exp 0.59043683 cost 31.23348
+cutoff 24 k 4 3 6 exp 0.55578889 cost 29.65032
+cutoff 28 k 4 3 7 exp 0.55958506 cost 37.92578
+cutoff 92 k 4 3 8 exp 0.58935593 cost 28.71731
+cutoff 44 k 4 3 9 exp 0.57505962 cost 33.52282
+cutoff 24 k 4 3 10 exp 0.55976855 cost 26.47207
+cutoff 32 k 4 3 11 exp 0.565622 cost 32.94004
+cutoff 36 k 4 3 12 exp 0.5717404 cost 30.39643
+cutoff 24 k 4 3 14 exp 0.55581305 cost 28.81389
+cutoff 28 k 4 3 15 exp 0.55960537 cost 37.89637
+cutoff 36 k 4 5 0 exp 0.57175224 cost 30.39397
+cutoff 32 k 4 5 1 exp 0.56581712 cost 32.92016
+cutoff 24 k 4 5 2 exp 0.55678407 cost 28.03848
+cutoff 44 k 4 5 3 exp 0.57499347 cost 35.09168
+cutoff 136 k 4 5 4 exp 0.59288896 cost 26.46908
+cutoff 28 k 4 5 5 exp 0.55894288 cost 38.28577
+cutoff 24 k 4 5 6 exp 0.55509128 cost 31.9221
+cutoff 280 k 4 5 7 exp 0.59646262 cost 29.62266
+cutoff 36 k 4 5 8 exp 0.57173019 cost 30.39917
+cutoff 32 k 4 5 9 exp 0.56722417 cost 32.31298
+cutoff 24 k 4 5 10 exp 0.55895252 cost 27.41153
+cutoff 40 k 4 5 11 exp 0.57462782 cost 32.27454
+cutoff 400 k 4 5 12 exp 0.59762334 cost 26.62371
+cutoff 28 k 4 5 13 exp 0.55891557 cost 38.24354
+cutoff 24 k 4 5 14 exp 0.55639467 cost 28.55857
+cutoff 56 k 4 7 0 exp 0.58143774 cost 30.82329
+cutoff 44 k 4 7 1 exp 0.57604807 cost 33.80915
+cutoff 24 k 4 7 2 exp 0.55442924 cost 32.94166
+cutoff 28 k 4 7 3 exp 0.55916627 cost 32.24236
+cutoff 84 k 4 7 4 exp 0.58863569 cost 27.10385
+cutoff 72 k 4 7 5 exp 0.586138 cost 29.6864
+cutoff 28 k 4 7 6 exp 0.56515887 cost 24.98846
+cutoff 40 k 4 7 7 exp 0.5734417 cost 31.77978
+cutoff 64 k 4 7 8 exp 0.5839626 cost 28.87111
+cutoff 52 k 4 7 9 exp 0.58036769 cost 32.02785
+cutoff 24 k 4 7 10 exp 0.55449665 cost 32.14624
+cutoff 28 k 4 7 11 exp 0.56027596 cost 32.42331
+cutoff 56 k 4 7 12 exp 0.58276448 cost 27.25739
+cutoff 176 k 4 7 13 exp 0.59467882 cost 25.5976
+cutoff 28 k 4 7 14 exp 0.56082596 cost 26.71921
+cutoff 36 k 4 7 15 exp 0.57155629 cost 32.73601
+mesh 5 59 child forms 4416
+cutoff 490 k 5 3 0 exp 0.59815559 cost 22.54728
+cutoff 110 k 5 3 13 exp 0.59155121 cost 24.47039
+cutoff 75 k 5 3 16 exp 0.58714234 cost 25.88233
+cutoff 85 k 5 5 15 exp 0.58856457 cost 24.89203
+cutoff 325 k 5 5 31 exp 0.59720483 cost 22.30323
+cutoff 110 k 5 19 0 exp 0.59154082 cost 24.13393
+cutoff 445 k 5 19 13 exp 0.59795297 cost 22.71773
+cutoff 120 k 5 19 16 exp 0.5919799 cost 24.73446
+cutoff 230 k 5 21 15 exp 0.59607223 cost 22.57591
+cutoff 90 k 5 21 31 exp 0.58963109 cost 24.48484
+mesh 6 59 child forms 9578
+cutoff 120 k 6 3 29 exp 0.59238997 cost 22.51518
+cutoff 72 k 6 19 29 exp 0.58701671 cost 24.95088
+cutoff 138 k 6 19 61 exp 0.59325359 cost 23.29486
+cutoff 672 k 6 35 13 exp 0.59869093 cost 21.05769
+cutoff 156 k 6 35 45 exp 0.59421254 cost 22.19768
+cutoff 90 k 6 51 13 exp 0.5895649 cost 23.93609
+cutoff 84 k 6 51 45 exp 0.58858943 cost 24.42879
+mesh 7 59 child forms 21544
+cutoff 105 k 7 3 61 exp 0.59076271 cost 23.49564
+cutoff 742 k 7 3 125 exp 0.59880655 cost 21.43904
+cutoff 217 k 7 67 61 exp 0.59584108 cost 21.94142
+cutoff 154 k 7 67 125 exp 0.5941094 cost 22.69767
+uniform bound (742, (7, 3, 125))
+unresolved d count 78 largest 642
+unresolved d >= 400 [(416, 8), (418, 8), (448, 8), (480, 8), (482, 8), (514, 2), (610, 8), (642, 2)]
+seconds 26.91

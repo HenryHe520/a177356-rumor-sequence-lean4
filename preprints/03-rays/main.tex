@@ -1,0 +1,339 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25.4mm,top=25mm,bottom=26mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools,newtxtext,newtxmath,microtype}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor,fancyhdr,titlesec}
+\definecolor{navy}{HTML}{1B4378}
+\definecolor{muted}{HTML}{4A4A4A}
+\definecolor{rulegray}{HTML}{C6CDD6}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy,
+bookmarksnumbered=true,pdfauthor={Henry He},pdftitle={Fast first zeros on rational lines in the binary rumor sequence},
+pdfkeywords={OEIS A177356, running modulus, rational lines, hitting times, periodic binary expansions}]{hyperref}
+\usepackage{bookmark}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape\color{muted}Fast first zeros on rational lines}
+\fancyhead[R]{\footnotesize\scshape\color{muted}Henry He}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{{\color{rulegray}\hrule height \headrulewidth width \headwidth \vskip-\headrulewidth}}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{17pt plus 3pt minus 2pt}{7pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 2pt minus 2pt}{4pt plus 1pt}
+\setlength{\parindent}{1.25em}
+\setlist{leftmargin=1.85em,topsep=3pt,itemsep=2.5pt,parsep=0pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{2em}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\id}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\projsrc}{\url{https://github.com/HenryHe520/a177356-rumor-sequence-lean4}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Fast first zeros on rational lines\\[3pt] in the binary rumor sequence\par}
+\vspace{4mm}
+{\large Henry He}\\[3pt]
+{\small\itshape Beijing Institute of Technology, Beijing, China}\\[2pt]
+{\small\href{https://orcid.org/0009-0002-4021-070X}{ORCID 0009-0002-4021-070X}\enspace$\cdot$\enspace Preprint v1\enspace$\cdot$\enspace\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\end{center}
+\begin{quote}\small
+\noindent\textbf{Abstract.}
+Consider the recurrence \(z_{m+1}=2z_m\bmod(m+1)\) starting at \(z_t=xt+J\) on a fixed arithmetic progression of layers. For a rational non-dyadic slope \(0<x<1\), a single sufficiently late terminating seed gives infinitely many first zeros in \(\log_2 t+O(1)\) steps. The construction inserts periods of the binary expansion of \(x\) into the original quotient word and preserves its final segment. For every fixed \(K\) we classify all sufficiently large starts with first zero in \(h\le\log_2 t+K\) steps. They form finitely many families \(t=A2^h-h+E\), each with \(h\) in an arithmetic progression. This gives a rational coefficient in the logarithmic counting law and an exact expression for the fastest limiting offset. We also give explicit families on dyadic lines. The universal termination problem remains open.
+\end{quote}
+\noindent{\small\textit{Keywords.} Running modulus recursions, first hitting times, periodic binary expansions, OEIS A177356.}
+
+\section{From one example to a family}\label{sec:setup}
+Let \(t,r\) be integers with \(1\le r\le t\). Define
+\begin{equation}\label{eq:rec}
+ z_t=r,\qquad 2z_{t+i-1}=(t+i)b_i+z_{t+i},\qquad
+ 0\le z_{t+i}<t+i\quad(i\ge1).
+\end{equation}
+Each quotient \(b_i\) is a bit. Write \(h(t,r)\) for the least \(i\ge1\) with \(z_{t+i}=0\), with value \(+\infty\) if there is no such \(i\). Thus \(h\) counts steps and \(t+h\) is the terminal layer. For example, \(h(672,224)=8\). On the same line \(r=t/3\), one has
+\[
+ t=\tfrac83(2^h-1)-h,\qquad h(t,t/3)=h
+\]
+for all sufficiently large even \(h\). We explain how one terminating example can generate such a family, even when its own hitting time is far from minimal.
+
+The recurrence belongs to the class studied by Dearden and Metzger~\cite{dm}. The unit case \(r=1\) gives the waiting times in OEIS~A177356~\cite{oeis}. Dearden, Iiams and Metzger~\cite{dim} relate termination to greedy sums with weights \(i2^{-i}\). Previous work~\cite{he} uses quotient words to study restrictions on a possible infinite positive orbit. Here the initial layer varies, and a finite word determines a candidate layer on a prescribed line.
+
+Throughout Sections~\ref{sec:setup}--\ref{sec:opt}, take
+\begin{equation}\label{eq:line}
+ x=\frac pq\in(0,1),\quad (p,q)=1,\quad q=2^v q_0,\quad q_0>1\ \text{odd},\qquad
+ r=xt+J,\quad t\equiv s\pmod d ,
+\end{equation}
+where \(d\ge1\) is divisible by \(q\), \(s\in\Z\) and \(xs+J\in\Z\). Only starts with \(1\le r\le t\) are counted. Write \(P=\operatorname{ord}_{q_0}2\), \(w=\nu_2(d)\), \(h(t)=h(t,xt+J)\), and use base-two logarithms. The binary digits of \(x\) have preperiod \(v\) and period \(P\). The condition \(q_0>1\) excludes a constant periodic tail.
+
+Two questions motivate the results. If we can verify a single first zero on a line, how much does that tell us about later starts? Conversely, if first zeros occur close to the fastest scale, can we list all the starting layers which realize them? The answer to both questions uses the same integer measuring the difference between a quotient word and the slope.
+
+\newpage
+\subsection{Two assertions about a fixed line}
+\begin{thm}[Insertion of periods]\label{thm:ins}
+Suppose \(h=h(t)<\infty\). Let the first \(v\) quotient bits agree with the first \(v\) binary digits of \(x\), and suppose
+\[
+ t>2q,\qquad h>v,\qquad h\ge v+w.
+\]
+There are a positive rational \(C\) and a positive multiple \(R\) of \(P\) such that every sufficiently large positive multiple \(L\) of \(R\) gives another start on \eqref{eq:line} with
+\begin{equation}\label{eq:lift}
+ t_L=t-L+C(2^L-1),\qquad h(t_L)=h+L .
+\end{equation}
+Its quotient word is obtained by inserting \(L/P\) copies of the repeating block of \(x\) just after the first \(v\) bits. In particular every interval \([X,2^{R+1}X]\) with \(X\) sufficiently large contains such a start.
+\end{thm}
+When \(d\) is odd, \(v=w=0\) and the entire old word becomes a suffix. For general \(d\), every terminating start with \(t>q2^{v+w}(|J|+2)\) satisfies the hypotheses. Thus either there are no terminating starts beyond this threshold, or there are infinitely many with \(h(t)=\log t+O(1)\).
+
+\begin{thm}[Logarithmic window]\label{thm:class}
+Fix \(K\in\mathbb R\). Up to finitely many exceptions, all starts in~\eqref{eq:line} with \(h(t)\le\log t+K\) form a finite disjoint union of families
+\begin{equation}\label{eq:family}
+ t=A2^h-h+E,\qquad h\equiv h_*\pmod M,\qquad h\ge h_{\min},
+\end{equation}
+with rational \(A>0,E\) and positive integer \(M\). Their number up to layer \(X\) is
+\[
+ \#\{t\le X\text{ as in \eqref{eq:line}}: h(t)\le\log t+K\}
+ =\gamma_K\log X+O(1),\qquad \gamma_K=\sum_{\text{families}}\frac1M .
+\]
+The coefficient may vanish. The tests in Section~\ref{sec:class} specify the families, including the strict inequality at the edge of the window.
+\end{thm}
+Neither assertion forces every start on a line to terminate. The results distinguish the existence of short finite words from the general conjecture that \(h(t,r)<\infty\) for every legal pair.
+
+\section{The equation of a word}\label{sec:word}
+For \(0\le y<1\) write \(y=0.y_1y_2\cdots\) in base two, taking the terminating expansion at dyadic rationals. Set
+\begin{equation}\label{eq:rho}
+ \rho(y)=\sum_{j\ge1}j2^{-j}y_j
+        =\sum_{i\ge0}2^{-i}\{2^i y\}.
+\end{equation}
+In the second sum each bit \(y_j\) contributes \(2^{-j}y_j\) exactly \(j\) times. In particular \(0\le\rho(y)<2\).
+
+If \(h=h(t)\) is finite then \(b_h=1\). Write \(y=0.b_1\cdots b_h=B/2^h\), with \(B\) odd. Dividing \eqref{eq:rec} by \(2^i\) and summing gives
+\begin{equation}\label{eq:word}
+ xt+J=ty+\rho(y),\qquad
+ \frac1{q2^h}\le |x-y|\le\frac{|J|+2}{t}.
+\end{equation}
+Indeed \(x\) is non-dyadic, so \(x-y\ne0\). In particular
+\(h\ge\log t-\log(q(|J|+2))\). If \(t>q2^{v+w}(|J|+2)\), then \(h>v+w\) and the first \(v\) bits agree, since \(x\) is at distance at least \(1/q\) from the grid \(2^{-v}\Z\). This proves the threshold assertion after Theorem~\ref{thm:ins}.
+
+For a length \(h\) word ending in one, the equality in~\eqref{eq:word} alone gives a candidate. We need to check that subtraction follows the running modulus rule at every intermediate layer.
+
+\begin{lem}[Legality]\label{lem:legal}
+Suppose a word of length \(h\) ending in one has no run of ones longer than \(B_*\). If \(r=ty+\rho(y)\) is a legal integer seed and \(t\ge 3\cdot2^{B_*+1}\), the word is the quotient word up to its first zero.
+\end{lem}
+\begin{proof}
+Use the word to prescribe the subtractions in \eqref{eq:rec}, temporarily without the range restrictions. All the states are integers and the last is zero by the equation for \(r\). Reading backwards from the final one shows that every earlier state is positive. Put \(g_m=m+2-z_m\). At \(m=t+i\),
+\[
+ 2g_{m-1}=g_m+m(1-b_i),\qquad g_{t+h}=t+h+2 .
+\]
+In reverse order a zero bit gives \(g_{m-1}\ge t/2\), and a one halves the gap. Thus all gaps are at least \(t/2^{B_*+1}\ge3\), so \(z_m\le m-1\). These inequalities verify the quotient rule and exclude an earlier zero.
+\end{proof}
+
+\begin{lem}[Weighted periodic value]\label{lem:delta}
+The reduced denominator of \(q\rho(x)\) is odd, and \(q\rho(x)\notin\Z\). In particular \(\delta=J-\rho(x)\ne0\).
+\end{lem}
+\begin{proof}
+Write \(\alpha=\{2^v x\}=a/q_0\) in lowest terms. Splitting the digits after the first \(v\) gives
+\[
+ 2^v\rho(x)=\sum_{j=1}^v j2^{v-j}x_j+v\alpha+\rho(\alpha).
+\]
+The same calculation after one full period of \(\alpha\) gives
+\[
+ (2^P-1)\rho(\alpha)=\sum_{j=1}^P j2^{P-j}\alpha_j+P\alpha .
+\]
+These equations prove the denominator claim. Integrality of \(q\rho(x)\) would imply integrality of \(q_0\rho(\alpha)\), and then of \(P\alpha\). This contradicts \(0<P\le\varphi(q_0)<q_0\). Finally \(qJ\in\Z\) by \eqref{eq:line}.
+\end{proof}
+
+\section{How insertion changes the starting layer}\label{sec:ins}
+Assume \(y=0.b_1\cdots b_h\) shares the first \(v\) digits of \(x\), with \(h>v\). Write \(U=x_{v+1}\cdots x_{v+P}\). Inserting \(L/P\) copies of \(U\) gives the binary fraction
+\[
+ y_L=0.b_1\cdots b_v\,U^{L/P}\,b_{v+1}\cdots b_h
+\]
+for \(L\ge0\) a multiple of \(P\). After removing the common prefix of length \(v+L\) from \(x,y_L\) the remaining pair of tails is exactly the pair obtained from \(x,y\) by removing \(v\) digits. Each difference of digits in the tails thus moves \(L\) places to the right. Consequently
+\begin{align}
+ y_L-x &= 2^{-L}(y-x),\label{eq:scaled}\\
+ \rho(y_L)-\rho(x)&=2^{-L}\big(\rho(y)-\rho(x)+L(y-x)\big).\label{eq:weighted}
+\end{align}
+If \(t\) satisfies the word equation for \(y\), the unique layer solving the corresponding equation for \(y_L\) is therefore
+\begin{equation}\label{eq:C}
+ t_L=t-L+C(2^L-1),\qquad
+ C=\frac{J-\rho(x)}{y-x}=t+\frac{\rho(y)-\rho(x)}{y-x}.
+\end{equation}
+This calculation works even for rational \(t\) and formal words. Three further facts yield a genuine first zero.
+
+\begin{proof}[Proof of Theorem~\ref{thm:ins}]
+First \(C\ge t-2q\). To see this, take the smallest \(i\ge0\) for which \(\lfloor2^ix\rfloor\ne\lfloor2^iy\rfloor\). A point of \(2^{-i}\Z\) lies between the two arguments, possibly at \(y\). Its distance from \(x\) is at least \(2^{-i}/q\). Each summand with index less than \(i\) in the second expression in~\eqref{eq:rho} contributes one to the difference quotient in~\eqref{eq:C}. The remaining contribution is bounded below by
+\(-2^{1-i}/|y-x|\ge-2q\).
+Thus \(C>0\), even though individual changes in \(\rho\) can have either sign.
+
+Next, by Lemma~\ref{lem:delta},
+\[
+ C=\frac{2^h q(J-\rho(x))}{qB-2^h p},\qquad
+ \nu_2(C)\ge h-v\ge w.
+\]
+Here \(qB-2^h p\) has valuation exactly \(v\), since \(h>v\) and \(B\) is odd. In lowest terms \(C=A/D\) has odd \(D\) and \(2^w\mid A\). Take \(R\) to be a common multiple of \(P,d\) and the order of \(2\) modulo \(D(d/2^w)\), with order one modulo one. Then \(L\) and \(C(2^L-1)\) are both integer multiples of \(d\) for \(R\mid L\).
+
+Finally \(t_L\to\infty\), and \(xt_L+J\) is a legal integer for large \(L\). Since \(U\) contains a zero, no run of ones in the new word has length exceeding \(h+2P\). Its last bit is still one. Lemma~\ref{lem:legal} proves first arrival at step \(h+L\). The ratio \(t_{L+R}/t_L\) tends to \(2^R\), so choosing the first sufficiently late start at or above \(X\) proves the interval assertion.
+\end{proof}
+
+\section{Classification by a signed odd integer}\label{sec:class}
+\begin{proof}[Proof of Theorem~\ref{thm:class}]
+By~\eqref{eq:word}, \(h\to\infty\) as the terminating starts tend to infinity. We may take \(h>v\). For a first-zero word define
+\begin{equation}\label{eq:c}
+ c=q_0B-2^{h-v}p,\qquad y_h=x+\frac{c}{q_0 2^h}.
+\end{equation}
+Then \(c\) is odd, \(y_h=B/2^h\), and \(|c|\le q_0 2^K(|J|+2)\) in the specified window. This leaves finitely many integers to consider.
+
+\paragraph{The word test.}
+For each candidate solve
+\begin{equation}\label{eq:mod1}
+             2^{h-v}p\equiv-c\pmod{q_0}.
+\end{equation}
+If there is a solution, the possible \(h\) form a single class modulo \(P\). At all sufficiently large lengths in this class,
+\(B_h=(2^{h-v}p+c)/q_0\) is odd, lies strictly between zero and \(2^h\), and its \(h\)-digit word agrees with \(x\) in the first \(v\) places. Leading zeros are included. Fix any such length \(h_0\) sufficiently large that all later lengths in the class also have these properties.
+
+\paragraph{The size test.}
+Write \(S_h=2^h\rho(y_h)\in\Z\). The only possible starting layer, allowed for now to be rational, is
+\[
+ t_h=\frac{q_0(2^h J-S_h)}{c}.
+\]
+For \(h=h_0+L\), the word at \(h\) is obtained by period insertion from the word at \(h_0\). Indeed~\eqref{eq:scaled} gives exactly the value in~\eqref{eq:c}, with the prescribed terminating expansion. Applying~\eqref{eq:C} to \(t_{h_0}\) gives
+\begin{equation}\label{eq:coeff}
+ t_h=A_c2^h-h+E_c,\qquad
+ A_c=\frac{q_0\delta}{c},\qquad E_c=t_{h_0}+h_0-A_c2^{h_0}.
+\end{equation}
+We must have \(A_c>0\) for arbitrarily large positive layers. In this case \(t_h/2^h\) approaches \(A_c\) from below, since \(E_c-h<0\) eventually. Thus \(t_h\ge 2^{h-K}\) holds eventually exactly when
+\begin{equation}\label{eq:strict}
+           \operatorname{sgn} c=\operatorname{sgn}\delta,\qquad
+           |c|< 2^K q_0|\delta|.
+\end{equation}
+Equality in the second comparison would exclude the family.
+
+\paragraph{The progression test.}
+Use a common positive denominator \(D\) and write \(A_c=a/D,\ E_c=e/D\). To obtain an integer layer in the correct progression require
+\begin{equation}\label{eq:mod2}
+          a2^h+e-D(h+s)\equiv0\pmod{Dd}.
+\end{equation}
+Once \(h\ge\nu_2(Dd)\), this condition and~\eqref{eq:mod1} are periodic in \(h\). A common period is the least common multiple of \(P,Dd\), and the order of two modulo the odd part of \(Dd\). Thus after the real comparison in~\eqref{eq:strict} the remaining tests use only rational arithmetic and finite congruences.
+
+For every accepted class the starting state is integral and eventually legal. All its words have a common bound \(h_0+2P\) on runs of ones. Lemma~\ref{lem:legal} now proves sufficiency. Two different first-zero lengths cannot occur at one start, and for fixed \(t,h\) the word uniquely determines \(c\). Within each \(c\) we take distinct classes modulo a single common period. This proves disjointness after discarding finitely many starts. In each class \(\log t_h=h+\log A_c+o(1)\), giving the asserted count.
+\end{proof}
+
+\section{The fastest offset}\label{sec:opt}
+Define \(m_*\) to be the smallest \(|c|\) among odd integers of the sign of \(\delta\) for which the two congruences \eqref{eq:mod1} and~\eqref{eq:mod2} hold simultaneously for infinitely many lengths. Put \(m_*=\infty\) if there is no such integer.
+
+\begin{cor}\label{cor:fast}
+On the progression~\eqref{eq:line}, with the extended-real convention \(\log\infty=\infty\),
+\[
+ \liminf_{t\to\infty}\big(h(t)-\log t\big)=
+                 \log\frac{m_*}{q_0|\delta|}.
+\]
+When \(q\) is odd and \(d=q\), put \(\epsilon=\operatorname{sgn}\delta\). Then
+\begin{equation}\label{eq:unit}
+             m_*=1\quad\Longleftrightarrow\quad
+             -\epsilon p^{-1}\in\langle 2\rangle
+                        \subset(\Z/q\Z)^\times .
+\end{equation}
+\end{cor}
+\begin{proof}
+An admissible integer gives the limit \(-\log A_c\) along its progression. Any sequence of starts with bounded-above offset has a subsequence in one of finitely many families by Theorem~\ref{thm:class}. Applying this to a sequence approaching the lower limit proves the formula, including the empty case. If \(q=d\) is odd and \(c=\epsilon\), then \(qJ\equiv-ps\pmod q\). Thus \(t_h=q(2^hJ-S_h)/\epsilon\) is integral and congruent to \(s\) whenever \(2^hp\equiv-\epsilon\pmod q\). This last condition is precisely the subgroup test.
+\end{proof}
+A single start as in Theorem~\ref{thm:ins} gives a finite bound \(m_*\le|q_0B-2^{h-v}p|\), since insertion preserves \(c\). If \(2\) generates the full unit group modulo an odd \(q=d\), formula~\eqref{eq:unit} applies with \(m_*=1\) for every allowed intercept.
+
+\begin{prop}[Lines through the origin]\label{prop:origin}
+If \(q\) is odd, \(d=q\) and \(J=0\), then \(m_*\le p/2^{\nu_2(p)}\).
+\end{prop}
+\begin{proof}
+Let \(b=\nu_2(p)\) and \(u=x/2^b\). Shifting the binary expansion of \(u\) through its first \(b\) zero digits gives \(\rho(x)/x=\rho(u)/u-b\). Since \(qu\) is odd, Lemma~\ref{lem:delta} shows that \(\rho(x)/x\) has odd denominator \(D\). Choose \(L\) divisible by \(q,P\) and the order of \(2\) modulo \(qD\). Put
+\[
+ y_L=x(1-2^{-L}),\qquad t_L=(\rho(x)/x)(2^L-1)-L.
+\]
+The first \(L\) binary digits of \(x\) represent \(y_L\), and \(q\mid t_L\). Splitting the weighted expansion at \(L\) gives
+\(\rho(y_L)=\rho(x)-2^{-L}(\rho(x)+Lx)\),
+hence \(xt_L=t_Ly_L+\rho(y_L)\). The integer \(2^L y_L=p(2^L-1)/q\) has exactly \(b\) trailing zeros. Removing these gives a word ending in one of length \(h=L-b\), with bounded runs of ones. Lemma~\ref{lem:legal} applies for large \(L\). Formula~\eqref{eq:c} gives \(c=-p/2^b\), as claimed.
+\end{proof}
+
+\subsection{Using a verified interval}
+A bound for all seeds on a finite triangle supplies examples for many lines at once. The following implication records exactly what is needed from a computation.
+
+\begin{cor}\label{cor:range}
+Suppose that all starts \(1\le r\le t\le U\) terminate, where \(U\) is an integer. For any line~\eqref{eq:line} satisfying
+\[
+             U-d+1>q2^{v+w}(|J|+2)
+\]
+one has \(m_*<\infty\), and some logarithmic window on that progression has positive counting coefficient.
+\end{cor}
+\begin{proof}
+The last \(d\) layers through \(U\) contain a \(t\equiv s\pmod d\). Since \(x,1-x\ge1/q\), the stated bound ensures \(0<xt+J<t\). This integer seed terminates by hypothesis. The threshold in Section~\ref{sec:word} and Theorem~\ref{thm:ins} give a family with fixed \(c\) and bounded offset.
+\end{proof}
+The companion computational preprint~\cite{finite} reports \(U=274\,877\,906\,925\). Using this value in Corollary~\ref{cor:range} depends on that finite computation. The two theorems and the individual lines in Section~\ref{sec:examples} are independent of it.
+
+\section{Dyadic slopes and the endpoints}
+If \(x=p/2^v\) is reduced with \(0<x<1\), the finite binary expansion creates a different alternative. Keep \(2^v\mid d\) and \(xs+J\in\Z\), and set \(C=2^v(J-\rho(x))\in\Z\).
+
+\begin{prop}
+For all sufficiently large starts, the first zero occurs at step \(v\) if \(C=0\). Otherwise the layer \(u=t+v\) has state \(C\) for \(C>0\), or \(u+C\) for \(C<0\), with no earlier zero. In both nonzero cases infinitely many starts in the prescribed progression have first zero in \(\log t+O(1)\) steps.
+\end{prop}
+\begin{proof}
+Following the digits of \(x\) gives at step \(j<v\) a formal state \(t\{2^j x\}+O(1)\), strictly between zero and the current layer for large \(t\). Hence these subtractions are legal. At the final bit, which is one, the doubled state is \(u+C\). This proves the alternatives.
+
+For \(C>0\), set \(u=C2^k-k\). Starting at \(C\) the word \(0^{k-1}1\) gives first zero in \(k\) more steps for large \(k\). Indeed at every intermediate step the doubled value is at most \(C2^{k-1}<u\), and at step \(k\) it equals \(u+k\). For \(C<0\), take \(u=(2-C)2^k-k-2\). Starting at \(u+C\), the word \(1^k\) gives the state
+\[
+ z_{u+j}=u+j+2-(2-C)2^j,\qquad 0\le j\le k.
+\]
+It is zero at \(k\), and positive and strictly less than the layer at the intermediate steps for large \(k\).
+
+In either construction \(u-v=a2^k-k+b\) with \(a>0\) integral and \(b\in\Z\). We show that \(a2^k-k+b\equiv s\pmod d\) holds on an infinite progression of \(k\). Let \(M=(d+1)!\) and determine \(k\bmod M\) in order of increasing primes and, at a given prime, increasing powers. For \(2^j\mid d\), require \(k\equiv b-s\pmod{2^j}\), valid for large \(k\). For an odd prime power \(\ell^j\mid d\), the value of \(2^k\bmod\ell^j\) is determined by \(k\bmod(\ell-1)\ell^{j-1}\). These factors divide \(M\) and their required digits have already been chosen. Thus \(k\equiv a2^k+b-s\bmod\ell^j\) fixes the next digit consistently with lower powers. Digits needed for \(M\) but unconstrained by \(d\) can be chosen freely. The Chinese remainder theorem finishes the construction.
+\end{proof}
+The same formulas with \(v=0\) give the horizontal lines \(r=C>0\) and the upper lines \(r=t+C\) for \(C\le0\). At \(C=0\) on the upper line, use the all-ones construction, which allows equality with the layer at the initial step.
+
+\subsection{An example at a dyadic slope}
+Take \(x=1/2\) on even layers. At \(r=t/2\) the first step gives \(t\) at layer \(u=t+1\), so \(C=-1\). Taking odd \(k\) with \(t=3\cdot 2^k-k-3\) gives a first zero at step \(k+1\) for all sufficiently large such \(k\). At \(r=t/2+1\), the first step gives \(1\), so \(C=1\). The positive construction gives \(t=2^k-k-1\) for odd \(k\). These two branches exhibit the different continuations at the last digit of the same dyadic slope.
+
+\newpage
+\section{Examples and independent checks}\label{sec:examples}
+For three non-dyadic lines the unit test~\eqref{eq:unit} gives the following families, with \(d=q\). The expressions for \(t\) apply for all sufficiently large \(h\) of the indicated phase. In the last column the exact first hitting time of each listed start has also been checked directly.
+\begin{center}
+\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Seed \(r\) & Phase & Starting layer \(t\) & Checked \((t,h)\)\\
+\midrule
+\(t/3\) & \(h\equiv0\pmod2\) & \(8(2^h-1)/3-h\) & \((672,8), (2718,10)\)\\
+\(2t/5+2\) & \(h\equiv1\pmod4\) & \((24\cdot 2^h+32)/5-h\) & \((2455,9), (39315,13)\)\\
+\((t+4)/3\) & \(h\equiv1\pmod2\) & \((4\cdot 2^h+10)/3-h\) & \((677,9), (2723,11)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For instance \(x=1/3\) gives \(\rho(x)=8/9\). With \(J=0\), one has \(c=-1\) and \(A_c=8/3\). The first word at \((672,224)\) is \(01010101\), and inserting \(01\) moves the start to \((2718,906)\). In contrast \(x=3/7,\ J=0\) gives \(3^{-1}\equiv5\pmod7\), outside \(\{1,2,4\}\). Here \(m_*\ne1\), yet Proposition~\ref{prop:origin} gives \(m_*\le3\).
+
+For the first entry the full path is short enough to display.
+\[
+\begin{array}{c|rrrrrrrrr}
+i &0&1&2&3&4&5&6&7&8\\\hline
+672+i&672&673&674&675&676&677&678&679&680\\
+z_{672+i}&224&448&222&444&212&424&170&340&0\\
+b_i &-&0&1&0&1&0&1&0&1
+\end{array}
+\]
+Here \(B=85\), giving \(c=3\cdot85-2^8=-1\). Formula~\eqref{eq:coeff} gives \(E_c=672+8-(8/3)2^8=-8/3\). The same value of \(c\) holds along the whole family.
+
+\paragraph{Reproduction and scope.}
+In \id{snapshot/} locate \id{check_ray_lifts.py} and its log by filename. Run \id{python check_ray_lifts.py} with assertions enabled. The standard-library program checks 646 period insertions, including 154 with even denominator. It also tests 153,805 equations on 4,216 pairs of lines and progressions. Of the 10,329 cases passing the progression test, 10,324 pass the additional size and seed checks. For each of these, direct iteration recovers the predicted word and first hitting time. The largest checked starting layer has 2,161 binary digits. These finite checks illustrate the algebraic proof. No Lean formalization of the results of this paper is claimed.
+
+\noindent Project repository \projsrc
+
+\paragraph{AI assistance.}
+OpenAI language models assisted with the mathematical arguments, rational-arithmetic checks, preparation of the English text and typesetting.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{dm} B.~Dearden and J.~Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Dearden/dearden3.pdf}{Running modulus recursions}, \emph{Journal of Integer Sequences} \textbf{13} (2010), Article 10.1.6.
+\bibitem{dim} B.~Dearden, J.~Iiams and J.~Metzger, \href{https://cs.uwaterloo.ca/journals/JIS/VOL14/Dearden/dearden3r.pdf}{A function related to the rumor sequence conjecture}, \emph{Journal of Integer Sequences} \textbf{14} (2011), Article 11.2.3.
+\bibitem{he} H.~He, \emph{Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)}, Zenodo preprint (2026), \href{https://doi.org/10.5281/zenodo.25295580}{doi:10.5281/zenodo.25295580}.
+\bibitem{finite} H.~He, \emph{First zeros of binary rumor sequences through initial layer 274,877,906,925}, companion preprint, version 1, computational result in Section~1.
+\bibitem{oeis} J.~Metzger, \href{https://oeis.org/A177356}{Entry A177356}, \emph{The On-Line Encyclopedia of Integer Sequences} (2010).
+\end{thebibliography}
+\endgroup
+\end{document}

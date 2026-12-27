@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R30/H1Adjacent.lean
+'RumorH1.Adjacent.edge_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.edge_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.shift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.before_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.edge_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.link_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.adjacent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.Adjacent.adjacent_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,73 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1PairDebt
+Building H1TailLift
+Building H1CommonTail
+Building H1Four
+Building H1Gate
+Building H1Delay
+'PairDebt.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.restart' depends on axioms: [propext, Quot.sound]
+'PairDebt.signed_pair' depends on axioms: [propext, Quot.sound]
+'PairDebt.preserve' depends on axioms: [propext, Quot.sound]
+'PairDebt.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.two_bit_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.compose' does not depend on any axioms
+'PairDebt.join_at' does not depend on any axioms
+'PairDebt.transfer' does not depend on any axioms
+'PairDebt.odd_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.offset' depends on axioms: [propext, Quot.sound]
+'PairDebt.translate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.shifted_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.has_step' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_one' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_two' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_three' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_four' depends on axioms: [propext, Quot.sound]
+'PairDebt.image_five' depends on axioms: [propext, Quot.sound]
+'PairDebt.choose_five' depends on axioms: [propext, Quot.sound]
+'PairDebt.box_step' depends on axioms: [propext, Quot.sound]
+'PairDebt.five_transfer' depends on axioms: [propext, Quot.sound]
+'PairDebt.growing_gap' depends on axioms: [propext, Quot.sound]
+'PairDebt.exact_kill' depends on axioms: [propext, Quot.sound]
+'PairDebt.interior' depends on axioms: [propext, Quot.sound]
+'PairDebt.gate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.gate17' does not depend on any axioms
+'PairDebt.gate122' does not depend on any axioms
+'PairDebt.clean122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6 modules, 38 public theorems audited
+formal code histogram [(8, 164), (16, 46)]
+gap 8 formal 8 invalid codes [763, 1019, 1787, 2043]
+gap 512 formal 8 invalid codes [255, 511, 1279, 1535]
+gap 2048 formal 16 invalid codes [1023, 2047]
+gap 4096 formal 16 invalid codes [2047]
+q 4 positive targets 839 distribution [(4, 2), (8, 654), (14, 1), (15, 1), (16, 181)]
+q 5 positive targets 1049 distribution [(4, 2), (8, 818), (14, 1), (15, 1), (16, 227)]
+q 6 positive targets 1259 distribution [(4, 2), (8, 982), (14, 1), (15, 1), (16, 273)]
+q 17 positive targets 3569 distribution [(4, 2), (8, 2786), (14, 1), (15, 1), (16, 779)]
+q 23 positive targets 4829 distribution [(4, 2), (8, 3770), (14, 1), (15, 1), (16, 1055)]
+q 64 positive targets 13439 distribution [(4, 2), (8, 10494), (14, 1), (15, 1), (16, 2941)]
+q 122 positive targets 25619 distribution [(4, 2), (8, 20006), (14, 1), (15, 1), (16, 5609)]
+canonical quartets 261885 all five-layer lifts and three-step mergers PASS
+six-step classes [0, 3, 7, 8, 11, 12, 19, 20, 23, 24, 31, 32, 35, 36, 43, 44, 47, 48, 52, 55, 56, 59, 60, 63] barrier bases [10, 15, 22, 27, 34, 39, 46, 51]
+19-step double exclusion q mod 256 [17, 23, 30, 45, 46, 47, 52, 58, 87, 93, 111, 136, 160, 193, 199, 200, 209, 210, 211, 216, 222, 223, 251]
+q 17 depths (0=unresolved) [19, 17, 0, 0]
+q 122 depths (0=unresolved) [17, 35, 35, 35]
+constructed d 3 j 83966 q bits 83958 q mod 64 23
+constructed d 3 j 215038 q bits 215030 q mod 64 23
+constructed d 9 j 96254 q bits 96252 q mod 64 17
+constructed d 9 j 227326 q bits 227324 q mod 64 17
+full direct terminal replay d 3 length 2046
+full direct terminal replay d 9 length 2046
+25-step lift 4288 6859 [222, 227, 1501, 1506, 5337, 5342, 6616, 6621]
+25-step lift 6848 10955 [2781, 2786, 4060, 4065, 7896, 7901, 9175, 9180]
+delay checks: M=2^a, a=11..18 PASS
+PASS

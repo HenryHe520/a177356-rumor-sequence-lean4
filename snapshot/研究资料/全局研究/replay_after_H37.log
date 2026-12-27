@@ -1,0 +1,10 @@
+scalar comparisons 900
+cuts 238 batches 22 threads 5
+batches done 1 seconds 41.68
+batches done 5 seconds 41.68
+batches done 9 seconds 83.36
+batches done 13 seconds 125.02
+batches done 17 seconds 169.36
+batches done 21 seconds 204.05
+mark 9242825947646 2 strict-positive
+checked 1020188144030 steps in 204.05

@@ -1,0 +1,2 @@
+end 4096 checked through 4096 maximum width 12 failures []
+base cut gaps {1: 1607, 2: 665, 6: 129, 4: 72, 3: 32} extra levels beyond v {8: 320, 7: 458, 6: 313, 5: 312, 4: 510, 3: 769, 2: 895, 1: 495, 9: 5, 10: 1}

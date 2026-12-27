@@ -1,0 +1,12 @@
+carry 1 even 1 odd 1 overall ratio 1.0
+carry 2 even 3/4 odd 3/4 overall ratio 0.8660254
+carry 3 even 9/16 odd 1/2 overall ratio 0.809903
+carry 4 even 25/64 odd 41/128 overall ratio 0.7721477
+carry 5 even 139/512 odd 203/1024 overall ratio 0.7484504
+carry 6 even 185/1024 odd 1963/16384 overall ratio 0.729116
+carry 7 even 7889/65536 odd 2333/32768 overall ratio 0.7152739
+carry 8 even 81929/1048576 odd 86767/2097152 overall ratio 0.7031461
+trace 1 tuples after linear filter 40 exact 5/8 float 0.625
+trace 2 tuples after linear filter 1408 exact 11/32 float 0.34375
+trace 3 tuples after linear filter 47104 exact 5/32 float 0.15625
+trace 4 tuples after linear filter 1540096 exact 131/2048 float 0.063964844

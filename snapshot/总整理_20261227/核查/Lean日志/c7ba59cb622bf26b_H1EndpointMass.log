@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+研究资料/R33/H1EndpointMass.lean
+'RumorH1.EndpointMass.path_step' does not depend on any axioms
+'RumorH1.EndpointMass.path_in' depends on axioms: [propext, Quot.sound]
+'RumorH1.EndpointMass.stable_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.H1EndpointMass.0.RumorH1.EndpointMass.mul_sum' depends on axioms: [propext]
+'RumorH1.EndpointMass.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RumorH1.EndpointMass.living_path' depends on axioms: [propext, Classical.choice, Quot.sound]

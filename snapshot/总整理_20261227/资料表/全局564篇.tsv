@@ -1,0 +1,565 @@
+﻿编号	专题	主题	主标题	原件	总行数	原索引号	原索引引用行	小节数	框公式行	引用编号	被引编号	程序与记录
+G001	F	接入位置、分枝过程与条件概率	首次接入位置表的熵和单份记录的信息量波动	研究资料/全局研究/首次接入位置表的熵和单份记录的信息量波动.md	137	I001	7	6	17 23 42 48	G002 G252 G405 G456 G500 G510		研究资料/全局研究/check_label_entropy.log | 研究资料/全局研究/check_label_entropy.py
+G002	F	接入位置、分枝过程与条件概率	只读对数次方位后全部接入位置的联合近似	研究资料/全局研究/只读对数次方位后全部接入位置的联合近似.md	130	I002	11	5	17	G003 G265 G404 G405 G408 G430 G456 G461	G001	
+G003	F	接入位置、分枝过程与条件概率	保留全部终层位置的条件分枝近似与路径耦合	研究资料/全局研究/保留全部终层位置的条件分枝近似与路径耦合.md	214	I003	15	8	29	G225 G369 G404 G405 G408 G430 G456 G461 G500 G537	G002	研究资料/全局研究/check_label_process.log | 研究资料/全局研究/check_label_process.py
+G004	C	有限展开、贪心、加法与非贪心表示	正系数消元后的局部覆盖增长与非贪心遗漏数	研究资料/全局研究/正系数消元后的局部覆盖增长与非贪心遗漏数.md	213	I004	19	7	12	G122		研究资料/全局研究/check_local_cover.log | 研究资料/全局研究/check_local_cover.py
+G005	P	极值商字、派生数字与等值关系	长联合字重复时可以分开读取两个极值块	研究资料/全局研究/长联合字重复时可以分开读取两个极值块.md	126	I005	23	5	24	G007 G271 G285 G543 G553		研究资料/全局研究/check_delayed_joint.log | 研究资料/全局研究/check_delayed_joint.py
+G006	D	首次合流、历史对与同像等值组	首次合流的禁区判据推进至双指数层号	研究资料/全局研究/首次合流的禁区判据推进至双指数层号.md	175	I006	27	6	19 76	G008 G042 G310 G489		研究资料/全局研究/check_defect_induction.log | 研究资料/全局研究/check_defect_induction.py | 研究资料/全局研究/signed_defect.py
+G007	G	经验熵、代价与预测	除一张稀疏层号表外，所有初值的正反向局部熵	研究资料/全局研究/除一张稀疏层号表外所有初值的正反向局部熵.md	172	I007	31	7		G009 G010 G012 G013 G033 G063 G543	G005	研究资料/全局研究/check_two_way_entropy.log | 研究资料/全局研究/check_two_way_entropy.py
+G008	D	首次合流、历史对与同像等值组	任意奇数倍上的跨奇偶合流与 65536 位证书	研究资料/全局研究/任意奇数倍上的跨奇偶合流与六万五千五百三十六位证书.md	101	I008	35	5		G032 G211 G212 G310	G006 G211	研究资料/全局研究/check_all_odd_multipliers.log | 研究资料/全局研究/check_all_odd_multipliers.py | 研究资料/全局研究/check_period_gcd.log | 研究资料/全局研究/replay_all_odd_multipliers.log | 研究资料/全局研究/replay_all_odd_multipliers.py
+G009	G	经验熵、代价与预测	任意整数内点轨道的经验熵率统一严格超过半比特	研究资料/全局研究/任意整数内点轨道的经验熵率统一严格超过半比特.md	177	I009	39	8		G010 G011 G012 G013 G094 G256 G427	G007	研究资料/全局研究/check_joint_entropy.log | 研究资料/全局研究/check_joint_entropy.py
+G010	I	有理逼近、投影和格点工具	把最高点换成一整段纪录点，并排除短向量	研究资料/全局研究/把最高点换成一整段纪录点并排除短向量.md	129	I010	43	3		G012 G013	G007 G009	
+G011	I	有理逼近、投影和格点工具	几乎满字数时任意平移格子的精细方向估计	研究资料/全局研究/几乎满字数时任意平移格子的精细方向估计.md	162	I011	47	6		G259	G009	研究资料/全局研究/check_direction_pairs.log | 研究资料/全局研究/check_direction_pairs.py
+G012	G	经验熵、代价与预测	半比特时的振幅界和极大位置的足量前缀	研究资料/全局研究/半比特时的振幅界和极大位置的足量前缀.md	134	I012	51	6		G013 G095 G098 G109 G427	G007 G009 G010	研究资料/全局研究/check_half_amplitude.log | 研究资料/全局研究/check_half_amplitude.py
+G013	I	有理逼近、投影和格点工具	重复商字离开有理数后，超过一个对数长度的代价	研究资料/全局研究/重复商字离开有理数后超过一个对数长度的代价.md	133	I013	55	6		G143 G257 G425	G007 G009 G010 G012	研究资料/全局研究/check_exit_cost.log | 研究资料/全局研究/check_exit_cost.py
+G014	F	接入位置、分枝过程与条件概率	从稀少到稠密的终点分类和永久来源的区间分布	研究资料/全局研究/从稀少到稠密的终点分类和永久来源的区间分布.md	225	I014	59	7	26	G015 G019 G029 G266 G306 G418 G503	G015	研究资料/全局研究/check_class_windows.log | 研究资料/全局研究/check_class_windows.py | 研究资料/全局研究/check_odd_class_windows.log | 研究资料/全局研究/check_odd_class_windows.py
+G015	F	接入位置、分枝过程与条件概率	同一终点的起点区间偏差和四阶矩分界	研究资料/全局研究/同一终点的起点区间偏差和四阶矩分界.md	190	I015	63	7	29	G014 G019 G266 G267 G418 G440 G513 G514 G515 G537	G014	研究资料/全局研究/check_group_bias.log | 研究资料/全局研究/check_group_bias.py
+G016	C	有限展开、贪心、加法与非贪心表示	独立删位的指数门槛和典型层号的迭代对数组数	研究资料/全局研究/独立删位的指数门槛和典型层号的迭代对数组数.md	135	I016	67	6	20	G017 G021 G122 G422 G530	G017	研究资料/全局研究/integral_groups.c | 研究资料/全局研究/integral_groups.log | 研究资料/全局研究/integral_groups.py | 研究资料/全局研究/integral_groups.tsv
+G017	F	接入位置、分枝过程与条件概率	首次归零的前驱在随层号选择的起始商位上的均方误差	研究资料/全局研究/首次归零的前驱在随层号选择的起始商位上的均方误差.md	144	I017	71	5	16 21	G016 G020 G406 G459 G530 G531 G532 G533 G537 G558	G016	研究资料/全局研究/check_prefix_variance.log | 研究资料/全局研究/check_prefix_variance.py
+G018	D	首次合流、历史对与同像等值组	不足整周期时的换序分布和逐位查询	研究资料/全局研究/不足整周期时的换序分布和逐位查询.md	172	I018	75	5	23	G019 G020 G558		研究资料/全局研究/check_marked_switches.log | 研究资料/全局研究/check_marked_switches.py | 研究资料/全局研究/check_short_periods.log | 研究资料/全局研究/check_short_periods.py
+G019	D	首次合流、历史对与同像等值组	超过层号位数后给定全部商位差的真实合流分布	研究资料/全局研究/超过层号位数后给定全部商位差的真实合流分布.md	171	I019	79	5	37 96	G020 G558	G014 G015 G018	研究资料/全局研究/check_product_window.log | 研究资料/全局研究/check_product_window.py | 研究资料/全局研究/check_signed_windows.log | 研究资料/全局研究/check_signed_windows.py
+G020	D	首次合流、历史对与同像等值组	给定合流层号后换序和不同商位数的联合分布	研究资料/全局研究/给定合流层号后换序和不同商位数的联合分布.md	224	I020	83	7	38 185	G021 G280 G281 G372 G537 G558	G017 G018 G019	研究资料/全局研究/check_switches.log | 研究资料/全局研究/check_switches.py
+G021	C	有限展开、贪心、加法与非贪心表示	减模位置的包含判据和二次幂之前能独立删除的组数	研究资料/全局研究/减模位置的包含判据和二次幂之前能独立删除的组数.md	89	I021	87	4	13 53	G064 G348 G487	G016 G020	研究资料/全局研究/check_support_order.log | 研究资料/全局研究/check_support_order.py | 研究资料/全局研究/power_partitions.c | 研究资料/全局研究/power_partitions.log | 研究资料/全局研究/power_partitions.py | 研究资料/全局研究/power_partitions.tsv
+G022	I	有理逼近、投影和格点工具	一次有理逼近之后同时限制多个不重叠的逼近区间	研究资料/全局研究/一次有理逼近之后同时限制多个不重叠的逼近区间.md	202	I022	91	8	24 110 152	G034 G109 G143		研究资料/全局研究/check_reciprocal_windows.log | 研究资料/全局研究/check_reciprocal_windows.py
+G023	M	有理直线、快速归零与周期	快速归零的全部较早来源与唯一需要扣除的指数族	研究资料/全局研究/快速归零的全部较早来源与唯一需要扣除的指数族.md	133	I023	95	4	30 35	G024 G035 G130		研究资料/全局研究/check_fast_sources.log | 研究资料/全局研究/check_fast_sources.py
+G024	M	有理直线、快速归零与周期	快速归零族在一条等差数列的所有余类上同时均匀	研究资料/全局研究/快速归零族在一条等差数列的所有余类上同时均匀.md	94	I024	99	5	19	G025 G035	G023	研究资料/全局研究/check_fast_subsequence.log | 研究资料/全局研究/check_fast_subsequence.py
+G025	M	有理直线、快速归零与周期	任意有理直线上的固定小终值和奇分母过原点的归零	研究资料/全局研究/任意有理直线上的固定小终值和奇分母过原点的归零.md	122	I025	103	4	25 60	G035	G024	研究资料/全局研究/check_ray_cycles.log | 研究资料/全局研究/check_ray_cycles.py
+G026	D	首次合流、历史对与同像等值组	精确等值组的大偏差与同层双向合流的稀少程度	研究资料/全局研究/精确等值组的大偏差与同层双向合流的稀少程度.md	117	I026	107	6	19	G027 G028 G224 G232		研究资料/全局研究/check_exact_group_tail.log | 研究资料/全局研究/check_exact_group_tail.py | 研究资料/全局研究/exact_word_law.c
+G027	D	首次合流、历史对与同像等值组	只翻转第一步的两侧同时合流与最大等值字组	研究资料/全局研究/只翻转第一步的两侧同时合流与最大等值字组.md	93	I027	111	5		G028 G190 G232 G372	G026	研究资料/全局研究/check_peak_reflections.log | 研究资料/全局研究/check_peak_reflections.py
+G028	D	首次合流、历史对与同像等值组	最大等值字组的下界与来源在少数层的集中	研究资料/全局研究/最大等值字组的下界与来源在少数层的集中.md	102	I028	115	5	15 42	G029 G145 G224 G286	G026 G027	研究资料/全局研究/check_maximal_classes.log | 研究资料/全局研究/check_maximal_classes.py
+G029	A	归零等价、永久起点与镜像回返	任意位置的窄带都不能容纳固定比例的永久来源	研究资料/全局研究/任意位置的窄带都不能容纳固定比例的永久来源.md	94	I029	119	5	19	G040 G372	G014 G028	研究资料/全局研究/check_band_mass.log | 研究资料/全局研究/check_band_mass.py
+G030	F	接入位置、分枝过程与条件概率	同一终层的零点重数之和及其小值概率	研究资料/全局研究/同一终层的零点重数之和及其小值概率.md	149	I030	123	6	16 29 135	G031 G404 G432 G510	G031	研究资料/全局研究/check_contact_area.log | 研究资料/全局研究/check_contact_area.py | 研究资料/全局研究/contact_area.c
+G031	A	归零等价、永久起点与镜像回返	从两端的奇数起点计数永久轨道的全部来源	研究资料/全局研究/从两端的奇数起点计数永久轨道的全部来源.md	79	I030	123	4	21	G030 G185 G372	G030	研究资料/全局研究/check_edge_histories.log | 研究资料/全局研究/check_edge_histories.py
+G032	B	整层同步、单位轨道与精确数表	接近二的三十七次方的整层同步与两种归零方向	研究资料/全局研究/接近二的三十七次方的整层同步与两种归零方向.md	252	I031	127 173 436	14	55 129	G145 G146	G008 G043 G044 G049 G052 G066 G085 G111	研究资料/全局研究/absolute_center37.c | 研究资料/全局研究/absolute_center37.log | 研究资料/全局研究/absolute_center37.py | 研究资料/全局研究/absolute_center37.tsv | 研究资料/全局研究/absolute_center37_44.tsv | 研究资料/全局研究/absolute_ordinary_Q37.tsv | 研究资料/全局研究/absolute_until44.log | 研究资料/全局研究/absolute_until44.py | 研究资料/全局研究/canonical_after_M.log | 研究资料/全局研究/canonical_after_M.py | 研究资料/全局研究/canonical_after_M.tsv | 研究资料/全局研究/check_complement37.log | 研究资料/全局研究/check_complement37.py | 研究资料/全局研究/check_fold_batches.py | 研究资料/全局研究/check_fold_candidates.py | 研究资料/全局研究/check_fold_orientations.py | 研究资料/全局研究/check_orientation_cuts37.log | 研究资料/全局研究/check_orientation_cuts37.py | 研究资料/全局研究/check_packed_layer.py | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_candidates.c | 研究资料/全局研究/fold_chunks.c | 研究资料/全局研究/fold_orientations.c | 研究资料/全局研究/fold_packed.c | 研究资料/全局研究/fold_product37.log | 研究资料/全局研究/ordinary_Q37.c | 研究资料/全局研究/ordinary_Q37.log | 研究资料/全局研究/ordinary_Q37.py | 研究资料/全局研究/orient_product37.log | 研究资料/全局研究/packed_audit.log | 研究资料/全局研究/product37_units.log | 研究资料/全局研究/replay_after_H37.log | 研究资料/全局研究/replay_after_J37.log | 研究资料/全局研究/replay_after_Z37.log | 研究资料/全局研究/replay_signs37.log | 研究资料/全局研究/replay_signs37.py | 研究资料/全局研究/replay_signs_2071605984630_8222637803616.tsv | 研究资料/全局研究/replay_signs_353617531486_2071605984630.tsv | 研究资料/全局研究/replay_signs_8222637803616_9242825947646.tsv | 研究资料/全局研究/replay_signs_9242825947646_19464741184734.tsv | 研究资料/全局研究/route.c | 研究资料/全局研究/signed_blocks37.c
+G033	D	首次合流、历史对与同像等值组	同一商字的两个起始余类不能同时接近最小合流数	研究资料/全局研究/同一商字的两个起始余类不能同时接近最小合流数.md	131	I032	131	5	20 58 104	G034 G197 G493 G540	G007	研究资料/全局研究/check_paired_phase.py | 研究资料/全局研究/paired_min_check.c | 研究资料/全局研究/paired_phase.c | 研究资料/全局研究/phase_10_1.tsv | 研究资料/全局研究/phase_10_1_fine.log | 研究资料/全局研究/phase_10_1_fine.tsv | 研究资料/全局研究/phase_11_1.tsv | 研究资料/全局研究/phase_11_1_b1_3.log | 研究资料/全局研究/phase_11_1_b1_3.tsv | 研究资料/全局研究/phase_12_1.tsv | 研究资料/全局研究/phase_9_2.tsv | 研究资料/全局研究/recheck_paired_min.log | 研究资料/全局研究/recheck_paired_min.py
+G034	G	经验熵、代价与预测	几乎每个起点都有预测代价超过半比特的长前缀	研究资料/全局研究/几乎每个起点都有预测代价超过半比特的长前缀.md	175	I033	135	7	18 140	G109 G543	G022 G033	研究资料/全局研究/check_reference_scale.log | 研究资料/全局研究/check_reference_scale.py
+G035	M	有理直线、快速归零与周期	沿有理直线插入周期并保留首次归零的末段	研究资料/全局研究/沿有理直线插入周期并保留首次归零的末段.md	157	I034	139	7	56 84 116 123	G043 G277 G372	G023 G024 G025	研究资料/全局研究/check_ray_lifts.log | 研究资料/全局研究/check_ray_lifts.py
+G036	G	经验熵、代价与预测	少见任意一个固定商字时混合经验熵严格过半	研究资料/全局研究/少见任意一个固定商字时混合经验熵严格过半.md	109	I035	143	4	13	G037 G106 G256 G257		
+G037	I	有理逼近、投影和格点工具	半段投影迭代与抛物线的大频率	研究资料/全局研究/半段投影迭代与抛物线的大频率.md	150	I035	145	5	26 75	G258 G259	G036	
+G038	D	首次合流、历史对与同像等值组	几乎所有指数的四个窗口都有长段超过同层合流下界	研究资料/全局研究/几乎所有指数的四个窗口都有长段超过同层合流下界.md	85	I036	149	4	22	G039 G040 G046 G047 G197 G540		
+G039	D	首次合流、历史对与同像等值组	用局部代价控制多段带权数字方程	研究资料/全局研究/用局部代价控制多段带权数字方程.md	117	I036	149 157	5	19	G197 G478 G540	G038 G040	研究资料/全局研究/check_contact_pressure.log | 研究资料/全局研究/check_contact_pressure.py | 研究资料/全局研究/check_overlap_unreduced.log
+G040	D	首次合流、历史对与同像等值组	有理尾数与后继短窗的合流平均	研究资料/全局研究/有理尾数与后继短窗的合流平均.md	127	I036	149	5	21	G039 G106	G029 G038	研究资料/全局研究/check_periodic_contacts.log | 研究资料/全局研究/check_periodic_contacts.py
+G041	B	整层同步、单位轨道与精确数表	最后两个方向与一百二十五项的完整首次归零表	研究资料/全局研究/最后两个方向与一百二十五项的完整首次归零表.md	69	I037	153	4	34	G043 G044 G049 G066		研究资料/全局研究/classify_units38.py | 研究资料/全局研究/image_events38.json | 研究资料/全局研究/image_events38.log | 研究资料/全局研究/image_events38.py | 研究资料/全局研究/ordinary_jump38.c | 研究资料/全局研究/through_V3_38.log | 研究资料/全局研究/through_V3_38_image.tsv | 研究资料/全局研究/through_V3_38_units.tsv | 研究资料/全局研究/verified_signed38.tsv | 研究资料/全局研究/verify_signed_tail38.log | 研究资料/全局研究/verify_signed_tail38.py
+G042	D	首次合流、历史对与同像等值组	单位最早接入与任意两条历史合流的共同排除表	研究资料/全局研究/单位最早接入与任意两条历史合流的共同排除表.md	89	I039	161	4	19 53	G253 G488 G489	G006	研究资料/全局研究/access_cover.c | 研究资料/全局研究/access_cover.log | 研究资料/全局研究/access_cover.py | 研究资料/全局研究/signed_defect26.log
+G043	B	整层同步、单位轨道与精确数表	整层同步将全部归零的保证范围推进到 274,877,906,925	研究资料/全局研究/全部合法初值截至二的三十八次方减十九的精确归零界.md	87	I040	165	5	13	G032 G066 G145	G035 G041	研究资料/全局研究/absolute_center37.tsv | 研究资料/全局研究/canonical_after_M.log | 研究资料/全局研究/check_fold_batches.py | 研究资料/全局研究/check_lifted_layer.py | 研究资料/全局研究/check_orientation_cuts37.log | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_chunks.c | 研究资料/全局研究/fold_lift38.log | 研究资料/全局研究/fold_packed.c | 研究资料/全局研究/lift38_M.bin | 研究资料/全局研究/lift38_S.bin | 研究资料/全局研究/lift38_V1.bin | 研究资料/全局研究/lift38_four.bin | 研究资料/全局研究/lift38_late.bin | 研究资料/全局研究/lift38_seed.bin | 研究资料/全局研究/lift38_two.bin | 研究资料/全局研究/ordinary_extra38_353617531486.tsv | 研究资料/全局研究/replay_signs_353617531486_2071605984630.tsv | 研究资料/全局研究/unit38_353617531486.tsv | 研究资料/全局研究/unit_blocks38.log
+G044	B	整层同步、单位轨道与精确数表	整层的四个单位见证与三十五项共同终点	研究资料/全局研究/整层的四个单位见证与三十五项共同终点.md	70	I042	184	4		G032 G049	G041	研究资料/全局研究/classify_units38.py | 研究资料/全局研究/fromM38_608231808384.tsv | 研究资料/全局研究/image_events38.log | 研究资料/全局研究/image_events38.py | 研究资料/全局研究/through_E38.log | 研究资料/全局研究/through_E38_image.tsv | 研究资料/全局研究/through_E38_units.tsv | 研究资料/全局研究/unit_early38.log | 研究资料/全局研究/unit_early38.py | 研究资料/全局研究/unit_early38.tsv
+G045	H	商字拓扑熵、多窗口和靠边限制	指定层极近边界或若干窗口内高频短字必多	研究资料/全局研究/指定层极近边界或若干窗口内高频短字必多.md	127	I043	188	5		G046 G047 G106 G477 G479		研究资料/全局研究/periodic_chains.log | 研究资料/全局研究/periodic_chains.py
+G046	H	商字拓扑熵、多窗口和靠边限制	四个短窗口内正比例的靠边与孤立位选择	研究资料/全局研究/四个短窗口内正比例的靠边与孤立位选择.md	90	I044	192	5		G047 G069 G076 G105 G106 G478	G038 G045	研究资料/全局研究/check_four_edges.log | 研究资料/全局研究/check_four_edges.py
+G047	H	商字拓扑熵、多窗口和靠边限制	四个窗口的双线性估计与统一的 0.601 熵下界	研究资料/全局研究/四个窗口的双线性估计与统一的零点六零一熵下界.md	227	I045	196	7	14	G284 G299 G477 G478 G479	G038 G045 G046	研究资料/全局研究/check_four_windows.log | 研究资料/全局研究/check_four_windows.py
+G048	J	双轨道比较、系数与进位	三倍系数的二进隔离与两段历史的四次和	研究资料/全局研究/三倍系数的二进隔离与两段历史的四次和.md	123	I046	200	4	9	G050 G075 G076 G284		研究资料/全局研究/check_quartic.log | 研究资料/全局研究/check_quartic.py | 研究资料/全局研究/quartic_cert.tsv | 研究资料/全局研究/quartic_history.log | 研究资料/全局研究/quartic_history.py | 研究资料/全局研究/quartic_pending.tsv
+G049	B	整层同步、单位轨道与精确数表	整层长尾由连续五十七个单位起点覆盖	研究资料/全局研究/整层长尾由连续五十七个单位起点覆盖.md	94	I047	204	4		G032 G052 G066	G041 G044	研究资料/全局研究/cover_change38.log | 研究资料/全局研究/cover_change38.py | 研究资料/全局研究/cover_change38.tsv | 研究资料/全局研究/extra_units38.log | 研究资料/全局研究/extra_units38.py | 研究资料/全局研究/image_events38.log | 研究资料/全局研究/image_events38.py | 研究资料/全局研究/live38.log | 研究资料/全局研究/ordinary_extra38_311022909472.tsv | 研究资料/全局研究/ordinary_extra38_353617531486.tsv | 研究资料/全局研究/ordinary_extra38_396567204446.tsv | 研究资料/全局研究/ordinary_image38.py | 研究资料/全局研究/ordinary_jump38.c | 研究资料/全局研究/unit_blocks38.log | 研究资料/全局研究/unit_blocks38.py | 研究资料/全局研究/unit_blocks38.tsv | 研究资料/全局研究/unit_late38.tsv | 研究资料/全局研究/weight38.tsv | 研究资料/全局研究/weight_image38.py
+G050	J	双轨道比较、系数与进位	有理系数参照的奇数赋值与两段商字的约束	研究资料/全局研究/有理系数参照的奇数赋值与两段商字的约束.md	105	I048	208	4	13	G075 G076 G206 G284 G373	G048	研究资料/全局研究/check_odd_separation.log | 研究资料/全局研究/check_odd_separation.py | 研究资料/全局研究/ratio_candidates8192.tsv | 研究资料/全局研究/ratio_excluded_odd.tsv
+G051	K	整倍层、降模与二进整数	经过整倍层后的移动空档和全部换侧安排	研究资料/全局研究/经过整倍层后的移动空档和全部换侧安排.md	130	I049	212	5	33 87 114	G053 G063 G064 G066 G145 G147		研究资料/全局研究/check_sign_switches.log | 研究资料/全局研究/check_sign_switches.py
+G052	B	整层同步、单位轨道与精确数表	二的三十八次方附近的十五个见证与全部正余数	研究资料/全局研究/二的三十八次方附近的十五个见证与全部正余数.md	85	I050	216	5		G032 G066	G049	研究资料/全局研究/check_late_roots38.log | 研究资料/全局研究/check_late_roots38.py | 研究资料/全局研究/fold_lift38.log | 研究资料/全局研究/fromM38_396567204446.tsv | 研究资料/全局研究/fromS38_353617531486.tsv | 研究资料/全局研究/lift38_M.bin | 研究资料/全局研究/lift38_S.bin | 研究资料/全局研究/signed_blocks37.c | 研究资料/全局研究/transport_fromM38.log | 研究资料/全局研究/transport_fromS38.log | 研究资料/全局研究/transport_orientations38.py | 研究资料/全局研究/transport_units38.log | 研究资料/全局研究/unit38_311022909472.tsv | 研究资料/全局研究/unit38_353617531486.tsv | 研究资料/全局研究/unit38_first22.tsv
+G053	K	整倍层、降模与二进整数	整倍层的局部终点表与第一个额外平移	研究资料/全局研究/整倍层的局部终点表与第一个额外平移.md	129	I051	220	5	21 52 121	G061 G062 G063 G064	G051	研究资料/全局研究/check_local_power_gap.log | 研究资料/全局研究/check_local_power_gap.py | 研究资料/全局研究/down_offsets_134217728.tsv | 研究资料/全局研究/down_offsets_268435456.tsv | 研究资料/全局研究/local_power_gap.c
+G054	E	反向重数、缺层与同余分布	五个有号数字和百分之三十五的额外历史	研究资料/全局研究/五个有号数字和百分之三十五的额外历史.md	149	I052	224	4		G055 G056 G073		研究资料/全局研究/check_signed_cosine.log | 研究资料/全局研究/check_signed_cosine.py
+G055	E	反向重数、缺层与同余分布	余弦两两配对与三分之一的历史	研究资料/全局研究/余弦两两配对与三分之一的历史.md	156	I053	228	6	16	G056 G073 G209 G454 G558	G054	研究资料/全局研究/check_cosine_pairs.log | 研究资料/全局研究/check_cosine_pairs.py
+G056	E	反向重数、缺层与同余分布	两行之差的乘法平均与四分之一附近的额外历史	研究资料/全局研究/两行之差的乘法平均与四分之一附近的额外历史.md	194	I054	232	7	40 124	G073 G074 G209 G444	G054 G055	研究资料/全局研究/check_cosine_transfer.log | 研究资料/全局研究/check_group_differences.log | 研究资料/全局研究/check_group_differences.py
+G057	H	商字拓扑熵、多窗口和靠边限制	三个反序窗口能同时实现的典型临界长度	研究资料/全局研究/三个反序窗口能同时实现的典型临界长度.md	199	I055	236	7	20 49	G058 G361 G558		研究资料/全局研究/check_critical_mirrors.log | 研究资料/全局研究/check_critical_mirrors.py | 研究资料/全局研究/reflected_witnesses.tsv
+G058	H	商字拓扑熵、多窗口和靠边限制	三个窗口倒序比较时每条路径都有对数多个不同位	研究资料/全局研究/三个窗口倒序比较时每条路径都有对数多个不同位.md	199	I056	240	7	24 59 159	G059 G107 G558	G057	研究资料/全局研究/check_reflected_triples.log | 研究资料/全局研究/check_reflected_triples.py
+G059	H	商字拓扑熵、多窗口和靠边限制	反序逐位比较和相隔一段的两个整数状态	研究资料/全局研究/反序逐位比较和相隔一段的两个整数状态.md	119	I057	244	5	64	G061 G558	G058	研究资料/全局研究/check_reversed_words.log | 研究资料/全局研究/check_reversed_words.py
+G060	D	首次合流、历史对与同像等值组	商字和层号互信息较小时整段起点的合流限制	研究资料/全局研究/商字和层号互信息较小时整段起点的合流限制.md	131	I058	248	5	29	G264 G347 G404 G540		研究资料/全局研究/check_fresh_mergers.log | 研究资料/全局研究/check_fresh_mergers.py
+G061	K	整倍层、降模与二进整数	二进整数的带权和与降模内部能否无限延长	研究资料/全局研究/二进整数的带权和与降模内部能否无限延长.md	179	I059	252	6	63	G063 G087 G107 G478	G053 G059	研究资料/全局研究/check_reverse_entropy.log | 研究资料/全局研究/check_reverse_entropy.py | 研究资料/全局研究/down_offsets_268435456.tsv
+G062	K	整倍层、降模与二进整数	整倍层两侧的等号和较小二次幂的首次归零	研究资料/全局研究/整倍层两侧的等号和较小二次幂的首次归零.md	103	I060	256	5	18 30	G063 G064 G348	G053	研究资料/全局研究/check_two_sided_equality.log | 研究资料/全局研究/check_two_sided_equality.py
+G063	K	整倍层、降模与二进整数	降模内部的消失与两端距离的精确判据	研究资料/全局研究/降模内部的消失与两端距离的精确判据.md	145	I061	260	6	16 29 83 133	G064 G065 G348	G007 G051 G053 G061 G062	研究资料/全局研究/check_down_pairs.log | 研究资料/全局研究/check_down_pairs.py | 研究资料/全局研究/check_gap_bijection.log | 研究资料/全局研究/check_gap_bijection.py | 研究资料/全局研究/down_offsets28.log | 研究资料/全局研究/down_offsets_134217728.tsv | 研究资料/全局研究/down_offsets_268435456.tsv | 研究资料/全局研究/down_pairs.c | 研究资料/全局研究/down_pairs27.log | 研究资料/全局研究/unfold_desc.c | 研究资料/全局研究/verify_descending_offsets.log | 研究资料/全局研究/verify_descending_offsets.py
+G064	K	整倍层、降模与二进整数	二的整倍层的全部前驱和任意长连续层的合流下界	研究资料/全局研究/二的整倍层的全部前驱和任意长连续层的合流下界.md	110	I062	264	6	17 27 85	G065 G237 G348 G493	G021 G051 G053 G062 G063	研究资料/全局研究/check_free_positions.log | 研究资料/全局研究/check_free_positions.py
+G065	K	整倍层、降模与二进整数	只剩一个方向的终点均值为二分之三	研究资料/全局研究/只剩一个方向的终点均值为二分之三.md	179	I063	268	7	9 36	G066 G135 G364 G404 G405 G406 G457 G510	G063 G064	研究资料/全局研究/check_one_direction.log | 研究资料/全局研究/check_one_direction.py | 研究资料/全局研究/one_direction.c | 研究资料/全局研究/one_direction.tsv
+G066	B	整层同步、单位轨道与精确数表	接近二的三十八次方的整层方向与首次归零	研究资料/全局研究/接近二的三十八次方的整层方向与首次归零.md	76	I064	272	4		G032	G041 G043 G049 G051 G052 G065	研究资料/全局研究/audit_absorbing.c | 研究资料/全局研究/audit_absorbing.py | 研究资料/全局研究/audit_absorbing38.log | 研究资料/全局研究/audit_lift38.log | 研究资料/全局研究/check_first_markers.log | 研究资料/全局研究/check_first_markers.py | 研究资料/全局研究/check_lift38_pairs.log | 研究资料/全局研究/check_lift38_pairs.py | 研究资料/全局研究/check_lifted_layer.py | 研究资料/全局研究/check_reverse_witness.log | 研究资料/全局研究/check_reverse_witness.py | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_chunks.c | 研究资料/全局研究/fold_lift38.log | 研究资料/全局研究/fold_packed.c | 研究资料/全局研究/lift38_deaths.tsv | 研究资料/全局研究/lift38_directions.tsv | 研究资料/全局研究/lift38_first_markers.log | 研究资料/全局研究/lift38_labels.tsv | 研究资料/全局研究/lift38_pairs.tsv | 研究资料/全局研究/lift38_seed.bin | 研究资料/全局研究/lift38_zeros.tsv | 研究资料/全局研究/reverse_witness.c
+G067	A	归零等价、永久起点与镜像回返	相邻间距控制向前封闭的整张目标表	研究资料/全局研究/相邻间距控制向前封闭的整张目标表.md	153	I065	276	6	25 130	G210 G393	G068	研究资料/全局研究/check_forward_traps.log | 研究资料/全局研究/check_forward_traps.py
+G068	A	归零等价、永久起点与镜像回返	由每层永久起点人数确定首次坏截断的矩分界	研究资料/全局研究/由每层永久起点人数确定首次坏截断的矩分界.md	106	I065	278	4	13	G067 G210 G393 G493		
+G069	H	商字拓扑熵、多窗口和靠边限制	孤立商位与四十分之一边界的正比例选择	研究资料/全局研究/孤立商位与四十分之一边界的正比例选择.md	122	I066	282	5	16	G076 G077 G105 G106 G107 G478 G480	G046	研究资料/全局研究/check_isolated_edge.log | 研究资料/全局研究/check_isolated_edge.py
+G070	C	有限展开、贪心、加法与非贪心表示	整张网格两侧贪心结尾的唯一局部障碍	研究资料/全局研究/整张网格两侧贪心结尾的唯一局部障碍.md	115	I067	286	5		G071 G072 G213 G224 G225		研究资料/全局研究/check_grid_endings.log | 研究资料/全局研究/check_grid_endings.py | 研究资料/全局研究/grid_endings.tsv
+G071	C	有限展开、贪心、加法与非贪心表示	有限贪心加法可以预定末尾并分开两个末项	研究资料/全局研究/有限贪心加法可以预定末尾并分开两个末项.md	173	I068	290	8	35	G072 G194 G195 G214 G225 G558	G070	研究资料/全局研究/check_prescribed_endings.log | 研究资料/全局研究/check_prescribed_endings.py | 研究资料/全局研究/prescribed_endings.tsv
+G072	L	共同输入、带符号控制与逐格估计	单独挑选传播段后仍能逐格逼近	研究资料/全局研究/单独挑选传播段后仍能逐格逼近.md	67	I068	292	6		G195 G196 G314	G070 G071	
+G073	A	归零等价、永久起点与镜像回返	候选层的最优分数选择与回返次数	研究资料/全局研究/候选层的最优分数选择与回返次数.md	118	I069	296	5	26	G074 G435 G444 G449 G451 G457	G054 G055 G056	研究资料/全局研究/check_fractional_returns.log | 研究资料/全局研究/check_fractional_returns.py
+G074	J	双轨道比较、系数与进位	用两份行差和进位限制公共后缀的额外位数	研究资料/全局研究/用两份行差和进位限制公共后缀的额外位数.md	141	I069	298	5	96	G185 G186 G209 G444 G558	G056 G073	研究资料/全局研究/check_cosine_transfer.log | 研究资料/全局研究/check_cosine_transfer.py
+G075	J	双轨道比较、系数与进位	按整块延迟和共同进位筛选有理系数	研究资料/全局研究/按整块延迟和共同进位筛选有理系数.md	94	I070	302	5		G076 G081 G107 G293	G048 G050	研究资料/全局研究/check_delayed_lifts.log | 研究资料/全局研究/check_delayed_lifts.py | 研究资料/全局研究/check_relation_boxes.log | 研究资料/全局研究/delayed_lift_bounds.tsv | 研究资料/全局研究/delayed_lifts.c | 研究资料/全局研究/delayed_masks.tsv | 研究资料/全局研究/ratio_candidates8192.tsv
+G076	J	双轨道比较、系数与进位	把有理常数的全部竖直相位合看并排除一比三	研究资料/全局研究/把有理常数的全部竖直相位合看并排除一比三.md	87	I071	306	4		G077 G078 G107 G293 G299 G375 G380	G046 G048 G050 G069 G075	研究资料/全局研究/check_phase_rows.log | 研究资料/全局研究/check_phase_rows.py
+G077	J	双轨道比较、系数与进位	两个阶乘参数的整数关系与孤立商位	研究资料/全局研究/二元系数与孤立商位.md	74	I071	306 1527	4		G507 G508	G069 G076 G081 G082 G091 G187 G197 G199 G243 G294 G302 G333 G334 G373 G374 G375 G380 G465 G466 G480 G481	研究资料/全局研究/check_factorial.log | 研究资料/全局研究/check_factorial.py | 研究资料/全局研究/check_relation_graph.c | 研究资料/全局研究/check_relation_graph.log | 研究资料/全局研究/check_relation_graph.py
+G078	J	双轨道比较、系数与进位	两条轨道有理关系中常数的奇分母只有多项式大小	研究资料/全局研究/两条轨道有理关系中常数的奇分母只有多项式大小.md	167	I071	308	6	13 139	G079 G107 G373 G544 G558	G076	
+G079	J	双轨道比较、系数与进位	双数环中从大投影到大集合	研究资料/全局研究/双数环中的乘数扩张.md	117	I071	308 1571	4	18	G543	G078 G543 G544	
+G080	C	有限展开、贪心、加法与非贪心表示	一的前五十二万多个最短表示与按下标和解码	研究资料/全局研究/一的前五十二万多个最短表示与按下标和解码.md	92	I072	312	6		G085		研究资料/全局研究/count_shortest_words37.log | 研究资料/全局研究/count_shortest_words37.py | 研究资料/全局研究/decode_one37.log | 研究资料/全局研究/decode_one37.py | 研究资料/全局研究/one_factors37.tsv | 研究资料/全局研究/one_stats37.log | 研究资料/全局研究/one_stats37.py | 研究资料/全局研究/one_stats37.tsv | 研究资料/全局研究/shortest_words37.tsv | 研究资料/全局研究/word_stats37.c | 研究资料/全局研究/word_stats37.log | 研究资料/全局研究/word_stats37.py | 研究资料/全局研究/word_stats37.tsv
+G081	J	双轨道比较、系数与进位	两条轨道的第二处延迟与双重分支计数	研究资料/全局研究/两条轨道的第二处延迟与双重分支计数.md	116	I073	316	6	29	G077 G082 G107 G373	G075	研究资料/全局研究/check_delay_pair.log | 研究资料/全局研究/check_delay_pair.py
+G082	J	双轨道比较、系数与进位	由两条商字的共同限制再筛系数比	研究资料/全局研究/由两条商字的共同限制再筛系数比.md	118	I073	316 961	4	29	G077 G299 G373 G466	G081 G243	研究资料/全局研究/check_two_flags.log | 研究资料/全局研究/check_two_flags.py
+G083	A	归零等价、永久起点与镜像回返	让任意终点分类只留下有界偏差的最短窗口	研究资料/全局研究/让任意终点分类只留下有界偏差的最短窗口.md	150	I074	320	6	21	G084 G372		研究资料/全局研究/check_uniform_window.log | 研究资料/全局研究/check_uniform_window.py
+G084	K	整倍层、降模与二进整数	模数递减时的多点相遇与特殊相位的模像	研究资料/全局研究/模数递减时的多点相遇与特殊相位的模像.md	189	I074	320 504	7	10	G157 G158 G159 G204 G205 G266 G313 G314 G371 G397 G398	G083 G145	研究资料/全局研究/check_descending_support.log | 研究资料/全局研究/check_descending_support.py
+G085	C	有限展开、贪心、加法与非贪心表示	一的全部末项与整张二进网格的两组共同后缀	研究资料/全局研究/一的全部末项与整张二进网格的两组共同后缀.md	133	I075	324	6	19	G032 G086 G287	G080	研究资料/全局研究/absolute_center37.tsv | 研究资料/全局研究/check_height_support.log | 研究资料/全局研究/check_height_support.py | 研究资料/全局研究/check_one_history.log | 研究资料/全局研究/check_one_history.py | 研究资料/全局研究/one_history_10000000000000.tsv | 研究资料/全局研究/one_to_sync.log | 研究资料/全局研究/one_to_sync.py | 研究资料/全局研究/one_to_sync.tsv
+G086	D	首次合流、历史对与同像等值组	同一层的分组合流与归零后仍相异的长区间	研究资料/全局研究/同一层的分组合流与归零后仍相异的长区间.md	114	I075	324 328	5		G090 G178 G354	G085	研究资料/全局研究/check_separated_cubes.log | 研究资料/全局研究/check_separated_cubes.py
+G087	C	有限展开、贪心、加法与非贪心表示	有理带权和的周期参照与非周期展开的字数下界	研究资料/全局研究/有理带权和的周期参照与非周期展开的字数下界.md	157	I077	332	5		G107 G108 G477 G478 G479	G061 G088	
+G088	C	有限展开、贪心、加法与非贪心表示	允许最终周期展开的有理分母既可判定又稀少	研究资料/全局研究/允许最终周期展开的有理分母既可判定又稀少.md	150	I077	334	7	14	G087		研究资料/全局研究/check_periodic_denominators.log | 研究资料/全局研究/check_periodic_denominators.py | 研究资料/全局研究/periodic_denominators_10000.tsv
+G089	A	归零等价、永久起点与镜像回返	用二进进位独立改变任意多个起点的归零结局	研究资料/全局研究/用二进进位独立改变任意多个起点的归零结局.md	102	I078	338	5	23	G099 G222 G372	G090	
+G090	C	有限展开、贪心、加法与非贪心表示	经典连续块把独立切换放在二进分点上	研究资料/全局研究/经典连续块把独立切换放在二进分点上.md	88	I078	340	3		G089 G117	G086	研究资料/全局研究/check_switching_cubes.log | 研究资料/全局研究/check_switching_cubes.py
+G091	G	经验熵、代价与预测	用层号高低两半交叉限制同一个靠边入口	研究资料/全局研究/用层号高低两半交叉限制同一个靠边入口.md	122	I079	344	4	32	G077 G289	G092	
+G092	I	有理逼近、投影和格点工具	同时限制任一有理斜率的入口与离开	研究资料/全局研究/同时限制任一有理斜率的入口与离开.md	103	I079	344	5	17	G091 G257 G543		研究资料/全局研究/check_three_windows.log | 研究资料/全局研究/check_three_windows.py
+G093	J	双轨道比较、系数与进位	分叉强制反向长串与有理系数比的显式隔离	研究资料/全局研究/分叉强制反向长串与有理系数比的显式隔离.md	131	I080	352	6	9	G107 G206 G293 G299		研究资料/全局研究/check_ratio_runs.log | 研究资料/全局研究/check_ratio_runs.py
+G094	I	有理逼近、投影和格点工具	固定二次系数后用平面投影去掉小片段的缺字条件	研究资料/全局研究/固定二次系数后用平面投影去掉小片段的缺字条件.md	124	I081	356	5		G096 G097 G259	G009 G095	
+G095	G	经验熵、代价与预测	半比特极限的遍历分量必须同时逼近零熵与一比特	研究资料/全局研究/半比特极限的遍历分量必须同时逼近零熵与一比特.md	87	I081	356	5		G094 G098 G109	G012	研究资料/全局研究/check_entropy_components.log | 研究资料/全局研究/check_entropy_components.py
+G096	I	有理逼近、投影和格点工具	分开控制抛物线频率的二次项与一次项	研究资料/全局研究/分开控制抛物线频率的二次项与一次项.md	123	I082	360	4		G097 G258 G284	G094 G097	
+G097	G	经验熵、代价与预测	任意固定缺字都强制混合经验熵严格超过半比特	研究资料/全局研究/任意固定缺字都强制混合经验熵严格超过半比特.md	76	I082	360	3	13	G096 G256 G257 G259 G427	G094 G096 G098	
+G098	G	经验熵、代价与预测	把缺字换成低频并按奇分母改变窗口长度	研究资料/全局研究/把缺字换成低频并按奇分母改变窗口长度.md	183	I082	360	7	16	G097 G256 G257 G425 G543	G012 G095	研究资料/全局研究/check_rare_entropy.log | 研究资料/全局研究/check_rare_entropy.py
+G099	A	归零等价、永久起点与镜像回返	预定合流逐行消去与永久存活表的全部有限平移	研究资料/全局研究/预定合流逐行消去与永久存活表的全部有限平移.md	109	I083	364	5		G101 G222 G372	G089 G100 G101	
+G100	A	归零等价、永久起点与镜像回返	层号和初值分别伸缩时只有纯加倍给出固定线性关系	研究资料/全局研究/层号和初值分别伸缩时只有纯加倍给出固定线性关系.md	173	I083	364	8		G099 G101	G101	研究资料/全局研究/check_survival_translates.log | 研究资料/全局研究/check_survival_translates.py
+G101	A	归零等价、永久起点与镜像回返	任意进制的自动机与存活表的二元生成函数	研究资料/全局研究/任意进制的自动机与存活表的二元生成函数.md	94	I083	366	4	85	G099 G100	G099 G100	研究资料/全局研究/check_survival_series.log | 研究资料/全局研究/check_survival_series.py
+G102	C	有限展开、贪心、加法与非贪心表示	两份贪心展开的重复密度在三个尺度分别严格下降	研究资料/全局研究/两份贪心展开的重复密度在三个尺度分别严格下降.md	112	I084	370	6	18	G103 G104 G194 G196	G103 G104	研究资料/全局研究/check_biased_positive.log | 研究资料/全局研究/check_biased_positive.py
+G103	L	共同输入、带符号控制与逐格估计	一份略有偏置的字与给定普通差以后的正号个数	研究资料/全局研究/一份略有偏置的字与给定普通差以后的正号个数.md	80	I084	370	3		G102 G104 G194 G195 G196	G102 G104	
+G104	L	共同输入、带符号控制与逐格估计	指定少数数字后末端同余核的估计	研究资料/全局研究/指定少数数字后末端同余核的估计.md	121	I084	370	4		G102 G103 G194 G195 G196 G205 G225 G267	G102 G103	
+G105	H	商字拓扑熵、多窗口和靠边限制	三个短窗口内正比例地越过五分之三对应的边界	研究资料/全局研究/三个短窗口内正比例地越过五分之三对应的边界.md	104	I085	374	6	18	G106 G107 G304 G478	G046 G069 G106	研究资料/全局研究/check_boundary_density.log | 研究资料/全局研究/check_boundary_density.py
+G106	H	商字拓扑熵、多窗口和靠边限制	多项式大小的奇分母与相邻两窗的靠边比例	研究资料/全局研究/多项式大小的奇分母与相邻两窗的靠边比例.md	114	I085	374	5	23	G105 G543	G036 G040 G045 G046 G069 G105	
+G107	H	商字拓扑熵、多窗口和靠边限制	每条内点路径的商字拓扑熵严格超过五分之三	研究资料/全局研究/每条内点路径的商字拓扑熵严格超过五分之三.md	167	I086	378	7	14 54	G108 G299 G304 G416 G427 G477 G478 G479	G058 G061 G069 G075 G076 G078 G081 G087 G093 G105 G108	研究资料/全局研究/check_lattice_shifts.log | 研究资料/全局研究/check_lattice_shifts.py
+G108	I	有理逼近、投影和格点工具	格子上沿同一方向的稀疏整数平移	研究资料/全局研究/格子上沿同一方向的稀疏整数平移.md	96	I086	378	4		G107	G087 G107	
+G109	G	经验熵、代价与预测	半熵附近同一位置各个尺度上的高低代价区间	研究资料/全局研究/半熵附近同一位置各个尺度上的高低代价区间.md	152	I087	382	6	41	G143 G144 G416 G425 G427 G428 G543	G012 G022 G034 G095	
+G110	A	归零等价、永久起点与镜像回返	同一条轨道在多少层有奇数前驱	研究资料/全局研究/同一条轨道在多少层有奇数前驱.md	120	I088	386	5	14 27 116	G111 G493 G540 G549	G111	研究资料/全局研究/check_odd_preimage_cost.log | 研究资料/全局研究/check_odd_preimage_cost.py | 研究资料/全局研究/check_ordinary_cost.log | 研究资料/全局研究/check_ordinary_cost.py | 研究资料/全局研究/odd_preimage_cost.c | 研究资料/全局研究/ordinary_cost.c
+G111	S	归零时间、两端命中与分叉窗口	相同二进赋值下整层最早归零的两种结果	研究资料/全局研究/相同二进赋值下整层最早归零的两种结果.md	122	I088	388	6	30	G032 G110 G178	G110	研究资料/全局研究/absolute_center37.log | 研究资料/全局研究/absolute_center37.tsv | 研究资料/全局研究/center_blocks37.c | 研究资料/全局研究/center_late37.log | 研究资料/全局研究/center_paths37.log | 研究资料/全局研究/center_paths37.py | 研究资料/全局研究/check_complement37.log | 研究资料/全局研究/check_opposite_lift.log | 研究资料/全局研究/check_opposite_lift.py | 研究资料/全局研究/positive_census37.c | 研究资料/全局研究/positive_census37.log | 研究资料/全局研究/positive_census37.py
+G112	S	归零时间、两端命中与分叉窗口	高次二的倍数附近超过五倍对数的短回返	研究资料/全局研究/高次二的倍数附近超过五倍对数的短回返.md	187	I089	392	8	21 89	G113 G434 G484 G522 G523 G524	G113	研究资料/全局研究/check_sparse_return.log | 研究资料/全局研究/check_sparse_return.py
+G113	L	共同输入、带符号控制与逐格估计	高位切出一小段并允许逐位权重线性变化	研究资料/全局研究/高位切出一小段并允许逐位权重线性变化.md	135	I089	392	4	32	G112 G433 G522	G112	
+G114	Q	全部展开的计数、矩与加权分布	用不同坐标数修正全部负阶矩的显式下界	研究资料/全局研究/用不同坐标数修正全部负阶矩的显式下界.md	118	I090	396	4	13	G115 G139 G140 G152 G160 G171		研究资料/全局研究/check_sparse_return.log | 研究资料/全局研究/check_sparse_return.py
+G115	Q	全部展开的计数、矩与加权分布	分叉前共同合流的显式概率与二倍次数的系数	研究资料/全局研究/分叉前共同合流的显式概率与二倍次数的系数.md	133	I091	400	4	20 45	G139 G152 G155 G159 G184	G114	
+G116	C	有限展开、贪心、加法与非贪心表示	固定指数后只有少数位置能成为有限展开的首次分歧	研究资料/全局研究/固定指数后只有少数位置能成为有限展开的首次分歧.md	135	I092	404	6	20 26 66 121	G117 G118 G119 G120		研究资料/全局研究/check_moving_band.log | 研究资料/全局研究/check_moving_band.py | 研究资料/全局研究/check_signed_power.py
+G117	C	有限展开、贪心、加法与非贪心表示	经典连续块附近的带符号短展开与二进网格上的唯一前缀	研究资料/全局研究/经典连续块附近的带符号短展开与二进网格上的唯一前缀.md	92	I093	408	4	24	G118 G119 G120	G090 G116	研究资料/全局研究/check_signed_prefix.log | 研究资料/全局研究/check_signed_prefix.py
+G118	C	有限展开、贪心、加法与非贪心表示	低位带符号分段与超过任意固定倍数的补全下界	研究资料/全局研究/低位带符号分段与超过任意固定倍数的补全下界.md	162	I094	412	8	20	G120 G354 G391	G116 G117 G119	
+G119	S	归零时间、两端命中与分叉窗口	循环距离与二进有理位置的一整段禁止相遇时间	研究资料/全局研究/循环距离与二进有理位置的一整段禁止相遇时间.md	102	I094	414	6	95	G118	G116 G117	研究资料/全局研究/check_signed_blocks.log | 研究资料/全局研究/check_signed_blocks.py
+G120	C	有限展开、贪心、加法与非贪心表示	二次幂附近任意次翻转也难在三个二进长度内补全	研究资料/全局研究/二次幂附近任意次翻转也难在三个二进长度内补全.md	133	I095	418	6	32 81	G126 G127 G354 G390	G116 G117 G118	研究资料/全局研究/check_signed_power.log | 研究资料/全局研究/check_signed_power.py
+G121	E	反向重数、缺层与同余分布	相邻尺度的自由位数与单个同像峰的频谱	研究资料/全局研究/相邻尺度的自由位数与单个同像峰的频谱.md	115	I096	422	4	21 63 95	G382 G386		研究资料/全局研究/check_mask_gain.log | 研究资料/全局研究/check_mask_gain.py
+G122	C	有限展开、贪心、加法与非贪心表示	正系数乘积的相邻空段与非贪心展开的遗漏数	研究资料/全局研究/正系数乘积的相邻空段与非贪心展开的遗漏数.md	158	I097	426	6	14 32	G127	G004 G016	研究资料/全局研究/check_omission_gaps.log | 研究资料/全局研究/check_omission_gaps.py
+G123	S	归零时间、两端命中与分叉窗口	全部有限归零路径按减模与翻转加权的分布	研究资料/全局研究/全部有限归零路径按减模与翻转加权的分布.md	145	I098	430	7	26 37	G125 G390 G398 G558	G124	研究资料/全局研究/check_signed_discounts.log | 研究资料/全局研究/check_signed_discounts.py
+G124	S	归零时间、两端命中与分叉窗口	初末两半独立加权与翻转次数的平均范围	研究资料/全局研究/初末两半独立加权与翻转次数的平均范围.md	130	I098	432	6	14 39	G123 G125 G127 G132		研究资料/全局研究/check_signed_discounts.log | 研究资料/全局研究/check_signed_discounts.py
+G125	S	归零时间、两端命中与分叉窗口	指定减模次数后的首次归零层与不限时初值总数	研究资料/全局研究/指定减模次数后的首次归零层与不限时初值总数.md	148	I100	440	7	19 44	G126 G132 G558	G123 G124	研究资料/全局研究/check_first_cost.c | 研究资料/全局研究/check_first_cost.log | 研究资料/全局研究/check_first_cost.py
+G126	C	有限展开、贪心、加法与非贪心表示	少翻转的短补全同时具有唯一性和初值间距	研究资料/全局研究/少翻转的短补全同时具有唯一性和初值间距.md	128	I101	444	6	18	G129 G133 G390 G558	G120 G125	研究资料/全局研究/check_signed_spacing.log | 研究资料/全局研究/check_signed_spacing.py
+G127	E	反向重数、缺层与同余分布	同像峰值迫使两端逐窗稀疏	研究资料/全局研究/同像峰值迫使两端逐窗稀疏.md	125	I102	448	7	22 116	G376 G377 G382 G398 G558	G120 G122 G124	研究资料/全局研究/check_two_moving_windows.log | 研究资料/全局研究/check_two_moving_windows.py
+G128	N	抽样靠边、首次进入与区间分布	任意一条内点轨道附近的短期命中	研究资料/全局研究/任意一条内点轨道附近的短期命中.md	69	I103	452	4	18	G129 G131		
+G129	N	抽样靠边、首次进入与区间分布	近邻在不同时间靠近不同有理比例的间距	研究资料/全局研究/近邻在不同时间靠近不同有理比例的间距.md	148	I104	456	6	31	G133 G543 G558	G126 G128	研究资料/全局研究/check_rational_pair.log | 研究资料/全局研究/check_rational_pair.py
+G130	F	接入位置、分枝过程与条件概率	提前一层等不到接入的三个偏移与下降进位	研究资料/全局研究/提前一层等不到接入的三个偏移与下降进位.md	73	I105	460	4	18	G134 G253 G368 G371	G023 G131	研究资料/全局研究/check_power_partners.log
+G131	F	接入位置、分枝过程与条件概率	二次幂前的单位起点在首次减模后仍无新伙伴	研究资料/全局研究/二次幂前的单位起点在首次减模后仍无新伙伴.md	138	I105	462	7	17	G130 G132 G133 G145	G128	研究资料/全局研究/check_post_power.log | 研究资料/全局研究/check_post_power.py
+G132	E	反向重数、缺层与同余分布	指定商字高位时逐位平均的余弦界	研究资料/全局研究/指定商字高位时逐位平均的余弦界.md	73	I105	464	3	14	G528	G124 G125 G131	
+G133	S	归零时间、两端命中与分叉窗口	三倍对数以内相距很近的两点不能同时归零	研究资料/全局研究/三倍对数以内相距很近的两点不能同时归零.md	109	I105	464	5	14	G134 G239 G558	G126 G129 G131	
+G134	L	共同输入、带符号控制与逐格估计	任意指定初值附近对所有输入不变的首次合流	研究资料/全局研究/任意指定初值附近对所有输入不变的首次合流.md	141	I106	468	5	20	G138 G455 G456	G130 G133 G135	
+G135	D	首次合流、历史对与同像等值组	两层同时可达与已有长历史时的合流空档	研究资料/全局研究/两层同时可达与已有长历史时的合流空档.md	115	I106	470	5	19 105	G134 G267 G403 G405 G459 G509 G558	G065	研究资料/全局研究/check_preassigned_groups.log | 研究资料/全局研究/check_preassigned_groups.py
+G136	S	归零时间、两端命中与分叉窗口	最早可能分叉的格子与两侧区间的读数	研究资料/全局研究/最早可能分叉的格子与两侧区间的读数.md	116	I107	474	4	38 81 94	G141	G137 G138	
+G137	S	归零时间、两端命中与分叉窗口	首次可能分叉的整层计数和较早的余数一	研究资料/全局研究/首次可能分叉的整层计数和较早的余数一.md	94	I107	476	4	16 27	G136 G558	G138	研究资料/全局研究/check_first_cell.log | 研究资料/全局研究/check_first_cell.py
+G138	L	共同输入、带符号控制与逐格估计	整层中对所有共同输入和全部分支同时成立的分组	研究资料/全局研究/整层中对所有共同输入和全部分支同时成立的分组.md	111	I107	478	6	14	G136 G137 G266 G267 G559	G134	研究资料/全局研究/check_joint_cells.log | 研究资料/全局研究/check_joint_cells.py
+G139	Q	全部展开的计数、矩与加权分布	少数前缀的素因子计数与二倍次数的泊松极限	研究资料/全局研究/少数前缀的素因子计数与二倍次数的泊松极限.md	145	I108	482	6	9 27	G140 G152 G191	G114 G115	研究资料/全局研究/check_small_branch_counts.log | 研究资料/全局研究/check_small_branch_counts.py
+G140	Q	全部展开的计数、矩与加权分布	两种分叉规则的全实数阶与负无穷极限	研究资料/全局研究/两种分叉规则的全实数阶与负无穷极限.md	152	I108	484	7		G141 G142 G150 G152 G155 G156 G160 G161 G171 G191	G114 G139	
+G141	Q	全部展开的计数、矩与加权分布	只在归零处分叉的展开与从一个区间恢复归零次数	研究资料/全局研究/只在归零处分叉的展开与从一个区间恢复归零次数.md	175	I109	488	7	28 34 76	G142 G152 G184 G191	G136 G140	研究资料/全局研究/check_zero_tree.log | 研究资料/全局研究/check_zero_tree.py
+G142	Q	全部展开的计数、矩与加权分布	全部负阶的逐点比较与相邻两层的归零判据	研究资料/全局研究/全部负阶的逐点比较与相邻两层的归零判据.md	93	I109	490	4	14 64 73	G152 G154 G184	G140 G141	研究资料/全局研究/check_adjacent_moments.log | 研究资料/全局研究/check_adjacent_moments.py
+G143	I	有理逼近、投影和格点工具	临界前缀靠近较小分母时的倒数估计	研究资料/全局研究/临界前缀靠近较小分母时的倒数估计.md	124	I110	494	4	27	G416	G013 G022 G109 G144	
+G144	G	经验熵、代价与预测	半熵临界处的低代价段可以限定在末端	研究资料/全局研究/半熵临界处的低代价段可以限定在末端.md	86	I110	494	6		G143 G416 G417 G425 G427	G109	
+G145	D	首次合流、历史对与同像等值组	整层经过二的高倍数时合流表的乘积与平方对数界	研究资料/全局研究/整层经过二的高倍数时合流表的乘积与平方对数界.md	120	I111	498	6	17 38 39 53 61 91	G084 G147 G151 G156 G160 G484	G028 G032 G043 G051 G131	研究资料/全局研究/check_center_product.log | 研究资料/全局研究/check_center_product.py
+G146	B	整层同步、单位轨道与精确数表	二的三十五次方以内的首次同步与归零	研究资料/全局研究/二的三十五次方以内的首次同步与归零.md	41	I112	502	2	23	G218	G032	研究资料/全局研究/check_extended_layer.py | 研究资料/全局研究/check_fold_batches.py | 研究资料/全局研究/check_fold_chunks.log | 研究资料/全局研究/fold_2pow35.log | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_chunks.c | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_sharp_32.log
+G147	D	首次合流、历史对与同像等值组	整层真实合流重数与整数和值表的逐项比较	研究资料/全局研究/整层真实合流重数与整数和值表的逐项比较.md	73	I113	508	4	13 40 63	G151 G156 G159 G160 G286 G484 G487	G051 G145	研究资料/全局研究/check_full_fold_table.log | 研究资料/全局研究/check_full_fold_table.py
+G148	S	归零时间、两端命中与分叉窗口	真实首次小命中的完整分组与共同二因子	研究资料/全局研究/真实首次小命中的完整分组与共同二因子.md	107	I114	512	5	35 77	G150 G151 G156 G178 G557		研究资料/全局研究/check_ordinary_lift.log | 研究资料/全局研究/check_ordinary_lift.py
+G149	C	有限展开、贪心、加法与非贪心表示	同一和值的全部展开同时分段与精确前缀恢复	研究资料/全局研究/同一和值的全部展开同时分段与精确前缀恢复.md	113	I115	516	5	60 82	G155 G156 G168 G170 G557		
+G150	Q	全部展开的计数、矩与加权分布	两组输入让全部计数精确相差一倍	研究资料/全局研究/两组输入让全部计数精确相差一倍.md	50	I115	516	4	11	G152 G155 G160 G171 G184	G140 G148 G151	研究资料/全局研究/check_double_rows.log | 研究资料/全局研究/check_double_rows.py
+G151	Q	全部展开的计数、矩与加权分布	精确和值的表示数普遍含有许多二因子	研究资料/全局研究/精确和值的表示数普遍含有许多二因子.md	102	I115	516	5	21	G150 G156 G160	G145 G147 G148	研究资料/全局研究/check_double_rows.log | 研究资料/全局研究/check_double_rows.py
+G152	Q	全部展开的计数、矩与加权分布	全部展开的分叉增量与指定轨道的归零峰值	研究资料/全局研究/全部展开的分叉增量与指定轨道的归零峰值.md	155	I116	520	6	23 61	G153 G154 G155 G156 G159 G184	G114 G115 G139 G140 G141 G142 G150	研究资料/全局研究/check_branch_peaks.log | 研究资料/全局研究/check_branch_peaks.py
+G153	Q	全部展开的计数、矩与加权分布	随机尾和在半整数的精确中点与真实归零的最大格	研究资料/全局研究/随机尾和在半整数的精确中点与真实归零的最大格.md	96	I117	524	3	19 38 83	G154 G167 G207 G284 G380 G553	G152 G154	研究资料/全局研究/check_midpoint_cells.log | 研究资料/全局研究/check_midpoint_cells.py
+G154	Q	全部展开的计数、矩与加权分布	整行尾和概率与二进重叠区间	研究资料/全局研究/整行尾和概率与二进重叠区间.md	88	I117	524	4	14 66 73	G153 G193 G210 G484	G142 G152 G153	研究资料/全局研究/check_midpoint_cells.log | 研究资料/全局研究/check_midpoint_cells.py
+G155	Q	全部展开的计数、矩与加权分布	保留所有分叉仍以固定概率只剩一个坐标	研究资料/全局研究/保留所有分叉仍以固定概率只剩一个坐标.md	79	I118	528	5	13 17	G158 G159 G160 G184 G204	G115 G140 G149 G150 G152 G156	研究资料/全局研究/check_single_row.log | 研究资料/全局研究/check_single_row.py
+G156	Q	全部展开的计数、矩与加权分布	零阶与全体正阶的展开分布及精确字数波动	研究资料/全局研究/零阶与全体正阶的展开分布及精确字数波动.md	131	I118	528	5		G155 G160 G161 G162 G163 G171	G140 G145 G147 G148 G149 G151 G152	
+G157	L	共同输入、带符号控制与逐格估计	固定多条历史的共同差值与圆周上的联合分布	研究资料/全局研究/固定多条历史的共同差值与圆周上的联合分布.md	162	I119	532	5	62	G158 G171 G314 G397	G084 G158 G159	
+G158	L	共同输入、带符号控制与逐格估计	固定多条历史的逐格逼近及短段分布上界	研究资料/全局研究/固定多条历史的逐格逼近及短段分布上界.md	143	I119	532	5	16 27	G157 G204 G395 G399 G400 G484	G084 G155 G157 G159	研究资料/全局研究/check_joint_switch.log | 研究资料/全局研究/check_joint_switch.py
+G159	L	共同输入、带符号控制与逐格估计	任意多点的首次相遇与整层同步的常数级上界	研究资料/全局研究/任意多点的首次相遇与整层同步的常数级上界.md	145	I119	532	5	13 26	G157 G158 G204 G393 G395	G084 G115 G147 G152 G155 G160	
+G160	Q	全部展开的计数、矩与加权分布	保留全部分叉后不同余量的个数与精确和值的总数	研究资料/全局研究/保留全部分叉后不同余量的个数与精确和值的总数.md	96	I119	532	5	13 74 84	G159 G163 G171	G114 G140 G145 G147 G150 G151 G155 G156	
+G161	Q	全部展开的计数、矩与加权分布	展开计数的复数阶估计与一以下的和值分布	研究资料/全局研究/展开计数的复数阶估计与一以下的和值分布.md	144	I120	536	5		G168 G171 G172 G394	G140 G156 G162 G163	
+G162	Q	全部展开的计数、矩与加权分布	展开前缀数的方差阶和中心极限定理	研究资料/全局研究/展开前缀数的方差阶和中心极限定理.md	114	I120	536	5	19 31	G161 G168 G171 G172 G394	G156 G163	
+G163	Q	全部展开的计数、矩与加权分布	精确同像数的正态波动与余量质量的统一尾界	研究资料/全局研究/精确同像数的正态波动与余量质量的统一尾界.md	102	I120	536	4	20 43	G161 G162 G172	G156 G160	研究资料/全局研究/check_exact_word_law.log | 研究资料/全局研究/check_exact_word_law.py | 研究资料/全局研究/exact_word_law.c
+G164	H	商字拓扑熵、多窗口和靠边限制	不等距的指数移位与一整段短商字的联合计数	研究资料/全局研究/不等距的指数移位与一整段短商字的联合计数.md	130	I121	540	5	29	G187 G188 G189 G484		研究资料/全局研究/check_sparse_offsets.log | 研究资料/全局研究/check_sparse_offsets.py
+G165	S	归零时间、两端命中与分叉窗口	奇指数的低位递推与无分叉长度的分余类改进	研究资料/全局研究/奇指数的低位递推与无分叉长度的分余类改进.md	99	I122	544	4		G179		研究资料/全局研究/check_low_carry_slopes.log | 研究资料/全局研究/check_low_carry_slopes.py
+G166	Q	全部展开的计数、矩与加权分布	用任意实数阶的单侧概率恢复指定点的展开数	研究资料/全局研究/用任意实数阶的单侧概率恢复指定点的展开数.md	94	I123	548	5	17	G168 G171 G184 G561		
+G167	A	归零等价、永久起点与镜像回返	随机尾和最轻的整数格与永久轨道的严格差距	研究资料/全局研究/随机尾和最轻的整数格与永久轨道的严格差距.md	106	I124	552	6	17 21 79	G169 G176 G487 G561	G153	研究资料/全局研究/check_strict_cells.log | 研究资料/全局研究/check_strict_cells.py
+G168	Q	全部展开的计数、矩与加权分布	连续多种和值分布和同时恢复增长的前缀	研究资料/全局研究/连续多种和值分布和同时恢复增长的前缀.md	90	I124	554	4	9 46 55	G169 G170 G171 G172 G394	G149 G161 G162 G166	
+G169	Q	全部展开的计数、矩与加权分布	等值字对投影与二进格内的平方质量	研究资料/全局研究/等值字对投影与二进格内的平方质量.md	113	I125	558	4	30 35 94	G175 G177 G394 G558 G561	G167 G168 G170	
+G170	Q	全部展开的计数、矩与加权分布	给定同一个和值后两份展开条件独立	研究资料/全局研究/给定同一个和值后两份展开条件独立.md	96	I125	560	5	16	G169 G175 G394 G395 G561	G149 G168 G171	
+G171	Q	全部展开的计数、矩与加权分布	展开树任意实数阶矩的共同尺度与两组权重的靠近	研究资料/全局研究/展开树任意实数阶矩的共同尺度与两组权重的靠近.md	115	I125	562	4	21 27 34	G170 G184 G395	G114 G140 G150 G156 G157 G160 G161 G162 G166 G168 G172	
+G172	Q	全部展开的计数、矩与加权分布	全部实数阶的同像数比值与局部能量比值	研究资料/全局研究/全部实数阶的同像数比值与局部能量比值.md	136	I125	562	5	23	G171 G177	G161 G162 G163 G168	研究资料/全局研究/check_real_moment.log | 研究资料/全局研究/check_real_moment.py
+G173	L	共同输入、带符号控制与逐格估计	限制负号位置并且逐步严格的带符号归零	研究资料/全局研究/限制负号位置并且逐步严格的带符号归零.md	91	I126	566	5		G194 G195 G196 G225 G391	G174	
+G174	L	共同输入、带符号控制与逐格估计	一次负输入与始终低于当层固定比例的整层归零	研究资料/全局研究/一次负输入与始终低于当层固定比例的整层归零.md	125	I126	568	5	21	G173 G194 G201 G202 G215		研究资料/全局研究/check_strict_carry.log | 研究资料/全局研究/check_strict_carry.py
+G175	Q	全部展开的计数、矩与加权分布	等值商字对的极限分布与整数差的三角界	研究资料/全局研究/等值商字对的极限分布与整数差的三角界.md	95	I127	572	4	13 58 88	G177 G224 G395 G557	G169 G170 G176	研究资料/全局研究/check_equal_extensions.log | 研究资料/全局研究/check_equal_extensions.py
+G176	C	有限展开、贪心、加法与非贪心表示	字典序较大的等值补全与至多两个多余前缀	研究资料/全局研究/字典序较大的等值补全与至多两个多余前缀.md	98	I127	574	5		G175 G282 G380 G557	G167	研究资料/全局研究/check_equal_extensions.log | 研究资料/全局研究/check_equal_extensions.py
+G177	D	首次合流、历史对与同像等值组	短段相遇比例与不同初值同像数的渐近比值	研究资料/全局研究/短段相遇比例与不同初值同像数的渐近比值.md	219	I128	578	8	22 41 55	G314 G382 G383 G395 G396 G397 G410 G411 G415	G169 G172 G175	研究资料/全局研究/check_collision_ratio.log | 研究资料/全局研究/check_collision_ratio.py
+G178	S	归零时间、两端命中与分叉窗口	整层最早归零与小层有限表示的一一对应	研究资料/全局研究/整层最早归零与小层有限表示的一一对应.md	103	I129	582	6	17 96	G218 G219 G487	G086 G111 G148	研究资料/全局研究/check_contact_lift.log | 研究资料/全局研究/check_contact_lift.py | 研究资料/全局研究/fold_2pow34.log | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_sharp_32.log | 研究资料/全局研究/verify_sharp_32.py
+G179	S	归零时间、两端命中与分叉窗口	二次幂前两层的强制商字与额外的无分叉区间	研究资料/全局研究/二次幂前两层的强制商字与额外的无分叉区间.md	170	I130	586	6	27 45 116	G319 G350	G165	研究资料/全局研究/check_forced_families.log | 研究资料/全局研究/check_forced_families.py
+G180	H	商字拓扑熵、多窗口和靠边限制	等差乘积的两列奇数部分与双指数层的任意固定平移	研究资料/全局研究/等差乘积的两列奇数部分与双指数层的任意固定平移.md	145	I131	590	7	22	G187 G188 G189 G200 G338 G478 G484		研究资料/全局研究/check_progression_products.log | 研究资料/全局研究/check_progression_products.py
+G181	A	归零等价、永久起点与镜像回返	有限与无限截断的交错次数及两类接入强度	研究资料/全局研究/有限与无限截断的交错次数及两类接入强度.md	123	I132	594	5	17 27	G182 G183 G185 G210		研究资料/全局研究/check_alternating_visits.log | 研究资料/全局研究/check_alternating_visits.py
+G182	F	接入位置、分枝过程与条件概率	接入任意参考轨道的次数和连续停留长度	研究资料/全局研究/接入任意参考轨道的次数和连续停留长度.md	144	I133	598	6	57 64	G184 G208 G210 G281 G558	G181	研究资料/全局研究/check_entrance_runs.log | 研究资料/全局研究/check_entrance_runs.py
+G183	A	归零等价、永久起点与镜像回返	按每层少数人数控制连续截断的结局翻转	研究资料/全局研究/按每层少数人数控制连续截断的结局翻转.md	117	I134	602	6	24	G184 G190 G204 G211	G181	研究资料/全局研究/check_switch_cost.log | 研究资料/全局研究/check_switch_cost.py
+G184	L	共同输入、带符号控制与逐格估计	随机输入的两段区间与二次幂终层的奇偶差	研究资料/全局研究/随机输入的两段区间与二次幂终层的奇偶差.md	115	I135	606	6	14 23 32	G210 G272 G393	G115 G141 G142 G150 G152 G155 G166 G171 G182 G183	研究资料/全局研究/check_two_intervals.log | 研究资料/全局研究/check_two_intervals.py
+G185	E	反向重数、缺层与同余分布	奇偶端值的真实历史与三段频率平均	研究资料/全局研究/奇偶端值的真实历史与三段频率平均.md	138	I136	610	5	24	G186 G209 G527 G558	G031 G074 G181 G186	研究资料/全局研究/check_endpoint_parity.log | 研究资料/全局研究/check_endpoint_parity.py
+G186	E	反向重数、缺层与同余分布	三次加法的进位共线与余弦矩阵六次矩	研究资料/全局研究/三次加法的进位共线与余弦矩阵六次矩.md	131	I136	610	5	13	G185 G209	G074 G185	研究资料/全局研究/check_carry_trace.log | 研究资料/全局研究/check_carry_trace.py
+G187	H	商字拓扑熵、多窗口和靠边限制	纯双指数层号的短商字计数	研究资料/全局研究/纯双指数层号的短商字计数.md	83	I137	614	3	30	G077 G188 G189 G200 G247 G484	G164 G180 G189	研究资料/全局研究/check_factorial_windows.log | 研究资料/全局研究/check_factorial_windows.py
+G188	H	商字拓扑熵、多窗口和靠边限制	阶乘及阶乘乘调和数的共同避字	研究资料/全局研究/阶乘及阶乘乘调和数的共同避字.md	61	I137	614	3	24	G189 G200 G248	G164 G180 G187 G189	
+G189	H	商字拓扑熵、多窗口和靠边限制	相邻两组消去相位后的条件唯一性	研究资料/全局研究/相邻两组消去相位后的条件唯一性.md	155	I137	614	5	27	G187 G188 G249 G484	G164 G180 G187 G188	
+G190	A	归零等价、永久起点与镜像回返	同一套标记跨层累积的线性变差	研究资料/全局研究/同一套标记跨层累积的线性变差.md	124	I138	618	6	15 27	G211 G220 G221 G279 G372	G027 G183	研究资料/全局研究/check_joint_variation.log | 研究资料/全局研究/check_joint_variation.py
+G191	P	极值商字、派生数字与等值关系	极大点与贪心展开重合的精确测度	研究资料/全局研究/极大点与贪心展开重合的精确测度.md	137	I139	622	5	19	G193 G198 G210 G392 G393 G557	G139 G140 G141 G192	研究资料/全局研究/check_equal_sets.log | 研究资料/全局研究/check_equal_sets.py
+G192	P	极值商字、派生数字与等值关系	单侧幸存密度和曲率跳跃共用的端点	研究资料/全局研究/单侧幸存密度和曲率跳跃共用的端点.md	120	I139	624	3	23 65	G191 G193 G207 G482		研究资料/全局研究/check_shared_edge.log | 研究资料/全局研究/check_shared_edge.py
+G193	P	极值商字、派生数字与等值关系	极值的单侧放大与阶乘逼近谱	研究资料/全局研究/极值的单侧放大与阶乘逼近谱.md	128	I140	628	4	48 60 104	G207 G482 G553	G154 G191 G192	研究资料/全局研究/check_curvature_scales.log | 研究资料/全局研究/check_curvature_scales.py
+G194	C	有限展开、贪心、加法与非贪心表示	重复位置服从逐段限制的两份有限贪心展开	研究资料/全局研究/重复位置服从逐段限制的两份有限贪心展开.md	141	I141	632	6		G195 G196 G214 G260 G320	G071 G102 G103 G104 G173 G174 G195	研究资料/全局研究/check_greedy_sum.py | 研究资料/全局研究/check_masked_positive.log | 研究资料/全局研究/check_masked_positive.py
+G195	L	共同输入、带符号控制与逐格估计	每段限制一个加数时的同余核	研究资料/全局研究/每段限制一个加数时的同余核.md	133	I141	632	5		G194 G205 G225 G267 G280 G558	G071 G072 G103 G104 G173 G194 G196	
+G196	L	共同输入、带符号控制与逐格估计	限制一个加数时从圆周到逐格	研究资料/全局研究/限制一个加数时从圆周到逐格.md	210	I141	632	6	32	G195 G313 G314 G321 G400	G072 G102 G103 G104 G173 G194	
+G197	D	首次合流、历史对与同像等值组	逐层最小合流数和重叠商字的代价	研究资料/全局研究/逐层最小合流数和重叠商字的代价.md	131	I142	636	4	21 28	G077 G210 G256 G284 G297 G493 G540	G033 G038 G039	研究资料/全局研究/check_overlap_cost.log | 研究资料/全局研究/check_overlap_strict.log | 研究资料/全局研究/check_overlap_strict.py | 研究资料/全局研究/check_overlap_subshift.log | 研究资料/全局研究/check_overlap_unreduced.log | 研究资料/全局研究/check_overlap_unreduced.py | 研究资料/全局研究/overlap_cost.c | 研究资料/全局研究/overlap_subshift.c | 研究资料/全局研究/overlap_unreduced.c | 研究资料/全局研究/partner_choices.log
+G198	F	接入位置、分枝过程与条件概率	未接入前缀的无限延拓和精确豪斯多夫测度	研究资料/全局研究/未接入前缀的无限延拓和精确豪斯多夫测度.md	160	I143	640	6	21 34 63	G237 G260 G261 G262	G191	研究资料/全局研究/check_infinite_prefixes.log | 研究资料/全局研究/check_infinite_prefixes.py
+G199	P	极值商字、派生数字与等值关系	已知两倍长的商字仍难猜中二次极值字	研究资料/全局研究/已知两倍长的商字仍难猜中二次极值字.md	169	I144	644	6	27 40	G077 G256 G257 G271 G285 G553		研究资料/全局研究/check_extremum_extension.log | 研究资料/全局研究/check_extremum_extension.py
+G200	H	商字拓扑熵、多窗口和靠边限制	多个等距指数同时出现时的短商字计数	研究资料/全局研究/多个等距指数同时出现时的短商字计数.md	125	I145	648	5	39	G247 G248 G249 G484	G180 G187 G188	研究资料/全局研究/check_many_scales.log | 研究资料/全局研究/check_many_scales.py
+G201	C	有限展开、贪心、加法与非贪心表示	互补进位的三种归零判据与负输入的最小次数	研究资料/全局研究/互补进位的三种归零判据与负输入的最小次数.md	145	I146	652	6	30 36	G202 G215 G557	G174	研究资料/全局研究/check_reflected_control.log | 研究资料/全局研究/check_reflected_control.py
+G202	L	共同输入、带符号控制与逐格估计	一次负位以后只用四个固定整数的整层归零	研究资料/全局研究/一次负位以后只用四个固定整数的整层归零.md	175	I147	656	7	14	G213 G214 G215 G216 G224 G320 G395	G174 G201	研究资料/全局研究/check_four_inputs.log | 研究资料/全局研究/check_four_inputs.py
+G203	E	反向重数、缺层与同余分布	同时计入全部层号和位移后的大值总数	研究资料/全局研究/同时计入全部层号和位移后的大值总数.md	99	I148	660	4	9 71 92	G204 G205 G383		研究资料/全局研究/check_joint_large_set.log | 研究资料/全局研究/check_joint_large_set.py
+G204	L	共同输入、带符号控制与逐格估计	随机共同输入下整层同步与共同归零的时间指数	研究资料/全局研究/随机共同输入下整层同步与共同归零的时间指数.md	150	I149	664	7	17 94	G205 G208 G211 G224 G393 G395	G084 G155 G158 G159 G183 G203	研究资料/全局研究/check_all_drive.log | 研究资料/全局研究/check_all_drive.py
+G205	E	反向重数、缺层与同余分布	最高位增量相关性的大值只有次指数多处	研究资料/全局研究/最高位增量相关性的大值只有次指数多处.md	109	I150	668	5	20 104	G225 G558	G084 G104 G195 G203 G204	研究资料/全局研究/check_spectral_blocks.log | 研究资料/全局研究/check_spectral_blocks.py
+G206	J	双轨道比较、系数与进位	两条轨道可行系数比的统一幂次隔离	研究资料/全局研究/两条轨道可行系数比的统一幂次隔离.md	107	I151	672	4	11 92	G284 G294	G050 G093	研究资料/全局研究/check_ratio_lifts.log | 研究资料/全局研究/check_ratio_lifts.py
+G207	P	极值商字、派生数字与等值关系	二次极值三点差分的空档与真实归零	研究资料/全局研究/二次极值三点差分的空档与真实归零.md	106	I152	676	4	30 100	G553 G557	G153 G192 G193	研究资料/全局研究/check_curve_detector.log | 研究资料/全局研究/check_curve_detector.py
+G208	A	归零等价、永久起点与镜像回返	同一实数的不同截断及其贪心末位的联合计数	研究资料/全局研究/同一实数的不同截断及其贪心末位的联合计数.md	134	I153	680	7	21 26	G209 G210 G211 G281 G393 G558	G182 G204	研究资料/全局研究/check_fresh_truncations.log | 研究资料/全局研究/check_fresh_truncations.py
+G209	E	反向重数、缺层与同余分布	两段余弦的矩阵估计与一点二倍对数的真实历史	研究资料/全局研究/两段余弦的矩阵估计与一点二倍对数的真实历史.md	144	I154	684	5	14	G443 G444 G454 G527 G558	G055 G056 G074 G185 G186 G208	研究资料/全局研究/check_endpoint_blocks.log | 研究资料/全局研究/check_endpoint_blocks.py
+G210	F	接入位置、分枝过程与条件概率	随机截断接入指定轨道及首次无限展开的矩	研究资料/全局研究/随机截断接入指定轨道及首次无限展开的矩.md	165	I155	688	6	21 35 63	G211 G393 G493 G540	G067 G068 G154 G181 G182 G184 G191 G197 G208	研究资料/全局研究/check_path_visits.log | 研究资料/全局研究/check_path_visits.py
+G211	C	有限展开、贪心、加法与非贪心表示	重复一项的贪心加法和整张网格的翻转	研究资料/全局研究/重复一项的贪心加法和整张网格的翻转.md	122	I156	692	5	65	G008 G212 G214 G216 G310 G392 G393 G395	G008 G183 G190 G204 G208 G210	研究资料/全局研究/check_duplicate_weight.log | 研究资料/全局研究/check_duplicate_weight.py
+G212	D	首次合流、历史对与同像等值组	高次二因子处的真实跨奇偶合流与整行周期	研究资料/全局研究/高次二因子处的真实跨奇偶合流与整行周期.md	162	I157	696	6	22	G214 G224 G310 G323	G008 G211	研究资料/全局研究/check_power_cuts.log | 研究资料/全局研究/check_power_cuts.py
+G213	L	共同输入、带符号控制与逐格估计	整张网格同时左右平移及只用一个负位的归零	研究资料/全局研究/整张网格同时左右平移及只用一个负位的归零.md	102	I158	700	5	13 17	G214 G215 G216	G070 G202	研究资料/全局研究/check_opposite_grids.log | 研究资料/全局研究/check_opposite_grids.py
+G214	C	有限展开、贪心、加法与非贪心表示	每个二进有理数都是两个有限贪心展开之和	研究资料/全局研究/每个二进有理数都是两个有限贪心展开之和.md	176	I159	704	6	5	G218 G224 G225 G314 G320 G396	G071 G194 G202 G211 G212 G213	研究资料/全局研究/check_greedy_sum.log | 研究资料/全局研究/check_greedy_sum.py
+G215	L	共同输入、带符号控制与逐格估计	输入总值严格为零时的四个整层判据	研究资料/全局研究/输入总值严格为零时的四个整层判据.md	116	I160	708	7		G216 G266 G295 G557	G174 G201 G202 G213	研究资料/全局研究/check_balanced_control.log | 研究资料/全局研究/check_balanced_control.py
+G216	L	共同输入、带符号控制与逐格估计	把整层同时送到零的平方根长度与成功字数	研究资料/全局研究/把整层同时送到零的平方根长度与成功字数.md	130	I161	712	7	20 96	G224 G320 G391 G392	G202 G211 G213 G215	研究资料/全局研究/check_joint_reset.log | 研究资料/全局研究/check_joint_reset.py
+G217	J	双轨道比较、系数与进位	两条轨道出现四种商位组合的最短窗口	研究资料/全局研究/两条轨道出现四种商位组合的最短窗口.md	114	I162	716	5	16 17 80	G395 G487		研究资料/全局研究/check_minimal_pair_window.log | 研究资料/全局研究/check_minimal_pair_window.py | 研究资料/全局研究/check_minimal_pair_window_full.log
+G218	B	整层同步、单位轨道与精确数表	二的三十四次方以内的精确同步与共同末项空档	研究资料/全局研究/二的三十四次方以内的精确同步与共同末项空档.md	55	I163	720	3	32	G219 G223 G241	G146 G178 G214	研究资料/全局研究/check_fold_batches.py | 研究资料/全局研究/check_larger_fold.py | 研究资料/全局研究/fold_2pow34.log | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_batches_audit.log | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_route.py | 研究资料/全局研究/verify_sharp_32.log | 研究资料/全局研究/verify_sharp_32.py
+G219	C	有限展开、贪心、加法与非贪心表示	共同末项与二的三十二次方处的最短有限表示	研究资料/全局研究/共同末项与二的三十二次方处的最短有限表示.md	122	I164	724	6	20	G223 G241 G287	G178 G218	研究资料/全局研究/boundary_terms.c | 研究资料/全局研究/check_boundary_terms.log | 研究资料/全局研究/check_boundary_terms.py | 研究资料/全局研究/check_center_product.log | 研究资料/全局研究/check_center_product.py | 研究资料/全局研究/fold_2pow32.log | 研究资料/全局研究/orient_32.log | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_sharp_32.log
+G220	D	首次合流、历史对与同像等值组	固定余类的真实合流对和逐类变色下界	研究资料/全局研究/固定余类的真实合流对和逐类变色下界.md	168	I165	728	5	16 23 84	G221 G230 G231 G311	G190	研究资料/全局研究/check_residue_cross.log | 研究资料/全局研究/check_residue_cross.py
+G221	A	归零等价、永久起点与镜像回返	三层内分别只用零一或一零的相邻归零判据	研究资料/全局研究/三层内分别只用零一或一零的相邻归零判据.md	117	I166	732	6	20 108	G222 G232	G190 G220	研究资料/全局研究/check_input_edges.log | 研究资料/全局研究/check_input_edges.py
+G222	L	共同输入、带符号控制与逐格估计	任意两段不同输入在真实终点之间给出强连通图	研究资料/全局研究/任意两段不同输入在真实终点之间给出强连通图.md	100	I166	734	6		G223 G232 G309 G372	G089 G099 G221	研究资料/全局研究/check_input_edges.log | 研究资料/全局研究/check_input_edges.py
+G223	L	共同输入、带符号控制与逐格估计	全非零路径的精确回返与稀少零位的可选位置	研究资料/全局研究/全非零路径的精确回返与稀少零位的可选位置.md	140	I167	738	6	18	G224 G227 G241 G269 G380	G218 G219 G222	研究资料/全局研究/check_signed_masks.log | 研究资料/全局研究/check_signed_masks.py | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_sharp_32.log
+G224	L	共同输入、带符号控制与逐格估计	任意正幂长的层号区间都有共同输入合流窗口	研究资料/全局研究/任意正幂长的层号区间都有共同输入合流窗口.md	115	I168	742	4	102	G225 G314 G320 G321 G396 G398 G537	G026 G028 G070 G175 G202 G204 G212 G214 G216 G223	
+G225	E	反向重数、缺层与同余分布	任意短区间上的仿射目标与谱质量	研究资料/全局研究/任意短区间上的仿射目标与谱质量.md	192	I168	744	6	25 32 45 189	G267 G280 G398 G532 G558	G003 G070 G071 G104 G173 G195 G205 G214 G224	
+G226	L	共同输入、带符号控制与逐格估计	从零出发覆盖整层的条件与二次幂附近的缺口	研究资料/全局研究/从零出发覆盖整层的条件与二次幂附近的缺口.md	132	I169	748	5	14	G320		研究资料/全局研究/check_signed_cover.log | 研究资料/全局研究/check_signed_cover.py
+G227	L	共同输入、带符号控制与逐格估计	逐个指定零环的非零位数和换序次数	研究资料/全局研究/逐个指定零环的非零位数和换序次数.md	129	I170	752	6	16 21 30	G228 G233 G234 G320	G223	研究资料/全局研究/check_integer_flow.log | 研究资料/全局研究/check_integer_flow.py
+G228	L	共同输入、带符号控制与逐格估计	超过一比特的组字表与整数路径的拼接	研究资料/全局研究/超过一比特的组字表与整数路径的拼接.md	173	I170	754	7	22 77	G229 G234 G235 G314 G397	G227	
+G229	L	共同输入、带符号控制与逐格估计	带符号实投影在整数格上的稳定性	研究资料/全局研究/带符号实投影在整数格上的稳定性.md	140	I170	754	5	35 40	G234	G228	
+G230	D	首次合流、历史对与同像等值组	三份乘积的同格计数与一点一五倍对数的变色次数	研究资料/全局研究/三份乘积的同格计数与一点一五倍对数的变色次数.md	188	I171	758	5	9 17 56	G231 G232 G254 G267	G220	研究资料/全局研究/check_common_digit_bound.log | 研究资料/全局研究/check_common_digit_bound.py
+G231	D	首次合流、历史对与同像等值组	合流差的稀疏频率与短样本的因子计数	研究资料/全局研究/合流差的稀疏频率与短样本的因子计数.md	120	I171	760	6	22	G255 G267 G280 G558	G220 G230	研究资料/全局研究/check_split_frequency.log | 研究资料/全局研究/check_split_frequency.py
+G232	C	有限展开、贪心、加法与非贪心表示	只差一次翻转的反例与有限展开的减法	研究资料/全局研究/只差一次翻转的反例与有限展开的减法.md	147	I172	764	7	20	G372 G390 G557	G026 G027 G221 G222 G230	研究资料/全局研究/check_reflection_pairs.log | 研究资料/全局研究/check_reflection_pairs.py
+G233	L	共同输入、带符号控制与逐格估计	整数零环的精确增长率与换序次数	研究资料/全局研究/整数零环的精确增长率与换序次数.md	159	I173	768	6	17 99 136	G234 G235 G312 G315	G227	研究资料/全局研究/check_integer_loops.log | 研究资料/全局研究/check_integer_loops.py
+G234	L	共同输入、带符号控制与逐格估计	成组带符号字的重数与任意位数统计	研究资料/全局研究/成组带符号字的重数与任意位数统计.md	176	I173	770	6	134 160	G239 G315 G398	G227 G228 G229 G233 G235	
+G235	L	共同输入、带符号控制与逐格估计	从三角权转到成组计数的首次归零公式	研究资料/全局研究/从三角权转到成组计数的首次归零公式.md	172	I173	770	6	129	G234 G312 G397 G398	G228 G233	
+G236	E	反向重数、缺层与同余分布	完全配对后仍无真实偶来源的初值	研究资料/全局研究/完全配对后仍无真实偶来源的初值.md	127	I174	774	4	31 60	G237 G253 G260 G348 G349 G371		研究资料/全局研究/border_inverse.c | 研究资料/全局研究/border_sources.c | 研究资料/全局研究/check_border_sources.log | 研究资料/全局研究/odd_sources_8192.tsv | 研究资料/全局研究/verify_border_sources.log
+G237	E	反向重数、缺层与同余分布	所有商字首次完成奇偶配对的层号	研究资料/全局研究/所有商字首次完成奇偶配对的层号.md	123	I175	778	6	20	G420 G549 G550 G552	G064 G198 G236	研究资料/全局研究/check_complete_pairing.log | 研究资料/全局研究/check_complete_pairing.py | 研究资料/全局研究/pairing_8192.tsv
+G238	L	共同输入、带符号控制与逐格估计	素数层输入的频率消失和整层归零	研究资料/全局研究/素数层输入的频率消失和整层归零.md	77	I176	782	3	43	G239 G240 G409		研究资料/全局研究/check_prime_influence.log | 研究资料/全局研究/check_prime_influence.py
+G239	D	首次合流、历史对与同像等值组	短合流差的全部取值和每个差的次数	研究资料/全局研究/短合流差的全部取值和每个差的次数.md	160	I177	786	6	24 29 107	G267 G310 G312 G322	G133 G234 G238	研究资料/全局研究/check_signed_spectrum.log | 研究资料/全局研究/check_signed_spectrum.py
+G240	E	反向重数、缺层与同余分布	二倍谣言数组首次不等分布的列及无穷多个平移	研究资料/全局研究/二倍谣言数组首次不等分布的列及无穷多个平移.md	184	I178	790	7	15		G238	研究资料/全局研究/binary_column.c | 研究资料/全局研究/check_binary_column.log | 研究资料/全局研究/check_binary_column.py | 研究资料/全局研究/check_column_segment.log | 研究资料/全局研究/check_column_segment.py | 研究资料/全局研究/check_column_translates.log | 研究资料/全局研究/check_column_translates.py | 研究资料/全局研究/check_rumor_column.log | 研究资料/全局研究/check_rumor_column.py | 研究资料/全局研究/column_segment.c | 研究资料/全局研究/rumor_column.c | 研究资料/全局研究/verify_binary_column.log | 研究资料/全局研究/verify_binary_column.py | 研究资料/全局研究/verify_binary_column_233.log
+G241	B	整层同步、单位轨道与精确数表	全部起始层到二的三十二次方的归零上界及等号	研究资料/全局研究/全部起始层到二的三十二次方的归零上界及等号.md	83	I179	794	6	8	G549	G218 G219 G223	研究资料/全局研究/canonical_continuation.tsv | 研究资料/全局研究/check_fold_batches.py | 研究资料/全局研究/check_fold_orientations.py | 研究资料/全局研究/fold_2pow32.log | 研究资料/全局研究/fold_batches.c | 研究资料/全局研究/fold_batches_audit.log | 研究资料/全局研究/fold_billion.log | 研究资料/全局研究/orient_32.log | 研究资料/全局研究/route.c | 研究资料/全局研究/route_verify.c | 研究资料/全局研究/verify_route.log | 研究资料/全局研究/verify_sharp_32.log | 研究资料/全局研究/verify_sharp_32.py
+G242	E	反向重数、缺层与同余分布	整层初值在许多段以后仍难以集中	研究资料/全局研究/整层初值在许多段以后仍难以集中.md	133	I180	798	5	29	G281 G408 G409 G552		研究资料/全局研究/check_coverage_moments.log | 研究资料/全局研究/check_coverage_moments.py
+G243	J	双轨道比较、系数与进位	三与四以外的二元关系有统一熵差	研究资料/全局研究/三与四以外的二元关系有统一熵差.md	228	I181	802	11	17	G077 G082 G284 G373 G375 G466		研究资料/全局研究/check_entropy_gap.log | 研究资料/全局研究/check_entropy_gap.py
+G244	F	接入位置、分枝过程与条件概率	任意指定初值在首次减模前后的真实接入人数	研究资料/全局研究/任意指定初值在首次减模前后的真实接入人数.md	125	I182	806	6	19 29 43	G245 G246 G408 G455 G456		研究资料/全局研究/check_affine_counts.log | 研究资料/全局研究/check_affine_counts.py
+G245	E	反向重数、缺层与同余分布	频率相乘再平移后的重叠	研究资料/全局研究/频率相乘再平移后的重叠.md	110	I182	808	4	14	G267 G510 G528 G532 G533 G558	G244 G246	
+G246	F	接入位置、分枝过程与条件概率	超过整周期后首次归零数和返回一人数的二次矩	研究资料/全局研究/超过整周期后首次归零数和返回一人数的二次矩.md	118	I182	808	5	15 35 55 107	G245 G459 G510 G527 G530 G531 G558	G244	
+G247	H	商字拓扑熵、多窗口和靠边限制	在双指数层号旁同时限制许多短商字	研究资料/全局研究/在双指数层号旁同时限制许多短商字.md	60	I183	812	3	24	G249 G340 G484	G187 G200	研究资料/全局研究/check_triangle_words.log | 研究资料/全局研究/check_triangle_words.py
+G248	H	商字拓扑熵、多窗口和靠边限制	等差数列的逐项乘积与共同避字的平移	研究资料/全局研究/等差数列的逐项乘积与共同避字的平移.md	87	I183	814	3	14 33 64	G249 G298	G188 G200 G249	
+G249	H	商字拓扑熵、多窗口和靠边限制	每一组多一个变量的带权数字方程	研究资料/全局研究/每一组多一个变量的带权数字方程.md	137	I183	814	5	28	G248 G338 G340 G484	G189 G200 G247 G248	
+G250	E	反向重数、缺层与同余分布	用剩余历史长度估计同一终层的全部重数	研究资料/全局研究/用剩余历史长度估计同一终层的全部重数.md	108	I184	818	4	21 25	G266 G408 G421 G500 G510	G251	
+G251	F	接入位置、分枝过程与条件概率	错开起点时接入表的第一次变化与最短间隔	研究资料/全局研究/错开起点时接入表的第一次变化与最短间隔.md	111	I184	820	4	30	G250 G252 G405 G421 G500		研究资料/全局研究/check_alignment_radius.log | 研究资料/全局研究/check_alignment_radius.py
+G252	F	接入位置、分枝过程与条件概率	从首次接入步数读出起始层号的低位	研究资料/全局研究/从首次接入步数读出起始层号的低位.md	145	I185	824	7	18 59	G253 G267 G405 G421 G423 G459 G500 G510	G001 G251 G253	研究资料/全局研究/check_join_phase.log | 研究资料/全局研究/check_join_phase.py
+G253	F	接入位置、分枝过程与条件概率	单位起点首次接入的禁用步数与有限等待	研究资料/全局研究/单位起点首次接入的禁用步数与有限等待.md	57	I185	826	3	17	G252 G261 G368 G421	G042 G130 G236 G252	研究资料/全局研究/check_unit_gap.log | 研究资料/全局研究/check_unit_gap.py | 研究资料/全局研究/lift_gaps.c | 研究资料/全局研究/unit_gap.c
+G254	D	首次合流、历史对与同像等值组	真实终点分组在一点零三倍对数内的变色次数	研究资料/全局研究/真实终点分组在一点零三倍对数内的变色次数.md	193	I186	830	5	17 51	G255 G267 G279 G280 G490	G230	研究资料/全局研究/check_long_color.log | 研究资料/全局研究/check_long_color.py
+G255	D	首次合流、历史对与同像等值组	截去层号周期以后仍能限制全部合流差频率	研究资料/全局研究/截去层号周期以后仍能限制全部合流差频率.md	110	I186	832	3	9 92	G280	G231 G254	
+G256	G	经验熵、代价与预测	字数指数低于四分之三时混合经验熵严格超过半比特	研究资料/全局研究/字数指数低于四分之三时混合经验熵严格超过半比特.md	167	I187	836	8	15	G257 G259 G284 G417 G427	G009 G036 G097 G098 G197 G199	研究资料/全局研究/check_profile_entropy.log | 研究资料/全局研究/check_profile_entropy.py
+G257	G	经验熵、代价与预测	固定斜率的重复次数与对数尺度上的代价	研究资料/全局研究/固定斜率的重复次数与对数尺度上的代价.md	120	I187	838	3	21 80	G259 G278 G425 G463	G013 G036 G092 G097 G098 G199 G256	
+G258	I	有理逼近、投影和格点工具	受限商字在抛物线上的大频率	研究资料/全局研究/受限商字在抛物线上的大频率.md	127	I187	838	5	14	G284	G037 G096 G259	
+G259	I	有理逼近、投影和格点工具	由方向的后续数字限制任意平移的格子	研究资料/全局研究/由方向的后续数字限制任意平移的格子.md	145	I187	838	4		G258 G428	G011 G037 G094 G097 G256 G257	
+G260	F	接入位置、分枝过程与条件概率	固定起始层号后的平方律与相邻层之和	研究资料/全局研究/固定起始层号后的平方律与相邻层之和.md	198	I188	842	7	20 30	G261 G262 G403 G404 G408 G420 G533	G194 G198 G236	研究资料/全局研究/check_layer_lifts.log | 研究资料/全局研究/check_layer_lifts.py
+G261	F	接入位置、分枝过程与条件概率	固定提前层数的平方律常数和有限合流组	研究资料/全局研究/固定提前层数的平方律常数和有限合流组.md	140	I189	846	7	20	G262 G408 G419 G420 G441	G198 G253 G260 G262	研究资料/全局研究/check_lift_gaps.log | 研究资料/全局研究/check_lift_gaps.py | 研究资料/全局研究/lift_gaps.c
+G262	F	接入位置、分枝过程与条件概率	随机参考商字下长等待的接续	研究资料/全局研究/随机参考商字下长等待的接续.md	202	I189	848	5	28 51	G261 G267 G404 G405 G407 G408 G537	G198 G260 G261	
+G263	F	接入位置、分枝过程与条件概率	有局部依赖的参考字与逐层合流概率	研究资料/全局研究/有局部依赖的参考字与逐层合流概率.md	145	I190	852	5	28 82	G266 G267 G280 G301 G537	G264	
+G264	G	经验熵、代价与预测	平均同层合流总数也有限的高熵模型	研究资料/全局研究/平均同层合流总数也有限的高熵模型.md	166	I190	852	7	22	G263 G300 G540	G060	研究资料/全局研究/check_local_history_law.log | 研究资料/全局研究/check_local_history_law.py
+G265	E	反向重数、缺层与同余分布	层号固定后的重数增量四次矩	研究资料/全局研究/层号固定后的重数增量四次矩.md	121	I191	856	5	19	G266 G267 G280 G513 G515 G537 G558	G002 G266	研究资料/全局研究/check_quenched_fourth.log | 研究资料/全局研究/check_quenched_fourth.py
+G266	E	反向重数、缺层与同余分布	反向模像比例的任意次幂例外界	研究资料/全局研究/反向模像比例的任意次幂例外界.md	126	I191	856	5	25 31	G265 G267 G506 G511	G014 G015 G084 G138 G215 G250 G263 G265	研究资料/全局研究/check_quenched_image.log | 研究资料/全局研究/check_quenched_image.py
+G267	D	首次合流、历史对与同像等值组	任意短区间上的首次合流均值与同像二次矩	研究资料/全局研究/任意短区间上的首次合流均值与同像二次矩.md	160	I192	860	6		G280 G537 G558	G015 G104 G135 G138 G195 G225 G230 G231 G239 G245 G252 G254 G262 G263 G265 G266	研究资料/全局研究/check_short_origins.log | 研究资料/全局研究/check_short_origins.py | 研究资料/全局研究/phase_extrema.c
+G268	J	双轨道比较、系数与进位	两条真实路径离开六位周期时恢复层号	研究资料/全局研究/两条真实路径离开六位周期时恢复层号.md	182	I193	864	8	16	G269 G282 G380		研究资料/全局研究/check_exact_exit.log | 研究资料/全局研究/check_exact_exit.py
+G269	H	商字拓扑熵、多窗口和靠边限制	越界多少能出现周期商字与熵的两种情形	研究资料/全局研究/越界多少能出现周期商字与熵的两种情形.md	196	I194	868	9	19 62	G270 G271 G282 G380 G553	G223 G268	研究资料/全局研究/check_periodic_bands.log | 研究资料/全局研究/check_periodic_bands.py
+G270	H	商字拓扑熵、多窗口和靠边限制	允许每一步选取越界代表的二次幂窗口	研究资料/全局研究/允许每一步选取越界代表的二次幂窗口.md	104	I195	872	7	19	G284 G299 G477	G269	研究资料/全局研究/check_enlarged_reps.log | 研究资料/全局研究/check_enlarged_reps.py
+G271	P	极值商字、派生数字与等值关系	混合经验极限下商位和极值位每步至少一比特	研究资料/全局研究/混合经验极限下商位和极值位每步至少一比特.md	126	I196	876	6	13 19 46 95	G276 G285 G543 G553	G005 G199 G269	研究资料/全局研究/check_joint_prefix_only.log | 研究资料/全局研究/check_joint_prefix_only.py
+G272	C	有限展开、贪心、加法与非贪心表示	贪心宽度的延迟递推与随机输入的精确跳点	研究资料/全局研究/贪心宽度的延迟递推与随机输入的精确跳点.md	172	I197	880	6	15 119	G273 G275 G552 G562	G184 G273	研究资料/全局研究/check_width_filter.log | 研究资料/全局研究/check_width_filter.py
+G273	C	有限展开、贪心、加法与非贪心表示	贪心计数在短段上的实际放大与跳点偏差下界	研究资料/全局研究/贪心计数在短段上的实际放大与跳点偏差下界.md	217	I197	881	7	14 32 42 202	G272	G272	研究资料/全局研究/check_width_filter.log | 研究资料/全局研究/check_width_filter.py
+G274	L	共同输入、带符号控制与逐格估计	错开出发后末段任意输入所得区间仍分离	研究资料/全局研究/错开出发后末段任意输入所得区间仍分离.md	97	I198	885	5	38	G275 G434		研究资料/全局研究/check_staggered_front.log | 研究资料/全局研究/check_staggered_front.py
+G275	J	双轨道比较、系数与进位	相邻起始层的商位从相同到线性相关再到独立	研究资料/全局研究/相邻起始层的商位从相同到线性相关再到独立.md	239	I199	889	11		G290 G433 G521 G522	G272 G274	研究资料/全局研究/check_shifted_seeds.log | 研究资料/全局研究/check_shifted_seeds.py
+G276	P	极值商字、派生数字与等值关系	商位和极值位的局部重数由最短向量决定	研究资料/全局研究/商位和极值位的局部重数由最短向量决定.md	156	I200	893	7	29 89 109 113	G278 G285 G553	G271	研究资料/全局研究/check_local_lattice.log | 研究资料/全局研究/check_local_lattice.py
+G277	P	极值商字、派生数字与等值关系	从有理比例出发的商位与极值位联合分布	研究资料/全局研究/从有理比例出发的商位与极值位联合分布.md	176	I201	897	6	38	G278 G285 G290 G433 G553	G035 G278	
+G278	N	抽样靠边、首次进入与区间分布	单条轨道进入有理比例附近的五段字频	研究资料/全局研究/单条轨道进入有理比例附近的五段字频.md	131	I201	899	6	90 101 110	G277 G435 G558	G257 G276 G277	研究资料/全局研究/check_rational_entry.log | 研究资料/全局研究/check_rational_entry.py
+G279	D	首次合流、历史对与同像等值组	按终点分类时平方根数量的变色门槛	研究资料/全局研究/按终点分类时平方根数量的变色门槛.md	122	I202	903	6	15 24 71	G280 G308 G511 G512 G536	G190 G254 G280	研究资料/全局研究/check_prefix_threshold.log | 研究资料/全局研究/check_prefix_threshold.py
+G280	D	首次合流、历史对与同像等值组	首次合流差在二次幂模数下的全部频率	研究资料/全局研究/首次合流差在二次幂模数下的全部频率.md	144	I202	905	5	25 127	G279 G284 G310 G537 G558	G020 G195 G225 G231 G254 G255 G263 G265 G267 G279	
+G281	D	首次合流、历史对与同像等值组	允许任意换序的合流等待与很少换序的代价	研究资料/全局研究/允许任意换序的合流等待与很少换序的代价.md	180	I203	909	6	17	G286 G290 G434 G558	G020 G182 G208 G242	研究资料/全局研究/check_signed_wait.log | 研究资料/全局研究/check_signed_wait.py
+G282	J	双轨道比较、系数与进位	压缩带符号差字与两个尾数之差的熵	研究资料/全局研究/压缩带符号差字与两个尾数之差的熵.md	165	I204	913	5	105	G285 G380 G381	G176 G268 G269	研究资料/全局研究/check_compressed_differences.log | 研究资料/全局研究/check_compressed_differences.py
+G283	H	商字拓扑熵、多窗口和靠边限制	一组左右端可以不同的靠边门槛	研究资料/全局研究/一组左右端可以不同的靠边门槛.md	126	I205	917	5	32	G284 G302		研究资料/全局研究/check_kneading_bounds.log | 研究资料/全局研究/check_kneading_bounds.py
+G284	H	商字拓扑熵、多窗口和靠边限制	三段商字读出模逆后严格越过五分之三	研究资料/全局研究/三段商字读出模逆后严格越过五分之三.md	206	I206	921	6	14	G299 G304 G477 G478 G479	G047 G048 G050 G096 G153 G197 G206 G243 G256 G258 G270 G280 G283	研究资料/全局研究/check_inverse_strip.log | 研究资料/全局研究/check_inverse_strip.py
+G285	P	极值商字、派生数字与等值关系	原商字和二次极值的联合熵	研究资料/全局研究/原商字和二次极值的联合熵.md	175	I207	925	8	27 142	G543 G553 G555	G005 G199 G271 G276 G277 G282	研究资料/全局研究/check_joint_extremum.log | 研究资料/全局研究/check_joint_extremum.py
+G286	C	有限展开、贪心、加法与非贪心表示	分叉两侧后续等待与任意实数的展开重数	研究资料/全局研究/分叉两侧后续等待与任意实数的展开重数.md	183	I208	929	7	9	G287 G289 G392 G435	G028 G147 G281	研究资料/全局研究/check_sibling_waits.log | 研究资料/全局研究/check_sibling_waits.py
+G287	C	有限展开、贪心、加法与非贪心表示	用有限展开的平均值区分两种方向	研究资料/全局研究/用有限展开的平均值区分两种方向.md	113	I209	933	5	92	G295 G549 G557	G085 G219 G286	研究资料/全局研究/check_finite_means.log | 研究资料/全局研究/check_finite_means.py
+G288	N	抽样靠边、首次进入与区间分布	从一或二出发连续加倍后的首次靠边	研究资料/全局研究/从一或二出发连续加倍后的首次靠边.md	153	I210	937	6	16	G290 G291 G332		研究资料/全局研究/check_entry_second_order.log | 研究资料/全局研究/check_entry_second_order.py
+G289	N	抽样靠边、首次进入与区间分布	单条轨道回到小余数前后的四段商位	研究资料/全局研究/单条轨道回到小余数前后的四段商位.md	92	I211	941	5	15 30	G290 G434 G435	G091 G286	
+G290	N	抽样靠边、首次进入与区间分布	固定初值并给出层号余类后的任意商位	研究资料/全局研究/固定初值并给出层号余类后的任意商位.md	226	I211	943	8	21 44	G291 G433 G434 G558	G275 G277 G281 G288 G289	研究资料/全局研究/check_fixed_layer_digits.log | 研究资料/全局研究/check_fixed_layer_digits.py
+G291	N	抽样靠边、首次进入与区间分布	从任意一层出发的首次靠边和联合分布	研究资料/全局研究/从任意一层出发的首次靠边和联合分布.md	240	I212	947	10	9 27	G292 G329	G288 G290	研究资料/全局研究/check_joint_shifts.log | 研究资料/全局研究/check_joint_shifts.py | 研究资料/全局研究/check_unrestricted_layer.log
+G292	N	抽样靠边、首次进入与区间分布	任意起始层上两个对数长度内的新进入均值	研究资料/全局研究/任意起始层上两个对数长度内的新进入均值.md	149	I213	951	5	9	G329 G332 G558	G291	研究资料/全局研究/check_unrestricted_layer.log | 研究资料/全局研究/check_unrestricted_layer.py
+G293	J	双轨道比较、系数与进位	把全部可行系数比限制在四个短区间	研究资料/全局研究/把全部可行系数比限制在四个短区间.md	61	I214	955	4	9	G294 G299 G373 G374 G375	G075 G076 G093	研究资料/全局研究/check_relation_boxes.log | 研究资料/全局研究/check_relation_boxes.py | 研究资料/全局研究/relation_boxes.c
+G294	J	双轨道比较、系数与进位	可能的系数比不能趋向任何固定正有理数	研究资料/全局研究/可能的系数比不能趋向任何固定正有理数.md	112	I214	957	5	9	G077 G299 G425	G206 G293	研究资料/全局研究/check_ratio_isolation.log | 研究资料/全局研究/check_ratio_isolation.py
+G295	A	归零等价、永久起点与镜像回返	偶数层首次接触图与纯粹的回到二	研究资料/全局研究/偶数层首次接触图与纯粹的回到二.md	65	I216	965	3		G296 G549 G552	G215 G287 G296	研究资料/全局研究/check_contact_graph.log | 研究资料/全局研究/check_contact_graph.py | 研究资料/全局研究/even_contact_graph.c
+G296	A	归零等价、永久起点与镜像回返	两次短回返的间隔和连续接触的限制	研究资料/全局研究/两次短回返的间隔和连续接触的限制.md	174	I216	965	6	11	G295 G434	G295	研究资料/全局研究/check_successive_contacts.log | 研究资料/全局研究/check_successive_contacts.py
+G297	H	商字拓扑熵、多窗口和靠边限制	在二次幂的奇数倍附近反复出现的商字	研究资料/全局研究/在二次幂的奇数倍附近反复出现的商字.md	165	I217	969	6		G298 G299 G303 G478	G197	研究资料/全局研究/check_frequent_words.log | 研究资料/全局研究/check_frequent_words.py
+G298	H	商字拓扑熵、多窗口和靠边限制	有理数的二进展开何时覆盖短字	研究资料/全局研究/有理数的二进展开何时覆盖短字.md	87	I217	969	5		G543	G248 G297	
+G299	H	商字拓扑熵、多窗口和靠边限制	每条内点路径的商字拓扑熵至少为五分之三	研究资料/全局研究/每条内点路径的商字拓扑熵至少为五分之三.md	72	I218	973	4	14	G304 G425 G477 G478 G479	G047 G076 G082 G093 G107 G270 G284 G293 G294 G297 G303	
+G300	G	经验熵、代价与预测	熵任意接近一而同层合流数几乎处处有限	研究资料/全局研究/熵任意接近一而同层合流数几乎处处有限.md	239	I219	977	9	26 218	G301 G316 G347 G456	G264 G301	研究资料/全局研究/check_conditional_histories.log | 研究资料/全局研究/check_conditional_histories.py
+G301	D	首次合流、历史对与同像等值组	给定层号后高熵商字的平均合流增量	研究资料/全局研究/给定层号后高熵商字的平均合流增量.md	93	I219	977	3	22 76	G300 G307 G511 G537 G558	G263 G300	研究资料/全局研究/check_conditional_histories.log | 研究资料/全局研究/check_conditional_histories.py
+G302	H	商字拓扑熵、多窗口和靠边限制	二次幂附近分别靠近两端的有限证书	研究资料/全局研究/二次幂附近分别靠近两端的有限证书.md	57	I220	981	4		G077 G303 G304	G283	研究资料/全局研究/DirectedSeam.lean | 研究资料/全局研究/DirectedSeam_audit.log | 研究资料/全局研究/check_directed_seam.log | 研究资料/全局研究/check_directed_seam.py
+G303	H	商字拓扑熵、多窗口和靠边限制	低于五分之三熵时奇数倍二次幂附近的长常值段	研究资料/全局研究/低于五分之三熵时奇数倍二次幂附近的长常值段.md	203	I221	985	6	184	G299 G304 G478 G479 G480	G297 G302	研究资料/全局研究/check_rational_runs.log | 研究资料/全局研究/check_rational_runs.py
+G304	H	商字拓扑熵、多窗口和靠边限制	三个相隔指数的短窗口与显式靠边界限	研究资料/全局研究/三个相隔指数的短窗口与显式靠边界限.md	175	I222	989	6	19 115	G425 G486	G105 G107 G284 G299 G302 G303	研究资料/全局研究/check_three_short_windows.log | 研究资料/全局研究/check_three_short_windows.py | 研究资料/全局研究/three_short_windows.c
+G305	F	接入位置、分枝过程与条件概率	知道层号和终点低位后再给历史分组	研究资料/全局研究/知道层号和终点低位后再给历史分组.md	175	I223	993	5	23 33	G307 G308 G512 G513 G514 G515 G536	G306	研究资料/全局研究/check_adaptive_colors.log | 研究资料/全局研究/check_adaptive_colors.py
+G306	E	反向重数、缺层与同余分布	初值位置的频率与可以逐层挑选的商位权重	研究资料/全局研究/初值位置的频率与可以逐层挑选的商位权重.md	257	I223	994	7	16 30 66 237	G305 G307 G308 G310 G513 G514 G515	G014	研究资料/全局研究/check_frequency_selection.log | 研究资料/全局研究/check_frequency_selection.py
+G307	D	首次合流、历史对与同像等值组	同一终点的全部来源何时合并	研究资料/全局研究/同一终点的全部来源何时合并.md	135	I224	998	6	93	G308 G408 G504 G511 G512 G515	G301 G305 G306	研究资料/全局研究/check_history_tree.log | 研究资料/全局研究/check_history_tree.py | 研究资料/全局研究/sample_histories.c
+G308	F	接入位置、分枝过程与条件概率	知道终点后能否猜出途中商位	研究资料/全局研究/知道终点后能否猜出途中商位.md	192	I225	1002	6	21 30 126	G408 G505 G506 G511 G512 G513 G514 G515 G518 G519 G536	G279 G305 G306 G307	研究资料/全局研究/check_colored_words.log | 研究资料/全局研究/check_colored_words.py
+G309	N	抽样靠边、首次进入与区间分布	整段相邻初值的未来与起点位置	研究资料/全局研究/整段相邻初值的未来与起点位置.md	93	I226	1006	5	23	G311 G504 G511	G222	研究资料/全局研究/check_label_windows.log | 研究资料/全局研究/check_label_windows.py
+G310	D	首次合流、历史对与同像等值组	短合流差的公因子与归零分类的最小周期	研究资料/全局研究/短合流差的公因子与归零分类的最小周期.md	206	I227	1010	9		G320 G322 G391 G537 G539 G558	G006 G008 G211 G212 G239 G280 G306	研究资料/全局研究/check_period_gcd.log | 研究资料/全局研究/check_period_gcd.py
+G311	R	商位读出、模信息与起点恢复	任意初值名单和整个未来的分离	研究资料/全局研究/任意初值名单和整个未来的分离.md	264	I228	1014	9	17 28 254	G511 G518 G519	G220 G309	研究资料/全局研究/check_arbitrary_labels.log | 研究资料/全局研究/check_arbitrary_labels.py
+G312	L	共同输入、带符号控制与逐格估计	有许多不同初值可在二次幂附近翻转归零	研究资料/全局研究/有许多不同初值可在二次幂附近翻转归零.md	191	I229	1018	7		G314 G315 G320 G396	G233 G235 G239	研究资料/全局研究/check_block_entropy.log | 研究资料/全局研究/check_block_entropy.py
+G313	L	共同输入、带符号控制与逐格估计	小奇分母附近的逐次衰减	研究资料/全局研究/小奇分母附近的逐次衰减.md	82	I229	1018 1338	5	14	G412 G415	G084 G196 G314 G414	
+G314	L	共同输入、带符号控制与逐格估计	任意短区间上的非零差值与数字切换	研究资料/全局研究/任意短区间上的非零差值与数字切换.md	150	I229	1018 1296	6	20 25	G313 G398 G413	G072 G084 G157 G177 G196 G214 G224 G228 G312 G321 G382 G383 G397	
+G315	S	归零时间、两端命中与分叉窗口	二次幂附近第一次归零的进位判据	研究资料/全局研究/二次幂附近第一次归零的进位判据.md	143	I230	1022	5	107	G319 G478 G558	G233 G234 G312	研究资料/全局研究/check_carry_paths.log | 研究资料/全局研究/check_carry_paths.py
+G316	D	首次合流、历史对与同像等值组	指定对齐下用整段分布控制合流增长	研究资料/全局研究/指定对齐下用整段分布控制合流增长.md	208	I231	1026	9	29 46 87 92 114 142	G346 G347 G389 G456 G501 G510 G537 G558	G300	研究资料/全局研究/check_masked_histories.log | 研究资料/全局研究/check_masked_histories.py
+G317	D	首次合流、历史对与同像等值组	平移后合流缓慢需要多少层号信息	研究资料/全局研究/平移后合流缓慢需要多少层号信息.md	142	I232	1030	5	18 23 49 62 132	G344 G389		研究资料/全局研究/check_phase_entropy.log | 研究资料/全局研究/check_phase_entropy.py
+G318	R	商位读出、模信息与起点恢复	长窗口商字从奇异集中到均匀的分界	研究资料/全局研究/长窗口商字从奇异集中到均匀的分界.md	185	I233	1034	8	20 25 129 134 159	G358 G359 G392 G393 G394 G395 G558		研究资料/全局研究/check_long_windows.log | 研究资料/全局研究/check_long_windows.py
+G319	L	共同输入、带符号控制与逐格估计	在二次幂附近允许翻转仍需等待多久	研究资料/全局研究/在二次幂附近允许翻转仍需等待多久.md	204	I234	1038	7	134	G320 G350	G179 G315	研究资料/全局研究/check_signed_delay.log | 研究资料/全局研究/check_signed_delay.py
+G320	L	共同输入、带符号控制与逐格估计	只改对数的固定次方个连续输入位	研究资料/全局研究/只改对数的固定次方个连续输入位.md	134	I235	1042	6	22 35 67	G321 G390 G391 G395 G396 G537	G194 G202 G214 G216 G224 G226 G227 G310 G312 G319	研究资料/全局研究/check_meeting_delay.log | 研究资料/全局研究/check_meeting_delay.py | 研究资料/全局研究/meeting_delay.c
+G321	L	共同输入、带符号控制与逐格估计	允许在许多短段的开头分别挑选最坏初值	研究资料/全局研究/允许在许多短段的开头分别挑选最坏初值.md	96	I235	1043	3	28	G314 G397 G398 G399 G400	G196 G224 G320	
+G322	D	首次合流、历史对与同像等值组	两条轨道首次合流的禁用层号	研究资料/全局研究/两条轨道首次合流的禁用层号.md	88	I236	1047	4	18 37	G323	G239 G310 G323	研究资料/全局研究/check_meeting_layers.log | 研究资料/全局研究/check_meeting_layers.py
+G323	D	首次合流、历史对与同像等值组	二次幂后同一层的许多首次合流	研究资料/全局研究/二次幂后同一层的许多首次合流.md	113	I236	1048	4	22	G322	G212 G322	研究资料/全局研究/check_lifted_meetings.log | 研究资料/全局研究/check_lifted_meetings.py
+G324	O	阶段记录、文献与证据边界	H1 暂停记录 · 2026 年 12 月 24 日	研究资料/全局研究/暂停记录_20261224_H1.md	25	I237	1052	3		G325 G326 G327 G328 G329 G368 G405 G425		研究资料/全局研究/visit_lags.log | 研究资料/全局研究/visit_moments.log | 研究资料/全局研究/visit_pair_words.log
+G325	H	商字拓扑熵、多窗口和靠边限制	最高位系数有越来越多的因子二时还能删去多少候选	研究资料/全局研究/最高位系数有越来越多的因子二时还能删去多少候选.md	109	I238	1056	3	14 60	G338 G339 G340	G324	
+G326	N	抽样靠边、首次进入与区间分布	相隔接近一个二进长度的两次靠边	研究资料/全局研究/相隔接近一个二进长度的两次靠边.md	193	I239	1060	7	39 46	G327 G332 G558	G324	研究资料/全局研究/visit_lags.c | 研究资料/全局研究/visit_lags.log | 研究资料/全局研究/visit_lags.py | 研究资料/全局研究/visit_pair_words.log | 研究资料/全局研究/visit_pair_words.py
+G327	N	抽样靠边、首次进入与区间分布	同时记录靠边的方向、停留步数与时间段	研究资料/全局研究/同时记录靠边的方向停留步数与时间段.md	150	I240	1064	6	15	G328 G329 G330	G324 G326	研究资料/全局研究/visit_moments.c | 研究资料/全局研究/visit_moments.log | 研究资料/全局研究/visit_moments.py
+G328	N	抽样靠边、首次进入与区间分布	反复消除奇模记忆与靠边概率的改进误差	研究资料/全局研究/反复消除奇模记忆与靠边概率的改进误差.md	96	I240	1065	2	17 51	G329 G330 G331	G324 G327	
+G329	N	抽样靠边、首次进入与区间分布	多个任意移位下整层初值的首次靠边	研究资料/全局研究/多个任意移位下整层初值的首次靠边.md	179	I241	1069	6	15	G332 G340 G558	G291 G292 G324 G327 G328	研究资料/全局研究/boundary_counts.c | 研究资料/全局研究/check_rational_boundaries.py | 研究资料/全局研究/check_sparse_boundaries.log | 研究资料/全局研究/check_sparse_boundaries.py
+G330	N	抽样靠边、首次进入与区间分布	有理比例层的首次靠边和方向	研究资料/全局研究/有理比例层的首次靠边和方向.md	226	I242	1073	7	13	G331 G332	G327 G328	研究资料/全局研究/boundary_counts.c | 研究资料/全局研究/check_rational_boundaries.log | 研究资料/全局研究/check_rational_boundaries.py
+G331	R	商位读出、模信息与起点恢复	固定奇数倍和奇数分母下的跨段记忆	研究资料/全局研究/固定奇数倍和奇数分母下的跨段记忆.md	191	I242	1074	5	26 40 167	G332 G558	G328 G330	
+G332	N	抽样靠边、首次进入与区间分布	二次幂附近整层初值的首次靠边与成串访问	研究资料/全局研究/二次幂附近整层初值的首次靠边与成串访问.md	231	I243	1078	7	18	G394 G558	G288 G292 G326 G329 G330 G331	研究资料/全局研究/boundary_counts.c | 研究资料/全局研究/check_boundary_counts.log | 研究资料/全局研究/check_boundary_counts.py
+G333	R	商位读出、模信息与起点恢复	哪些奇数模能留下偏差以及有限状态判定	研究资料/全局研究/哪些奇数模能留下偏差以及有限状态判定.md	134	I244	1082	5	13 22 91	G077 G336 G337		研究资料/全局研究/check_visible_moduli.log | 研究资料/全局研究/check_visible_moduli.py
+G334	R	商位读出、模信息与起点恢复	已知余数两端以后还能知道多少奇模信息	研究资料/全局研究/已知余数两端以后还能知道多少奇模信息.md	107	I245	1086	3	13	G077 G335 G542		研究资料/全局研究/check_isolated_differences.log | 研究资料/全局研究/check_isolated_differences.py
+G335	R	商位读出、模信息与起点恢复	增长模数下由首尾余数读出商字	研究资料/全局研究/增长模数下由首尾余数读出商字.md	163	I246	1090	7	9 25 84	G336 G415 G463 G541 G558	G334	研究资料/全局研究/check_modular_blocks.log | 研究资料/全局研究/check_modular_blocks.py
+G336	R	商位读出、模信息与起点恢复	擦去一段商字与余数在所有奇数模下的分布	研究资料/全局研究/擦去一段商字与余数在所有奇数模下的分布.md	148	I247	1094	6	18 25 98 135	G347	G333 G335	
+G337	R	商位读出、模信息与起点恢复	哪些奇分母能在层号和余数中留下相关性	研究资料/全局研究/哪些奇分母能在层号和余数中留下相关性.md	163	I248	1098	6	44 128	G439	G333	研究资料/全局研究/check_layer_roots.log | 研究资料/全局研究/check_layer_roots.py
+G338	H	商字拓扑熵、多窗口和靠边限制	分组数字方程只需对数个观察段	研究资料/全局研究/分组数字方程只需对数个观察段.md	166	I249	1102	6	21	G339 G340	G180 G249 G325 G339	研究资料/全局研究/check_group_entropy.log | 研究资料/全局研究/check_group_entropy.py
+G339	H	商字拓扑熵、多窗口和靠边限制	指数有整数关系时的多移位计数	研究资料/全局研究/指数有整数关系时的多移位计数.md	109	I249	1104	4	27 32	G338 G340	G325 G338	
+G340	H	商字拓扑熵、多窗口和靠边限制	多个二次幂组成的层号与缺字轨道	研究资料/全局研究/多个二次幂组成的层号与缺字轨道.md	207	I250	1108	7	29 40	G478 G484 G485	G247 G249 G325 G329 G338 G339	研究资料/全局研究/check_sparse_layers.log | 研究资料/全局研究/check_sparse_layers.py
+G341	E	反向重数、缺层与同余分布	同一层上一整段目标的无来源比例	研究资料/全局研究/同一层上一整段目标的无来源比例.md	164	I251	1112	6	18 23 44 56 90 99 139	G342 G343 G363 G457 G509		研究资料/全局研究/basin_depth.c | 研究资料/全局研究/check_basin_depth.log | 研究资料/全局研究/check_basin_depth.py | 研究资料/全局研究/check_basin_row.log | 研究资料/全局研究/check_basin_row.py | 研究资料/全局研究/earlier_basin.c
+G342	D	首次合流、历史对与同像等值组	提前出发时的合流取决于两种距离	研究资料/全局研究/提前出发时的合流取决于两种距离.md	201	I252	1116	6	26 35 47 141	G343 G345 G408 G455 G456 G457 G460 G461 G533 G537	G341	研究资料/全局研究/check_earlier_basin.log | 研究资料/全局研究/check_earlier_basin.py | 研究资料/全局研究/earlier_basin.c | 研究资料/全局研究/earlier_basin_body.h
+G343	D	首次合流、历史对与同像等值组	多个初值的合流会在什么时候分开	研究资料/全局研究/多个初值的合流会在什么时候分开.md	217	I253	1120	12	17 78	G345 G408 G455 G456 G457 G461 G533 G558	G341 G342	研究资料/全局研究/check_joint_basin.log | 研究资料/全局研究/check_joint_basin.py | 研究资料/全局研究/joint_basin.c | 研究资料/全局研究/joint_basin_body.h
+G344	D	首次合流、历史对与同像等值组	商字与层号相对平移后的合流分界	研究资料/全局研究/商字与层号相对平移后的合流分界.md	86	I254	1124	4		G345 G347	G317	
+G345	D	首次合流、历史对与同像等值组	只移动一小段起始层时的合流分布	研究资料/全局研究/只移动一小段起始层时的合流分布.md	143	I255	1128	5	15 33 133	G408 G455 G456 G457 G558	G342 G343 G344	研究资料/全局研究/check_local_shift.log | 研究资料/全局研究/check_local_shift.py
+G346	D	首次合流、历史对与同像等值组	即使商字能恢复整个层号，合流数仍可近线性增长	研究资料/全局研究/能恢复全部层号时的合流增长.md	181	I256	1132	6	30 67	G347 G456 G457 G461 G462 G501 G509 G537 G558	G316	
+G347	D	首次合流、历史对与同像等值组	同层合流与商位能恢复的层号信息	研究资料/全局研究/同层合流与商位能恢复的层号信息.md	212	I257	1136	8	48 53 84	G456 G500 G501 G540	G060 G300 G316 G336 G344 G346	研究资料/全局研究/check_phase_mean.log | 研究资料/全局研究/check_phase_mean.py
+G348	K	整倍层、降模与二进整数	模数下降时的首次归零与两类历史的总量	研究资料/全局研究/模数下降时的首次归零与两类历史的总量.md	121	I258	1140	4	13 23 46 87	G349 G423 G457 G530	G021 G062 G063 G064 G236	研究资料/全局研究/check_dual_counts.log | 研究资料/全局研究/check_dual_counts.py | 研究资料/全局研究/dual_counts.c
+G349	K	整倍层、降模与二进整数	相邻配对中的全部例外与降模递推	研究资料/全局研究/相邻配对中的全部例外与降模递推.md	110	I259	1144	6	22	G371 G552	G236 G348	研究资料/全局研究/check_unpaired.log | 研究资料/全局研究/check_unpaired.py
+G350	S	归零时间、两端命中与分叉窗口	二次幂附近的新小命中只有四种	研究资料/全局研究/二次幂附近的新小命中只有四种.md	97	I260	1148	6	9 32 38	G473	G179 G319 G351	研究资料/全局研究/check_power_returns.log | 研究资料/全局研究/check_power_returns.py
+G351	S	归零时间、两端命中与分叉窗口	新小命中所需的指数有多稀疏	研究资料/全局研究/新小命中所需的指数有多稀疏.md	157	I260	1149	5	15 66	G350 G472		研究资料/全局研究/check_return_inverse.log | 研究资料/全局研究/check_return_inverse.py
+G352	R	商位读出、模信息与起点恢复	等间隔前导读数的独立性门槛	研究资料/全局研究/等间隔前导读数的独立性门槛.md	78	I261	1153	4	9	G353 G354		研究资料/全局研究/check_leading_phases.c | 研究资料/全局研究/check_leading_phases.log | 研究资料/全局研究/check_leading_phases.py
+G353	R	商位读出、模信息与起点恢复	换侧后的前导商位与连续两段、三段的区别	研究资料/全局研究/换侧后的前导商位与连续两段和三段的区别.md	111	I261	1154	4	17	G354	G352	
+G354	R	商位读出、模信息与起点恢复	在二次幂附近按末尾零调整段长	研究资料/全局研究/在二次幂附近按末尾零调整段长.md	209	I262	1158	7	25 40 62 90 99 158	G360 G473 G477	G086 G118 G120 G352 G353	研究资料/全局研究/check_compressed_power.log | 研究资料/全局研究/check_compressed_power.py
+G355	R	商位读出、模信息与起点恢复	整整 n 个分散商位对初值的近乎一一对应	研究资料/全局研究/整整n个分散商位对初值的近乎一一对应.md	118	I263	1166	6		G357 G358 G359 G558	G356	研究资料/全局研究/check_window_bijection.c | 研究资料/全局研究/check_window_bijection.log | 研究资料/全局研究/check_window_bijection.py
+G356	R	商位读出、模信息与起点恢复	从分散商位反推起点的整数算法	研究资料/全局研究/从分散商位反推起点的整数算法.md	49	I263	1168	3		G355		研究资料/全局研究/recover_window_start.log | 研究资料/全局研究/recover_window_start.py | 研究资料/全局研究/recover_window_start_checked.log
+G357	R	商位读出、模信息与起点恢复	在相隔多段的位置联合读出几乎全部初值信息	研究资料/全局研究/在相隔多段的位置联合读出几乎全部初值信息.md	79	I264	1172	4	20 30	G358 G359	G355	
+G358	R	商位读出、模信息与起点恢复	指定多段整数后的区间下界和联合分布	研究资料/全局研究/指定多段整数后的区间下界和联合分布.md	92	I264	1173	4	19 27 75	G359	G318 G355 G357	
+G359	R	商位读出、模信息与起点恢复	二次幂以后可独立指定的整数和不同终点数	研究资料/全局研究/二次幂以后可独立指定的整数和不同终点数.md	126	I264	1174	6	30 42 87	G360 G361	G318 G355 G357 G358 G360	研究资料/全局研究/check_control_intervals.log | 研究资料/全局研究/check_control_intervals.py | 研究资料/全局研究/construct_window_controls.py | 研究资料/全局研究/construct_window_controls_fast.log
+G360	R	商位读出、模信息与起点恢复	指定整数后的分离和共同低位	研究资料/全局研究/指定整数后的分离和共同低位.md	42	I264	1175	3		G359 G558	G354 G359	
+G361	H	商字拓扑熵、多窗口和靠边限制	任意大指数上多个短窗口的完整相容判据	研究资料/全局研究/任意大指数上多个短窗口的完整相容判据.md	126	I265	1179	5	19 25 53 57 114	G362 G486 G558	G057 G359	研究资料/全局研究/check_tower_windows.log | 研究资料/全局研究/check_tower_windows.py | 研究资料/全局研究/check_window_support.log | 研究资料/全局研究/check_window_support.py
+G362	H	商字拓扑熵、多窗口和靠边限制	多个二次幂窗口可以同时保持成对商位	研究资料/全局研究/多个二次幂窗口可以同时保持成对商位.md	179	I265	1180	7	19 36	G425 G426 G558	G361	研究资料/全局研究/check_tower_windows.log | 研究资料/全局研究/check_tower_windows.py
+G363	F	接入位置、分枝过程与条件概率	真实轨道的最早来源纪录	研究资料/全局研究/真实轨道的最早来源纪录.md	105	I266	1184	6	25 29	G364 G365 G366 G368 G372 G406	G341 G364 G365	研究资料/全局研究/check_origin_records.log | 研究资料/全局研究/check_origin_records.py | 研究资料/全局研究/origins.c
+G364	F	接入位置、分枝过程与条件概率	接入步数和可提前层数的联合空段	研究资料/全局研究/接入步数和可提前层数的联合空段.md	86	I266	1186	5	18 30	G363 G405 G406 G408 G510 G537	G065 G363 G365	
+G365	F	接入位置、分枝过程与条件概率	最早来源纪录的更新过程和正态极限	研究资料/全局研究/最早来源纪录的更新过程和正态极限.md	138	I266	1186	6	18 51 122	G363 G364	G363	
+G366	R	商位读出、模信息与起点恢复	四倍对数以内层号和末段商字的联合均匀性	研究资料/全局研究/四倍对数以内层号和末段商字的联合均匀性.md	145	I266	1186	5	13	G406 G520 G521 G522 G526	G363	
+G367	F	接入位置、分枝过程与条件概率	任意长等待下低位信息的极限权重	研究资料/全局研究/任意长等待下低位信息的极限权重.md	76	I267	1190	4	13	G368 G369 G370 G407		
+G368	F	接入位置、分枝过程与条件概率	长等待的低位分布和起跑时刻的接入	研究资料/全局研究/长等待的低位分布和起跑时刻的接入.md	143	I268	1194	6	18 23 45	G370 G371 G372 G406 G407 G500 G510	G130 G253 G324 G363 G367 G370	研究资料/全局研究/check_gap_condition.log | 研究资料/全局研究/check_gap_condition.py
+G369	F	接入位置、分枝过程与条件概率	同一批终层在不同反推深度上的分枝极限	研究资料/全局研究/同一批终层在不同反推深度上的分枝极限.md	105	I268	1196	4	21 41	G404 G405 G432 G457 G510	G003 G367 G370	
+G370	F	接入位置、分枝过程与条件概率	起始层低位逐步揭开时的条件概率	研究资料/全局研究/起始层低位逐步揭开时的条件概率.md	141	I268	1196	5	25 108 134	G368 G369 G404 G406 G457	G367 G368	研究资料/全局研究/check_gap_condition.log | 研究资料/全局研究/check_gap_condition.py
+G371	K	整倍层、降模与二进整数	二次幂附近的强制合流与下降模数	研究资料/全局研究/二次幂附近的强制合流与下降模数.md	87	I269	1200	4		G372 G486 G487 G500	G084 G130 G236 G349 G368	研究资料/全局研究/carry_gap.c | 研究资料/全局研究/check_power_partners.log | 研究资料/全局研究/check_power_partners.py
+G372	E	反向重数、缺层与同余分布	任意终点的前驱同时覆盖区间和同余类	研究资料/全局研究/任意终点的前驱同时覆盖区间和同余类.md	135	I270	1204	7			G020 G027 G029 G031 G035 G083 G089 G099 G190 G222 G232 G363 G368 G371	研究资料/全局研究/check_preimage_bins.log | 研究资料/全局研究/check_preimage_bins.py
+G373	J	双轨道比较、系数与进位	两条轨道系数比的二进赋值限制	研究资料/全局研究/两条轨道系数比的二进赋值限制.md	100	I271	1208	6	16	G077 G380 G425 G508	G050 G078 G081 G082 G243 G293	研究资料/全局研究/check_dual_slope.log | 研究资料/全局研究/check_dual_slope.py
+G374	J	双轨道比较、系数与进位	大系数比的统一排除与分支间隔	研究资料/全局研究/大系数比的统一排除与分支间隔.md	107	I272	1212	4	7	G077 G375 G387 G425 G426	G293	研究资料/全局研究/check_large_coefficients.log | 研究资料/全局研究/check_large_coefficients.py | 研究资料/全局研究/slope_masks.py
+G375	J	双轨道比较、系数与进位	两条轨道不能有非平凡二次幂系数比	研究资料/全局研究/两条轨道不能有非平凡二次幂系数比.md	150	I273	1216	6	11	G077 G380	G076 G243 G293 G374	研究资料/全局研究/check_dyadic_ratio.log | 研究资料/全局研究/check_dyadic_ratio.py | 研究资料/全局研究/dyadic_ratio.log | 研究资料/全局研究/dyadic_ratio.py
+G376	T	差值分布、频率和局部能量	同像核两端差分与稀疏字的整数等式	研究资料/全局研究/同像核两端差分与稀疏字的整数等式.md	137	I274	1220	5	15 107	G377 G379 G382 G398 G415 G558	G127	研究资料/全局研究/check_two_cutoffs.log | 研究资料/全局研究/check_two_cutoffs.py
+G377	T	差值分布、频率和局部能量	频率减半区间与极小频率的总贡献	研究资料/全局研究/频率减半区间与极小频率的总贡献.md	82	I274	1227	4	24 46	G382 G398	G127 G376	研究资料/全局研究/check_frequency_halving.log | 研究资料/全局研究/check_frequency_halving.py
+G378	E	反向重数、缺层与同余分布	整数倍产生的共同权重及总和二分类	研究资料/全局研究/整数倍产生的共同权重及总和二分类.md	77	I275	1231	3	27	G487	G379	研究资料/全局研究/check_mass_two.log | 研究资料/全局研究/check_mass_two.py
+G379	E	反向重数、缺层与同余分布	小总和共同权重出现层数的渐近公式	研究资料/全局研究/小总和共同权重出现层数的渐近公式.md	120	I275	1233	6	9	G378	G376	研究资料/全局研究/check_mass_clusters.log | 研究资料/全局研究/check_mass_clusters.py
+G380	J	双轨道比较、系数与进位	有理斜率的带符号周期只剩六位	研究资料/全局研究/有理斜率的带符号周期只剩六位.md	103	I276	1237	3	9 100	G077 G425	G076 G153 G176 G223 G268 G269 G282 G373 G375 G381	
+G381	J	双轨道比较、系数与进位	两条未合流轨道的商位差异下界	研究资料/全局研究/两条未合流轨道的商位差异下界.md	92	I276	1239	4	22 28	G380	G282	
+G382	E	反向重数、缺层与同余分布	短历史同像峰值所能出现的层数	研究资料/全局研究/短历史同像峰值所能出现的层数.md	140	I277	1243	7	9 57	G314 G383 G384 G385 G386 G396 G398	G121 G127 G177 G376 G377	
+G383	D	首次合流、历史对与同像等值组	短段内的首次相遇与同像上界判据	研究资料/全局研究/短段内的首次相遇与同像上界判据.md	128	I277	1243 1255	5	13 55	G314 G395 G396 G397 G559	G177 G203 G382	
+G384	T	差值分布、频率和局部能量	受限差值路径的局部分布分类	研究资料/全局研究/受限差值路径的局部分布分类.md	110	I277	1245	4	21		G382 G385	
+G385	R	商位读出、模信息与起点恢复	从两位交换到终点逐位的条件熵	研究资料/全局研究/从两位交换到终点逐位的条件熵.md	138	I277	1245	5	19	G384 G398 G399	G382 G386	
+G386	R	商位读出、模信息与起点恢复	活跃位集合与层号差的二进尺度	研究资料/全局研究/活跃位集合与层号差的二进尺度.md	106	I277	1245	4	21 31	G385	G121 G382	
+G387	J	双轨道比较、系数与进位	两条轨道的端点比较与系数比	研究资料/全局研究/两条轨道的端点比较与系数比.md	151	I278	1249	5	18 96 104	G388 G508 G557	G374 G388	
+G388	I	有理逼近、投影和格点工具	共同分母的双坐标短轨道与近整数间距	研究资料/全局研究/共同分母的双坐标短轨道与近整数间距.md	127	I278	1251	5	27	G387 G543 G544 G545	G387	
+G389	T	差值分布、频率和局部能量	小奇分母余类的同像能量	研究资料/全局研究/小奇分母余类的同像能量.md	70	I280	1259	2	15	G559	G316 G317	研究资料/全局研究/check_phase_extrema.py | 研究资料/全局研究/check_phase_extrema_21.log | 研究资料/全局研究/phase_extrema.c
+G390	C	有限展开、贪心、加法与非贪心表示	有限补全的翻转次数与邻近初值	研究资料/全局研究/有限补全的翻转次数与邻近初值.md	82	I281	1263	3	16 54	G391 G425	G120 G123 G126 G232 G320	
+G391	L	共同输入、带符号控制与逐格估计	稀疏共同输入与有限带符号展开	研究资料/全局研究/稀疏共同输入与有限带符号展开.md	122	I282	1267	6	60 86	G392 G395 G398 G537	G118 G173 G216 G310 G320 G390	研究资料/全局研究/check_grid_shift.log | 研究资料/全局研究/check_grid_shift.py | 研究资料/全局研究/verify_grid_20.log | 研究资料/全局研究/verify_grid_20.py | 研究资料/全局研究/weighted_grid_check.c
+G392	C	有限展开、贪心、加法与非贪心表示	展开树的下一次分叉与全部路径	研究资料/全局研究/展开树的下一次分叉与全部路径.md	108	I283	1273	5	20 32 45	G393 G394	G191 G211 G216 G286 G318 G391	
+G393	L	共同输入、带符号控制与逐格估计	均匀输入位下的单轨道与到零概率	研究资料/全局研究/均匀输入位下的单轨道与到零概率.md	79	I284	1277	3	13 59	G561	G067 G068 G159 G184 G191 G204 G208 G210 G211 G318 G392 G394	
+G394	L	共同输入、带符号控制与逐格估计	共同输入与加权二进随机和的奇异性	研究资料/全局研究/共同输入与加权二进随机和的奇异性.md	106	I284	1279	5	19 46 59	G393 G395 G558 G561	G161 G162 G168 G169 G170 G318 G332 G392	
+G395	L	共同输入、带符号控制与逐格估计	共同输入位下的两条余数轨道	研究资料/全局研究/共同输入位下的两条余数轨道.md	192	I285	1283	7	13 27	G396 G397 G410	G158 G159 G170 G171 G175 G177 G202 G204 G211 G217 G318 G320 G383 G391 G394	研究资料/全局研究/check_pair_drive.log | 研究资料/全局研究/check_pair_drive.py | 研究资料/全局研究/pair_drive.c
+G396	T	差值分布、频率和局部能量	实际中点的典型层与同像增长下界	研究资料/全局研究/实际中点的典型层与同像增长下界.md	145	I286	1287	6	18 22 74	G397 G398 G410 G411 G560	G177 G214 G224 G312 G320 G382 G383 G395	
+G397	L	共同输入、带符号控制与逐格估计	任意初值在短区间内的逐格逼近	研究资料/全局研究/任意初值在短区间内的逐格逼近.md	100	I287	1298	6	22	G314 G400 G410 G413	G084 G157 G177 G228 G235 G321 G383 G395 G396	研究资料/全局研究/check_short_mixing.log | 研究资料/全局研究/check_short_mixing.py
+G398	T	差值分布、频率和局部能量	从一个周期到幂长历史的中点稳定性	研究资料/全局研究/从一个周期到幂长历史的中点稳定性.md	162	I288	1302	7	9 30	G399 G411 G415 G532 G537 G558	G084 G123 G127 G224 G225 G234 G235 G314 G321 G376 G377 G382 G385 G391 G396	
+G399	T	差值分布、频率和局部能量	差字的中间两位与历史核	研究资料/全局研究/差字的中间两位与历史核.md	64	I289	1306	3	20	G400 G410	G158 G321 G385 G398 G400	
+G400	T	差值分布、频率和局部能量	差值的逆推熵与单格总误差	研究资料/全局研究/差值的逆推熵与单格总误差.md	206	I289	1306	6	24 118 152	G399 G410	G158 G196 G321 G397 G399	
+G401	F	接入位置、分枝过程与条件概率	无限空段的二进整数与前缀数量	研究资料/全局研究/无限空段的二进整数与前缀数量.md	120	I290	1310	7	16 22	G402 G403 G406 G407		
+G402	S	归零时间、两端命中与分叉窗口	整层初值共同避开零、一、二的长区间	研究资料/全局研究/整层初值共同避开零一二的长区间.md	116	I291	1314	6	13 29	G405 G406 G407 G461 G510 G557	G401	研究资料/全局研究/check_endpoint_law.c | 研究资料/全局研究/check_gap_orbit.c | 研究资料/全局研究/check_gap_orbit.log | 研究资料/全局研究/check_gap_orbit.py | 研究资料/全局研究/check_shared_gap.c | 研究资料/全局研究/check_shared_gap.log | 研究资料/全局研究/check_shared_gap.py
+G403	E	反向重数、缺层与同余分布	固定端值带权和的短距离波动	研究资料/全局研究/固定端值带权和的短距离波动.md	139	I292	1320	6	22	G407 G408 G430 G440 G456 G539	G135 G260 G401 G404 G405 G407	
+G404	E	反向重数、缺层与同余分布	任意小权重的多列指数平均	研究资料/全局研究/任意小权重的多列指数平均.md	134	I292	1320	5	26	G403 G408	G002 G003 G030 G060 G065 G260 G262 G369 G370 G405 G407	
+G405	F	接入位置、分枝过程与条件概率	多终点全无历史的条件公式	研究资料/全局研究/多终点全无历史的条件公式.md	125	I292	1320	6	20 33 120	G403 G404 G457 G461 G537	G001 G002 G003 G065 G135 G251 G252 G262 G324 G364 G369 G402 G406 G407	
+G406	F	接入位置、分枝过程与条件概率	无条件长等待下界与真实层数的误差	研究资料/全局研究/无条件长等待下界与真实层数的误差.md	98	I292	1322	4	15 22 35	G405 G408 G432 G459 G500 G511 G530 G537	G017 G065 G363 G364 G366 G368 G370 G401 G402 G407	
+G407	F	接入位置、分枝过程与条件概率	不同深度区间的空段接续	研究资料/全局研究/不同深度区间的空段接续.md	181	I292	1322	7	16 22	G403 G404 G405 G406 G500 G510 G537	G262 G367 G368 G401 G402 G403	
+G408	F	接入位置、分枝过程与条件概率	指定参考字的增长阶矩	研究资料/全局研究/指定参考字的增长阶矩.md	192	I293	1326	6	35 46 121	G456 G459 G461 G462 G514 G515 G537 G558	G002 G003 G242 G244 G250 G260 G261 G262 G307 G308 G342 G343 G345 G364 G403 G404 G406 G409	
+G409	E	反向重数、缺层与同余分布	增长阶矩改进最坏历史数	研究资料/全局研究/增长阶矩改进最坏历史数.md	77	I293	1328	4	9	G408 G552 G558	G238 G242	
+G410	T	差值分布、频率和局部能量	差值的实区间与低位同余	研究资料/全局研究/差值的实区间与低位同余.md	117	I294	1332	6	20 66 89 95	G413 G414 G415 G513	G177 G395 G396 G397 G399 G400 G411	
+G411	T	差值分布、频率和局部能量	中点单格与增长指数	研究资料/全局研究/中点单格与增长指数.md	104	I294	1334	3	29	G410 G415	G177 G396 G398	
+G412	T	差值分布、频率和局部能量	差值比例的数字切换	研究资料/全局研究/差值比例的数字切换.md	120	I295	1338	6	11	G415	G313 G413	
+G413	T	差值分布、频率和局部能量	加权商字差值的均匀部分	研究资料/全局研究/加权商字差值的均匀部分.md	152	I295	1340	6	22	G412 G415	G314 G397 G410 G414	
+G414	T	差值分布、频率和局部能量	差值分布的幂次误差与远位次	研究资料/全局研究/差值分布的幂次误差与远位次.md	98	I295	1340	5	14 29	G313 G413 G415	G410	研究资料/全局研究/check_difference_law.log | 研究资料/全局研究/check_difference_law.py
+G415	T	差值分布、频率和局部能量	同像数与局部能量的双向关系	研究资料/全局研究/同像数与局部能量的双向关系.md	112	I296	1344	4	20 24 32	G559 G560	G177 G313 G335 G376 G398 G410 G411 G412 G413 G414	
+G416	I	有理逼近、投影和格点工具	前缀代价与方向计数	研究资料/全局研究/前缀代价与方向计数.md	102	I297	1349	4		G427 G428 G429	G107 G109 G143 G144 G417	
+G417	G	经验熵、代价与预测	半熵附近必有低代价长段	研究资料/全局研究/半熵附近必有低代价长段.md	108	I297	1349	4	15 83	G416 G425 G463 G543	G144 G256	
+G418	E	反向重数、缺层与同余分布	普通重数在任意正幂尺度的带权变换	研究资料/全局研究/普通重数在任意正幂尺度的带权变换.md	141	I298	1355	4	29	G419 G440 G441 G514	G014 G015 G419 G420	
+G419	F	接入位置、分枝过程与条件概率	较早来源平方律的首项	研究资料/全局研究/较早来源平方律的首项.md	92	I298	1355	4	13	G418 G432 G441 G502 G511 G537	G261 G418 G420	
+G420	F	接入位置、分枝过程与条件概率	失去较早来源的终点数与组大小	研究资料/全局研究/失去较早来源的终点数与组大小.md	134	I298	1357	6	21 25	G418 G419 G504 G506 G511 G512	G237 G260 G261	研究资料/全局研究/check_source_masses.log | 研究资料/全局研究/check_source_masses.py
+G421	F	接入位置、分枝过程与条件概率	同一归零层对许多初值的同时接入	研究资料/全局研究/同一归零层对许多初值的同时接入.md	95	I299	1361	4	18	G440 G441 G459 G462 G500 G531	G250 G251 G252 G253 G422 G423	
+G422	F	接入位置、分枝过程与条件概率	接入层在任意分离区间的空段概率	研究资料/全局研究/接入层在任意分离区间的空段概率.md	49	I299	1363	3	13	G421 G432	G016 G423	
+G423	F	接入位置、分枝过程与条件概率	接入层的总数与最大间隔	研究资料/全局研究/接入层的总数与最大间隔.md	101	I299	1363	5	15 21	G421 G422	G252 G348	
+G424	T	差值分布、频率和局部能量	局部质量不同的多重切片	研究资料/全局研究/局部质量不同的多重切片.md	78	I300	1367	4		G427		
+G425	G	经验熵、代价与预测	严格越过半熵与六分之一	研究资料/全局研究/严格越过半熵与六分之一.md	97	I301	1371	5	22 30	G426 G429 G543	G013 G098 G109 G144 G257 G294 G299 G304 G324 G362 G373 G374 G380 G390 G417	
+G426	H	商字拓扑熵、多窗口和靠边限制	二次幂附近越过六分之一	研究资料/全局研究/二次幂附近越过六分之一.md	129	I301	1371 1481	7	9	G482 G486	G362 G374 G425	研究资料/全局研究/check_quaternary.log | 研究资料/全局研究/check_quaternary.py | 研究资料/全局研究/scan_four.c
+G427	I	有理逼近、投影和格点工具	分块商字生成格子的维数	研究资料/全局研究/分块商字生成格子的维数.md	102	I301	1373	5			G009 G012 G097 G107 G109 G144 G256 G416 G424 G428 G429	
+G428	I	有理逼近、投影和格点工具	受限方向的格点与二次曲线	研究资料/全局研究/受限方向的格点与二次曲线.md	74	I301	1373	4		G427	G109 G259 G416 G429	
+G429	I	有理逼近、投影和格点工具	商字和有理方向的共同计数	研究资料/全局研究/商字和有理方向的共同计数.md	98	I301	1373	4		G427 G428	G416 G425	
+G430	E	反向重数、缺层与同余分布	许多固定端值的逐层增量	研究资料/全局研究/许多固定端值的逐层增量.md	120	I302	1377	5	24	G440 G441 G456 G457 G461 G462 G514	G002 G003 G403 G431 G432	
+G431	E	反向重数、缺层与同余分布	跨越多个尺度的带权重数	研究资料/全局研究/跨越多个尺度的带权重数.md	123	I302	1377	5		G430	G432	
+G432	F	接入位置、分枝过程与条件概率	固定小初值在典型余类中的长等待	研究资料/全局研究/固定小初值在典型余类中的长等待.md	141	I302	1377	5	16 24	G430 G431 G458 G500 G510 G537	G030 G369 G406 G419 G422	
+G433	E	反向重数、缺层与同余分布	两条短等差数列的共同平移	研究资料/全局研究/两条短等差数列的共同平移.md	90	I303	1381	4	20	G521 G522 G526	G113 G275 G277 G290 G434	
+G434	S	归零时间、两端命中与分叉窗口	五倍对数以内的短回返	研究资料/全局研究/五倍对数以内的短回返.md	129	I303	1381	5	18	G433 G520 G522 G523 G524 G558	G112 G274 G281 G289 G290 G296 G435	
+G435	S	归零时间、两端命中与分叉窗口	五倍间隔下的单轨道回返次数	研究资料/全局研究/五倍间隔下的回返次数.md	65	I303	1383	3	21	G434 G443 G444 G449 G451 G457	G073 G278 G286 G289	
+G436	R	商位读出、模信息与起点恢复	任意错位的余数字与逐层分布	研究资料/全局研究/任意错位的余数字与逐层分布.md	114	I304	1387	5		G526	G437	
+G437	R	商位读出、模信息与起点恢复	余数本身的长字及例外商字	研究资料/全局研究/余数本身的长字及例外商字.md	57	I304	1387	2		G436 G541		
+G438	R	商位读出、模信息与起点恢复	层号数字有偏时的周期与余数	研究资料/全局研究/层号数字有偏时的周期与余数.md	101	I305	1391	5	27	G525	G439	
+G439	R	商位读出、模信息与起点恢复	两种移位与正熵层号的刚性	研究资料/全局研究/两种移位与正熵层号的刚性.md	123	I305	1391	6	28 33 54	G438	G337	
+G440	E	反向重数、缺层与同余分布	反向重数的局部高次矩	研究资料/全局研究/反向重数的局部高次矩.md	133	I306	1395	5	16 44	G513 G514	G015 G403 G418 G421 G430 G441	
+G441	F	接入位置、分枝过程与条件概率	最早来源的平方阶上界	研究资料/全局研究/最早来源的平方阶上界.md	87	I306	1395	4	13 85	G440 G502 G511	G261 G418 G419 G421 G430	
+G442	F	接入位置、分枝过程与条件概率	候选层空段与短区间平均	研究资料/全局研究/候选层空段与短区间平均.md	50	I306	1397	3	13	G443 G457 G510 G530		研究资料/全局研究/check_endpoint_law.c | 研究资料/全局研究/check_void_gaps.log | 研究资料/全局研究/check_void_gaps.py | 研究资料/全局研究/check_window_law.c
+G443	A	归零等价、永久起点与镜像回返	公共后缀的显式等分布范围	研究资料/全局研究/公共后缀的显式等分布范围.md	105	I307	1401	4	17	G444 G445 G454 G527	G209 G435 G442 G444 G445 G446	
+G444	S	归零时间、两端命中与分叉窗口	更长历史排除的终层	研究资料/全局研究/更长历史排除的终层.md	92	I307	1401	4	15 33	G443 G449 G454 G459 G527	G056 G073 G074 G209 G435 G443 G445	
+G445	S	归零时间、两端命中与分叉窗口	回返上界的严格改进	研究资料/全局研究/回返上界的严格改进.md	91	I307	1401	5	11	G443 G444 G451 G457 G520	G443	研究资料/全局研究/check_longer_filter.log | 研究资料/全局研究/check_longer_filter.py
+G446	A	归零等价、永久起点与镜像回返	严格下降保留的正值长度	研究资料/全局研究/严格下降保留的正值长度.md	50	I307	1403	3		G443 G452 G454		研究资料/全局研究/check_longer_filter.py
+G447	O	阶段记录、文献与证据边界	12 月 23 日暂停记录	研究资料/全局研究/暂停记录_20261223_短等差数列.md	33	I307	1405	3		G448 G449 G450 G451 G452 G454 G455 G457 G459		研究资料/全局研究/check_endpoint_law.log | 研究资料/全局研究/check_grouped_law.log | 研究资料/全局研究/check_rational_history.log | 研究资料/全局研究/check_window_law.log
+G448	E	反向重数、缺层与同余分布	层号高位受限时的不同位移	研究资料/全局研究/层号高位受限时的不同位移.md	103	I308	1409	3	13 55	G460 G513 G515 G537	G447 G449	
+G449	E	反向重数、缺层与同余分布	短等差数列上的反向模像	研究资料/全局研究/短等差数列上的反向模像.md	109	I308	1409	3	13 31	G448 G453 G510 G511 G512 G514 G515 G536	G073 G435 G444 G447	
+G450	M	有理直线、快速归零与周期	有理直线的历史与周期相位	研究资料/全局研究/有理直线的历史与周期相位.md	124	I309	1413	5	18 34 70 87	G456 G457 G459 G463 G499 G510 G533 G543	G447	
+G451	S	归零时间、两端命中与分叉窗口	候选层间隔与单条轨道的回返上界	研究资料/全局研究/候选层间隔与单条轨道的回返上界.md	58	I309	1415	3	9 14	G457 G461 G520 G533	G073 G435 G445 G447	
+G452	A	归零等价、永久起点与镜像回返	奇数单位起点的公共后缀与严格下降	研究资料/全局研究/奇数单位起点的公共后缀与严格下降.md	64	I310	1419	6	9 13	G453 G454 G511 G528	G446 G447	
+G453	E	反向重数、缺层与同余分布	任意位移下历史加权的模像	研究资料/全局研究/任意位移下历史加权的模像.md	60	I310	1419	3	9 37	G509 G510 G512	G449 G452 G454	
+G454	A	归零等价、永久起点与镜像回返	有较早来源的公共归零后缀	研究资料/全局研究/有较早来源的公共归零后缀.md	62	I310	1419	3	13	G453 G527 G528	G055 G209 G443 G444 G446 G447 G452	
+G455	D	首次合流、历史对与同像等值组	任意指定初值的首次合流分布	研究资料/全局研究/任意指定初值的首次合流分布.md	65	I311	1425	4	17	G456 G458 G499	G134 G244 G342 G343 G345 G447	
+G456	F	接入位置、分枝过程与条件概率	改变参考商字后的终层分布	研究资料/全局研究/改变参考商字后的终层分布.md	66	I311	1425	3	14	G457 G459 G461 G462 G499 G501 G509	G001 G002 G003 G134 G244 G300 G316 G342 G343 G345 G346 G347 G403 G408 G430 G450 G455	
+G457	F	接入位置、分枝过程与条件概率	相邻终层的泊松极限	研究资料/全局研究/相邻终层的泊松极限.md	149	I311	1427	7	14 31	G459 G461 G462 G510 G530	G065 G073 G341 G342 G343 G345 G346 G348 G369 G370 G405 G430 G435 G442 G445 G447 G450 G451 G456 G458	研究资料/全局研究/check_window_law.c | 研究资料/全局研究/check_window_law.log | 研究资料/全局研究/check_window_law.py
+G458	F	接入位置、分枝过程与条件概率	小余数接入较早轨道的精确分布	研究资料/全局研究/小余数接入较早轨道的精确分布.md	62	I311	1429	4	18 25 32	G457 G500 G504 G509	G432 G455	研究资料/全局研究/check_window_law.c | 研究资料/全局研究/check_window_law.log | 研究资料/全局研究/check_window_law.py
+G459	S	归零时间、两端命中与分叉窗口	真实归零层与返回一层的首项常数	研究资料/全局研究/真实归零层与返回一层的首项常数.md	105	I312	1433	6	9 13	G461 G462 G501 G509 G510 G512 G530	G017 G135 G246 G252 G406 G408 G421 G444 G447 G450 G456 G457	研究资料/全局研究/check_endpoint_law.c | 研究资料/全局研究/check_endpoint_law.log | 研究资料/全局研究/check_endpoint_law.py
+G460	E	反向重数、缺层与同余分布	历史字截短后的两种频率估计	研究资料/全局研究/历史字截短后的两种频率估计.md	61	I312	1433	2	13 40	G532 G533 G537	G342 G448 G461	
+G461	E	反向重数、缺层与同余分布	固定端值重数的近时条件方差	研究资料/全局研究/固定端值重数的近时条件方差.md	139	I312	1433	5	15	G460 G501 G513 G514 G531 G533	G002 G003 G342 G343 G346 G402 G405 G408 G430 G451 G456 G457 G459 G462	
+G462	E	反向重数、缺层与同余分布	固定端值重数的大增量	研究资料/全局研究/固定端值重数的大增量.md	81	I312	1433	4	5	G461 G509 G510 G515 G537	G346 G408 G421 G430 G456 G457 G459	
+G463	M	有理直线、快速归零与周期	有理斜率的偏差倍增与受限商字	研究资料/全局研究/有理斜率的偏差倍增与受限商字.md	93	I313	1437	6	14 33	G467 G543 G547	G257 G335 G417 G450 G464	
+G464	G	经验熵、代价与预测	受限轨道的预测与对数长度记忆	研究资料/全局研究/受限轨道的预测与对数长度记忆.md	81	I313	1439	4	28 43	G463 G541 G542		
+G465	J	双轨道比较、系数与进位	两条轨道的任意系数排除与临界情形	研究资料/全局研究/两条轨道的任意系数排除与临界情形.md	131	I314	1443	5	16	G077 G508	G466	
+G466	J	双轨道比较、系数与进位	二元关系的黄金分割上界与等号	研究资料/全局研究/二元关系的黄金分割上界与等号.md	91	I314	1445	5	9	G077 G465 G508	G082 G243	
+G467	G	经验熵、代价与预测	受限商字的相邻重复和远距离匹配	研究资料/全局研究/低于三分之二熵的相邻重复.md	70	I315	1449	5	13	G468 G494 G543 G547 G556	G463	
+G468	G	经验熵、代价与预测	单条轨道上接近一倍对数的相邻重复	研究资料/全局研究/单条轨道上接近一倍对数的相邻重复.md	98	I315	1451	6	9	G495 G546 G547	G467 G469	
+G469	G	经验熵、代价与预测	按素数阶合并重复段的计数	研究资料/全局研究/按素数阶合并重复段的计数.md	55	I315	1453	3	9	G468 G470		
+G470	I	有理逼近、投影和格点工具	无孤立位的奇分母近整数计数	研究资料/全局研究/无孤立位的奇分母近整数计数.md	85	I315	1453	5	9	G494 G546	G469	
+G471	H	商字拓扑熵、多窗口和靠边限制	二次幂附近二十一段的整数核验	研究资料/全局研究/二次幂附近二十一段的整数核验.md	75	I316	1457	3		G472 G473		研究资料/全局研究/check_deep.c | 研究资料/全局研究/check_deep.log | 研究资料/全局研究/check_deep.py | 研究资料/全局研究/check_third.log | 研究资料/全局研究/check_third.py | 研究资料/全局研究/route.py
+G472	S	归零时间、两端命中与分叉窗口	三段以后的早期归零指数	研究资料/全局研究/三段以后的早期归零指数.md	132	I316	1459	6	9 53	G473	G351 G471	
+G473	M	有理直线、快速归零与周期	有理比例层的首次归零判据	研究资料/全局研究/有理比例层的首次归零判据.md	101	I316	1461	5	29 34 87	G474 G476 G558	G350 G354 G471 G472 G477	研究资料/全局研究/check_early_rational.log | 研究资料/全局研究/check_early_rational.py
+G474	E	反向重数、缺层与同余分布	切换素因子与全部不整除起点	研究资料/全局研究/切换素因子与全部不整除起点.md	42	I317	1465	2	7	G475 G476	G473 G477	研究资料/全局研究/check_reference_switch.log | 研究资料/全局研究/check_reference_switch.py
+G475	M	有理直线、快速归零与周期	有理参照的分母增长、等距点和商字分布	研究资料/全局研究/有理参照的分母与商字分布.md	149	I317	1467	6	19 75 115 131	G476	G474 G477 G479	
+G476	S	归零时间、两端命中与分叉窗口	有理比例层的长无回返区间	研究资料/全局研究/有理比例层的长无回返区间.md	106	I317	1469	6	48		G473 G474 G475 G479	研究资料/全局研究/check_reference.log | 研究资料/全局研究/check_reference.py
+G477	H	商字拓扑熵、多窗口和靠边限制	边界小余数强迫全部短商字	研究资料/全局研究/边界小余数强迫全部短商字.md	105	I318	1473	5	9 17	G473 G474 G475 G479 G480	G045 G047 G087 G107 G270 G284 G299 G354	研究资料/全局研究/check_leading_intervals.log | 研究资料/全局研究/check_leading_intervals.py
+G478	H	商字拓扑熵、多窗口和靠边限制	多段受限商字的统一计数	研究资料/全局研究/多段受限商字的统一计数.md	83	I318	1475	4	16	G484 G485 G486	G039 G046 G047 G061 G069 G087 G105 G107 G180 G284 G297 G299 G303 G315 G340	
+G479	H	商字拓扑熵、多窗口和靠边限制	缺少任意短字时的周期限制	研究资料/全局研究/缺少任意短字时的周期限制.md	74	I318	1477	5	9	G475 G476 G480	G045 G047 G087 G107 G284 G299 G303 G477	
+G480	H	商字拓扑熵、多窗口和靠边限制	二次幂附近无孤立商字的周期长度限制	研究资料/全局研究/无孤立商位的周期长度限制.md	88	I318	1479	5	14	G077 G487	G069 G303 G477 G479	研究资料/全局研究/check_noiso_period.log | 研究资料/全局研究/check_noiso_period.py
+G481	H	商字拓扑熵、多窗口和靠边限制	无孤立商位的强制长段	研究资料/全局研究/无孤立商位的强制长段.md	21	I318	1483	0		G077 G486 G487		研究资料/全局研究/PowerWindow.lean | 研究资料/全局研究/Seam.lean | 研究资料/全局研究/Seam_audit.log
+G482	I	有理逼近、投影和格点工具	阶乘逼近的双侧奇数谱	研究资料/全局研究/阶乘逼近的双侧奇数谱.md	143	I319	1487	7	29 31 72 107	G507 G549	G192 G193 G426	研究资料/全局研究/canonical.log | 研究资料/全局研究/canonical_continuation.tsv | 研究资料/全局研究/check_spectrum.log | 研究资料/全局研究/check_spectrum.py
+G483	R	商位读出、模信息与起点恢复	同一轨道多个时刻的联合字频	研究资料/全局研究/同一轨道多个时刻的联合字频.md	91	I320	1491	3	11	G526 G541		
+G484	H	商字拓扑熵、多窗口和靠边限制	带权数字的多元方程组	研究资料/全局研究/带权数字的多元方程组.md	67	I321	1495	5	9	G558	G112 G145 G147 G154 G158 G164 G180 G187 G189 G200 G247 G249 G340 G478 G485	
+G485	H	商字拓扑熵、多窗口和靠边限制	多段商字的多项式取值	研究资料/全局研究/多段商字的多项式取值.md	84	I321	1495	6	14	G484	G340 G478	
+G486	H	商字拓扑熵、多窗口和靠边限制	二次幂层两侧的受限商字	研究资料/全局研究/二次幂层两侧的受限商字.md	70	I322	1499	4	19	G487 G558	G304 G361 G371 G426 G478 G481	
+G487	R	商位读出、模信息与起点恢复	二次幂层的读字、共同正权重和两条轨道的组合	研究资料/全局研究/二次幂层的读字与共同权重.md	80	I323	1503	4	18 31 39	G508	G021 G147 G167 G178 G217 G371 G378 G480 G481 G486	研究资料/全局研究/PowerWindow.lean | 研究资料/全局研究/PowerWindow_audit.log
+G488	D	首次合流、历史对与同像等值组	首次合流的可行层与正密度	研究资料/全局研究/首次合流的可行层与正密度.md	95	I323	1505	4	18	G490 G513 G514 G537	G042 G489	
+G489	D	首次合流、历史对与同像等值组	首次合流禁区与精确带权相等	研究资料/全局研究/首次合流禁区与精确带权相等.md	82	I323	1505	3		G488 G560	G006 G042	研究资料/全局研究/signed_defect.py | 研究资料/全局研究/signed_defect26.log | 研究资料/全局研究/signed_first.c | 研究资料/全局研究/signed_first.log | 研究资料/全局研究/signed_first.py
+G490	D	首次合流、历史对与同像等值组	超过一倍对数后，真实初值分组的二至四次矩	研究资料/全局研究/一倍对数以后的真实合流矩.md	119	I323	1507	3	103	G491 G506 G515 G527 G536 G537	G254 G488	
+G491	E	反向重数、缺层与同余分布	层号和终点同时限制在短区间的重数矩	研究资料/全局研究/层号与终点短区间的重数矩.md	131	I323	1507	6		G492 G513 G537	G490	
+G492	E	反向重数、缺层与同余分布	频率平移后的重叠	研究资料/全局研究/频率平移后的重叠.md	70	I323	1507	3	15	G532 G533	G491	
+G493	E	反向重数、缺层与同余分布	小分母权重与逐层最小重数	研究资料/全局研究/小分母权重与逐层最小重数.md	40	I323	1509	2		G540	G033 G064 G068 G110 G197 G210	研究资料/全局研究/basin_entropy_17.log | 研究资料/全局研究/check_forced_min.log | 研究资料/全局研究/check_forced_min.py | 研究资料/全局研究/small_denominator_mean.log | 研究资料/全局研究/small_denominator_mean.py
+G494	G	经验熵、代价与预测	不同层之间的长商字匹配	研究资料/全局研究/不同层之间的长商字匹配.md	74	I323	1511	4	14	G495 G543 G546 G547	G467 G470	
+G495	G	经验熵、代价与预测	相邻重复商字的起始层计数	研究资料/全局研究/相邻重复商字的起始层计数.md	88	I323	1513	5	9 26	G543 G547	G468 G494	
+G496	F	接入位置、分枝过程与条件概率	任意指定整数初值的较早来源	研究资料/全局研究/任意指定初值的较早来源.md	51	I323	1515	3	9	G498 G499 G500	G497	
+G497	F	接入位置、分枝过程与条件概率	固定较大初值的合流重数和等待时间	研究资料/全局研究/固定较大初值的合流重数.md	61	I323	1515	4	9 15	G496 G502 G512 G518		
+G498	F	接入位置、分枝过程与条件概率	固定比例附近的初值能否接入较早来源	研究资料/全局研究/有理比例与一般比例的较早来源.md	77	I323	1517	5		G499 G500	G496	
+G499	D	首次合流、历史对与同像等值组	允许指定前段商字的合流计数	研究资料/全局研究/允许指定商字的合流计数.md	66	I323	1517	3	50	G500 G501 G531	G450 G455 G456 G496 G498	
+G500	F	接入位置、分枝过程与条件概率	固定小初值在首次减模前的合流	研究资料/全局研究/固定小初值在首次减模前的合流.md	105	I323	1519	5	13	G501 G502 G518	G001 G003 G250 G251 G252 G347 G368 G371 G406 G407 G421 G432 G458 G496 G498 G499	
+G501	E	反向重数、缺层与同余分布	固定端值重数的增量与提前给定的低位	研究资料/全局研究/固定端值增量的提前条件平均.md	74	I323	1519	3	68	G510 G531 G537	G316 G346 G347 G456 G459 G461 G499 G500	
+G502	F	接入位置、分枝过程与条件概率	较早来源的平均等待时间	研究资料/全局研究/较早来源的平均等待时间.md	78	I323	1521	4	16 20	G504 G511 G515	G419 G441 G497 G500	
+G503	D	首次合流、历史对与同像等值组	指定轨道合流比例的逐层变化	研究资料/全局研究/指定轨道合流比例的逐层变化.md	75	I323	1523	3	15	G504 G505	G014	研究资料/全局研究/check_variation.log | 研究资料/全局研究/check_variation.py
+G504	D	首次合流、历史对与同像等值组	不同起始层的合流时间和终点分布距离	研究资料/全局研究/不同起始层的合流时间.md	72	I323	1525	4	14 28	G505 G511 G518	G307 G309 G420 G458 G502 G503	
+G505	E	反向重数、缺层与同余分布	同一终层上多种历史长度的联合变换	研究资料/全局研究/多种历史长度的联合变换.md	98	I323	1525	4	23 29	G506 G511 G512 G515 G536	G308 G503 G504	
+G506	E	反向重数、缺层与同余分布	层号全部给定后，反向重数增量的条件方差	研究资料/全局研究/给定层号的增量方差.md	52	I323	1525	2	7	G513 G514 G558	G266 G308 G420 G490 G505	
+G507	A	归零等价、永久起点与镜像回返	阶乘参数、合流和互补轨道	研究资料/全局研究/阶乘参数与互补轨道.md	112	I323	1529	3	26 78 106	G557	G077 G482 G508	
+G508	J	双轨道比较、系数与进位	多条正代表轨道的阶乘参数关系	研究资料/全局研究/多条轨道的阶乘关系.md	74	I323	1529	3	22 43	G507	G077 G373 G387 G465 G466 G487	
+G509	E	反向重数、缺层与同余分布	归零和返回一的候选层数常数上界	研究资料/全局研究/固定端值的常数上界.md	73	I323	1533	2	7 11 48	G510 G511 G512 G530 G531 G534 G535	G135 G341 G346 G453 G456 G458 G459 G462	
+G510	E	反向重数、缺层与同余分布	不同终层的固定端值重数相关	研究资料/全局研究/相邻终层的重数相关.md	98	I323	1533	4	19 23	G531 G532 G533	G001 G030 G065 G245 G246 G250 G252 G316 G364 G368 G369 G402 G407 G432 G442 G449 G450 G453 G457 G459 G462 G501 G509	
+G511	E	反向重数、缺层与同余分布	平均模像比例的首项常数	研究资料/全局研究/模像比例的首项常数.md	106	I323	1535	3	10 20 103	G512 G516 G518 G534 G535 G539	G266 G279 G301 G307 G308 G309 G311 G406 G419 G420 G441 G449 G452 G502 G504 G505 G509 G512 G516 G518	
+G512	E	反向重数、缺层与同余分布	从一条历史观察同像重数的极限分布	研究资料/全局研究/同像重数的极限分布.md	114	I323	1535	4	13 22 32	G511 G514 G515 G536	G279 G305 G307 G308 G420 G449 G453 G459 G497 G505 G509 G511	
+G513	E	反向重数、缺层与同余分布	反向重数最高位的高阶均匀性	研究资料/全局研究/重数最高位的高阶均匀性.md	112	I323	1537	5	12 98	G517 G522 G537 G558	G015 G265 G305 G306 G308 G410 G440 G448 G461 G488 G491 G506 G514 G515 G517	
+G514	E	反向重数、缺层与同余分布	反向重数增量的条件方差	研究资料/全局研究/重数增量的条件方差.md	77	I323	1537	3	12 35 50	G513 G536 G537	G015 G305 G306 G308 G408 G418 G430 G440 G449 G461 G488 G506 G512 G515	
+G515	E	反向重数、缺层与同余分布	反向重数增量的四次矩	研究资料/全局研究/重数增量的四次矩.md	71	I323	1537	5	5	G513 G514 G537	G015 G265 G305 G306 G307 G308 G408 G448 G449 G462 G490 G502 G505 G512	
+G516	E	反向重数、缺层与同余分布	对短乘积作稀疏加权	研究资料/全局研究/短乘积的稀疏加权.md	110	I323	1537	3	17 31	G511 G535	G511	
+G517	E	反向重数、缺层与同余分布	三条历史在同一终点合流的计数	研究资料/全局研究/三条历史的同像计数.md	104	I323	1537	5	9 28	G513 G536 G537	G513	
+G518	D	首次合流、历史对与同像等值组	经过对数步以后还能区分多少初值信息	研究资料/全局研究/初值分组与合流.md	87	I323	1541	4	20	G511 G519 G534	G308 G311 G497 G500 G504 G511 G519	
+G519	R	商位读出、模信息与起点恢复	合流后初值信息的二次矩	研究资料/全局研究/合流后初值信息的二次矩.md	100	I323	1541	3	17	G518 G558	G308 G311 G518	
+G520	S	归零时间、两端命中与分叉窗口	四倍对数以内的短回返	研究资料/全局研究/四倍对数以内的回返.md	91	I323	1543	5	13 17	G521 G522 G523 G524	G366 G434 G445 G451	
+G521	R	商位读出、模信息与起点恢复	在短等差数列上分段消去二进数字	研究资料/全局研究/分段平移与商字修正.md	93	I323	1543	5	17	G522 G526	G275 G366 G433 G520 G522	
+G522	E	反向重数、缺层与同余分布	二进权重的高阶差分	研究资料/全局研究/二进权重的高阶差分.md	55	I323	1543	3	24	G521	G112 G113 G275 G366 G433 G434 G513 G520 G521	
+G523	S	归零时间、两端命中与分叉窗口	相近起点的短命中可越过三倍对数	研究资料/全局研究/三倍对数以后的短命中.md	143	I323	1545	5	14 135	G524	G112 G434 G520 G524	
+G524	R	商位读出、模信息与起点恢复	商字修正项的傅里叶代价与二次和	研究资料/全局研究/商字修正项的傅里叶代价.md	83	I323	1545	3	14	G523	G112 G434 G520 G523	
+G525	G	经验熵、代价与预测	单轨道的二进字频与有理方向	研究资料/全局研究/单轨道的二进字频与有理方向.md	83	I323	1547	5	21 30	G526	G438 G526	
+G526	R	商位读出、模信息与起点恢复	层号与余数的联合二进字频	研究资料/全局研究/层号与余数的联合字频.md	126	I323	1547	5	21	G525 G541	G366 G433 G436 G483 G521 G525	
+G527	E	反向重数、缺层与同余分布	长于一倍对数的真实历史	研究资料/全局研究/长于一倍对数的历史.md	46	I323	1549	3	41	G528 G529 G531 G534	G185 G209 G246 G443 G444 G454 G490 G528	
+G528	E	反向重数、缺层与同余分布	固定端值的重数在不完整区间上的平均	研究资料/全局研究/端值重数的区间平均.md	111	I323	1549	5	9 71	G527 G531 G532 G533 G537	G132 G245 G452 G454 G527	
+G529	S	归零时间、两端命中与分叉窗口	一段小余数能覆盖多少层	研究资料/全局研究/小余数集合的可达层比例.md	69	I323	1551	3	7 12 24	G530 G531 G533 G534	G527	
+G530	S	归零时间、两端命中与分叉窗口	短历史的真实归零层和单位层	研究资料/全局研究/短历史的真实归零层.md	45	I323	1553	2	12	G531 G534	G016 G017 G246 G348 G406 G442 G457 G459 G509 G529	
+G531	E	反向重数、缺层与同余分布	固定端值的同层重数	研究资料/全局研究/固定端值的同层重数.md	128	I323	1555	6	14 124	G533 G534 G537	G017 G246 G421 G461 G499 G501 G509 G510 G527 G528 G529 G530 G533	
+G532	E	反向重数、缺层与同余分布	混合乘数与频率的典型质量	研究资料/全局研究/混合乘数与频率的典型质量.md	99	I323	1555	3	13 68	G533 G558	G017 G225 G245 G398 G460 G492 G510 G528 G533	
+G533	E	反向重数、缺层与同余分布	奇数倍频率的重叠	研究资料/全局研究/奇数倍频率的重叠.md	91	I323	1555	4	14	G531 G532	G017 G245 G260 G342 G343 G450 G451 G460 G461 G492 G510 G528 G529 G531 G532	
+G534	E	反向重数、缺层与同余分布	平均模像和固定端值的终层上界	研究资料/全局研究/平均模像与固定端值的倒数阶.md	77	I323	1557	4	7 11 42	G535 G536 G537 G538 G558	G509 G511 G518 G527 G529 G530 G531 G535	
+G535	E	反向重数、缺层与同余分布	短乘积与同像均值的下尾	研究资料/全局研究/短乘积与同像均值的下尾.md	116	I323	1559	4	9 13	G534 G537 G538	G509 G511 G516 G534	
+G536	E	反向重数、缺层与同余分布	多数终层的反向模像接近倒数阶	研究资料/全局研究/多数终层的反向模像.md	124	I323	1561	6	12 16	G537 G539 G558	G279 G305 G308 G449 G490 G505 G512 G514 G517 G534 G537 G538	
+G537	E	反向重数、缺层与同余分布	二进进位与同像计数的分离	研究资料/全局研究/进位与同像计数的分离.md	143	I323	1561	5	57 130 136	G536 G558	G003 G015 G017 G020 G224 G262 G263 G265 G267 G280 G301 G310 G316 G320 G342 G346 G364 G391 G398 G405 G406 G407 G408 G419 G432 G448 G460 G462 G488 G490 G491 G501 G513 G514 G515 G517 G528 G531 G534 G535 G536 G538	
+G538	E	反向重数、缺层与同余分布	固定端值的终层筛选	研究资料/全局研究/固定端值的终层筛选.md	85	I323	1563	3	17	G536 G537 G539	G534 G535	
+G539	E	反向重数、缺层与同余分布	首次失衡的分布与反向模像稀疏性	研究资料/全局研究/首次失衡与反向模像.md	165	I323	1565	6	12 46 123	G540	G310 G403 G511 G536 G538	研究资料/全局研究/BalancedSupport.lean | 研究资料/全局研究/BalancedSupport_audit.log | 研究资料/全局研究/check_binary_spread.log | 研究资料/全局研究/check_binary_spread.py
+G540	D	首次合流、历史对与同像等值组	永久轨道的同层合流数与商字分布	研究资料/全局研究/永久轨道的同层合流数与商字分布.md	92	I323	1567	4	42 49	G558	G033 G038 G039 G060 G110 G197 G210 G264 G347 G493 G539	研究资料/全局研究/basin_entropy.c | 研究资料/全局研究/basin_entropy.py | 研究资料/全局研究/basin_entropy_17.log | 研究资料/全局研究/basin_min.c | 研究资料/全局研究/basin_min.log | 研究资料/全局研究/basin_min.py
+G541	G	经验熵、代价与预测	商字局部熵的短区间与增长状态数	研究资料/全局研究/局部熵的短区间与状态数.md	105	I323	1569	5	13	G542 G543 G547	G335 G437 G464 G483 G526 G542	
+G542	R	商位读出、模信息与起点恢复	单个二进位的信息下界	研究资料/全局研究/单个二进位的信息下界.md	112	I323	1569 1589	6	22 28	G541 G558	G334 G464 G541	
+G543	I	有理逼近、投影和格点工具	任意奇分母的短轨道与近整数间距	研究资料/全局研究/奇分母的短轨道.md	151	I323	1571	7	11 102	G079 G544 G545 G546 G547	G005 G007 G034 G079 G092 G098 G106 G109 G129 G271 G285 G298 G388 G417 G425 G450 G463 G467 G494 G495 G541 G547	研究资料/全局研究/check_composite.log | 研究资料/全局研究/check_composite.py
+G544	I	有理逼近、投影和格点工具	在各大因子上有长周期时的二维指数和	研究资料/全局研究/大阶因子的二维指数和.md	93	I323	1571	4	17	G079 G548	G078 G388 G543	
+G545	I	有理逼近、投影和格点工具	加权图像附近的有界次多项式轨道	研究资料/全局研究/加权图像中的多项式轨道.md	65	I323	1571	4			G388 G543	
+G546	I	有理逼近、投影和格点工具	固定奇分母的近整数计数	研究资料/全局研究/固定奇分母的幂次节省.md	180	I323	1573	8	14 19	G556	G468 G470 G494 G543 G547 G548	
+G547	G	经验熵、代价与预测	任意位移的匹配长度与相邻重复词	研究资料/全局研究/重复词长度的次线性界.md	83	I323	1573	3	16 23 50	G543 G546	G463 G467 G468 G494 G495 G541 G543 G548	
+G548	I	有理逼近、投影和格点工具	素数分母上的短轨道与任意正幂界	研究资料/全局研究/素数分母的短轨道.md	104	I323	1573	5	5	G546 G547	G544	
+G549	A	归零等价、永久起点与镜像回返	折叠来源、真实归零和奇偶配对	研究资料/全局研究/折叠来源与奇偶配对.md	84	I323	1575	4	17	G550 G552	G110 G237 G241 G287 G295 G482 G550 G551	研究资料/全局研究/canonical.log | 研究资料/全局研究/fold_late.log | 研究资料/全局研究/fold_sync.c | 研究资料/全局研究/fold_sync.log | 研究资料/全局研究/fold_sync.py | 研究资料/全局研究/origin_mask.log | 研究资料/全局研究/origin_mask.py | 研究资料/全局研究/verify_route.log
+G550	A	归零等价、永久起点与镜像回返	无法配对的无限二进词有多大	研究资料/全局研究/无法配对的无限词.md	78	I323	1577	4		G549 G558	G237 G549 G551	研究资料/全局研究/OddDifference.lean | 研究资料/全局研究/OddDifference_audit.log | 研究资料/全局研究/check_odds.log | 研究资料/全局研究/check_odds.py
+G551	A	归零等价、永久起点与镜像回返	全词配对首次成立时的必要条件	研究资料/全局研究/全词配对的有限排除.md	27	I323	1577	2		G549 G550		研究资料/全局研究/block_cut.log | 研究资料/全局研究/block_cut.py | 研究资料/全局研究/unique_cut.log | 研究资料/全局研究/unique_cut.py
+G552	A	归零等价、永久起点与镜像回返	偶数边界、合流和真正的归零	研究资料/全局研究/偶数边界与合流.md	71	I323	1579	4	15	G558	G237 G242 G272 G295 G349 G409 G549 G559	研究资料/全局研究/Boundary.lean | 研究资料/全局研究/Boundary_audit.log | 研究资料/全局研究/boundary_cover.c | 研究资料/全局研究/boundary_cover.log | 研究资料/全局研究/boundary_cover.py
+G553	P	极值商字、派生数字与等值关系	二次极值的无理性与 H1 的单侧极值条件	研究资料/全局研究/二次极值的无理性.md	205	I323	1581	8	85 190	G558	G005 G153 G193 G199 G207 G269 G271 G276 G277 G285 G554 G555	
+G554	I	有理逼近、投影和格点工具	有理斜率的近整数计数	研究资料/全局研究/有理斜率的近整数计数.md	66	I323	1583	4	11	G553 G558	G555 G556	
+G555	P	极值商字、派生数字与等值关系	二次极值的四进制熵	研究资料/全局研究/二次极值的四进制熵.md	167	I323	1583	7		G553 G554 G557 G558	G285	研究资料/全局研究/check_slopes.log | 研究资料/全局研究/check_slopes.py
+G556	I	有理逼近、投影和格点工具	细尺度直线与有理点	研究资料/全局研究/细尺度直线与有理点.md	66	I323	1585	3	34	G554	G467 G546	
+G557	A	归零等价、永久起点与镜像回返	双端展开与有向逼近	研究资料/全局研究/双端展开与有向逼近.md	124	I323	1587	6	108 111		G148 G149 G175 G176 G191 G201 G207 G215 G232 G287 G387 G402 G507 G555 G561	
+G558	R	商位读出、模信息与起点恢复	同一终点最多有多少种历史	研究资料/全局研究/逆向重数与双向信息.md	173	I323	1591	10	108		G017 G018 G019 G020 G055 G057 G058 G059 G071 G074 G078 G123 G125 G126 G127 G129 G133 G135 G137 G169 G182 G185 G195 G205 G208 G209 G225 G231 G245 G246 G265 G267 G278 G280 G281 G290 G292 G301 G310 G315 G316 G318 G326 G329 G331 G332 G335 G343 G345 G346 G355 G360 G361 G362 G376 G394 G398 G408 G409 G434 G473 G484 G486 G506 G513 G519 G532 G534 G536 G537 G540 G542 G550 G552 G553 G554 G555 G560	
+G559	E	反向重数、缺层与同余分布	前缀重数的矩与模像	研究资料/全局研究/前缀重数的矩与模像.md	110	I324	1604	5	22	G552 G560 G561	G138 G383 G389 G415 G560	研究资料/全局研究/check_energy.log | 研究资料/全局研究/check_energy.py | 研究资料/全局研究/check_windows.log | 研究资料/全局研究/check_windows.py
+G560	T	差值分布、频率和局部能量	自相关、同像数与局部能量	研究资料/全局研究/自相关与局部能量.md	116	I324	1605	5	18	G558 G559	G396 G415 G489 G559	研究资料/全局研究/check_energy.log | 研究资料/全局研究/check_energy.py | 研究资料/全局研究/energy.c
+G561	C	有限展开、贪心、加法与非贪心表示	局部概率与归零跳跃	研究资料/全局研究/局部概率与归零跳跃.md	104	I324	1607	3	16 17 66	G557	G166 G167 G169 G170 G393 G394 G559 G562 G563	
+G562	C	有限展开、贪心、加法与非贪心表示	贪心区间的均匀分布与实际轨道	研究资料/全局研究/贪心区间的均匀分布.md	74	I324	1608	5	9 56	G561	G272	
+G563	C	有限展开、贪心、加法与非贪心表示	相邻跳跃的最大间距	研究资料/全局研究/相邻跳跃的最大间距.md	67	I324	1609	3	7	G561		
+G564	A	归零等价、永久起点与镜像回返	多次镜像段的完整寿命	研究资料/全局研究/多次镜像段的完整寿命.md	71	I325	1613	4				研究资料/全局研究/canonical.log | 研究资料/全局研究/chain_full.log | 研究资料/全局研究/chain_sample.log | 研究资料/全局研究/chain_scan.c | 研究资料/全局研究/chain_scan.py | 研究资料/全局研究/check_cohort.log | 研究资料/全局研究/check_cohort.py | 研究资料/全局研究/cohort.c | 研究资料/全局研究/cohort.py | 研究资料/全局研究/cohort_27.log | 研究资料/全局研究/cohort_27_1073741824.txt | 研究资料/全局研究/cohort_27_268435456.txt | 研究资料/全局研究/cohort_27_536870912.txt | 研究资料/全局研究/cohort_27_cut.txt | 研究资料/全局研究/marked_tails.log | 研究资料/全局研究/marked_tails.py | 研究资料/全局研究/odd_27.log | 研究资料/全局研究/odd_27_cut.txt | 研究资料/全局研究/odd_check.log | 研究资料/全局研究/odd_tails.log | 研究资料/全局研究/route_verify.c

@@ -1,0 +1,14 @@
+h 1 max 2 support 1 2 mean multiplicity at a fixed word 1.5
+h 2 max 2 support 2 2 mean multiplicity at a fixed word 2.0
+h 3 max 4 support 2 4 mean multiplicity at a fixed word 2.5
+h 4 max 4 support 4 8 mean multiplicity at a fixed word 3.0
+h 5 max 8 support 6 16 mean multiplicity at a fixed word 3.5
+h 6 max 8 support 12 24 mean multiplicity at a fixed word 4.0
+h 7 max 16 support 18 48 mean multiplicity at a fixed word 4.5
+h 8 max 16 support 36 80 mean multiplicity at a fixed word 5.0
+h 9 max 16 support 72 160 mean multiplicity at a fixed word 5.5
+h 10 max 16 support 144 256 mean multiplicity at a fixed word 6.0
+exact residue tests 1398100
+entropy inequalities (rounding tolerance 1e-9) 1320
+integer predictor tests 700 segments 23460 steps
+PASS

@@ -1,0 +1,50 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Building H1PairDebt
+Building H1TailLift
+Building H1CommonTail
+Building H1Isolation
+Building H1ShiftCube
+'PairDebt.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.restart' depends on axioms: [propext, Quot.sound]
+'PairDebt.signed_pair' depends on axioms: [propext, Quot.sound]
+'PairDebt.preserve' depends on axioms: [propext, Quot.sound]
+'PairDebt.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.two_bit_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.dies' depends on axioms: [propext, Quot.sound]
+'PairDebt.code_small' depends on axioms: [propext, Quot.sound]
+'PairDebt.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.quiet' depends on axioms: [propext, Quot.sound]
+'PairDebt.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.compose' does not depend on any axioms
+'PairDebt.join_at' does not depend on any axioms
+'PairDebt.transfer' does not depend on any axioms
+'PairDebt.odd_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.offset' depends on axioms: [propext, Quot.sound]
+'PairDebt.translate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.shifted_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.inside' depends on axioms: [propext, Quot.sound]
+'PairDebt.earlier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.stays_zero' depends on axioms: [propext]
+'PairDebt.same_later' depends on axioms: [propext]
+'PairDebt.basin_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.empty_after' depends on axioms: [propext, Quot.sound]
+'PairDebt.last_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.same_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.record_isolated' depends on axioms: [propext, Quot.sound]
+'PairDebt.old_last_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.mirror_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.spare' depends on axioms: [propext, Quot.sound]
+'PairDebt.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.decode_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDebt.bit_change' depends on axioms: [propext]
+'PairDebt.gap_step' depends on axioms: [propext, Quot.sound]
+'PairDebt.last_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5 modules, 38 public theorems audited
+odd seeds 2046 actual occupied states checked 116401 early joins 390
+formal invalid words 15 with old occupancy 1 first [(2547, 2461, 956, 767, 0)]
+nonzero fibres 8289 with full gap 4491 near boundary 3798
+deadline states 12 earliest 6 reverse basin counts checked by direct inversion
+PASS

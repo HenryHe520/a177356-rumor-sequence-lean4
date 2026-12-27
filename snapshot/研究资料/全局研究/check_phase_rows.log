@@ -1,0 +1,16 @@
+a b h 1 1 6 row sum max 175 largest single 64
+geometric test Q, product (zero replaced by one) 3 256
+geometric test Q, product (zero replaced by one) 5 1024
+full wrap bound from Q 64 narrow scan 6 Q 3 13 first four [(3, 64), (5, 64), (7, 64), (9, 70)]
+equal case [((1, 1), (1, 1), (0, 1)), ((1, 1), (1, 1), (1, 0))]
+a b h 1 3 6 row sum max 296 largest single 22
+full wrap bound from Q 64 narrow scan 11 Q 3 23 first four [(3, 26), (5, 36), (7, 43), (9, 52)]
+integer predecessor bound 1 3 5 1
+a b h 1 4 6 row sum max 476 largest single 32
+geometric test Q, product (zero replaced by one) 3 768
+full wrap bound from Q 128 narrow scan 26 Q 3 77 first four [(3, 44), (5, 56), (7, 64), (9, 88)]
+integer predecessor bound 1 4 5 4
+a b h 3 4 8 row sum max 3496 largest single 84
+geometric test Q, product (zero replaced by one) 3 12544
+full wrap bound from Q 256 narrow scan 62 Q 3 125 first four [(3, 108), (5, 112), (7, 148), (9, 188)]
+cycle edges [((3, 2), (4, 4), (0, 0)), ((3, 3), (3, 2), (0, 1)), ((3, 3), (3, 3), (1, 0)), ((4, 4), (4, 4), (0, 1)), ((4, 4), (4, 5), (1, 0)), ((4, 5), (3, 3), (1, 1))]

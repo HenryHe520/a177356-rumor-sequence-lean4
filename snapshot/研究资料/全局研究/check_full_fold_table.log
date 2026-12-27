@@ -1,0 +1,7 @@
+arbitrary input tables,changed,max deficit 8224 7852 11
+exact positive even orbits 180202
+k,distinct,odd classes,max size,k*distinct/2^k 6 38 24 4 3.5625
+k,distinct,odd classes,max size,k*distinct/2^k 9 224 128 5 3.9375
+k,distinct,odd classes,max size,k*distinct/2^k 12 1600 928 7 4.6875
+k,distinct,odd classes,max size,k*distinct/2^k 15 10972 5840 14 5.0225830078125
+k,distinct,odd classes,max size,k*distinct/2^k 18 79888 41664 14 5.4854736328125

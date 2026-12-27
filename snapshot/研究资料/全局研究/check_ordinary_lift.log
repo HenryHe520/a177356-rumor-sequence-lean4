@@ -1,0 +1,9 @@
+complete multiplier runs 372 enumerated actual starts 16289728
+lifted starts 744 first zeros 84 earlier 1 or 2 in enumerated set 0
+D-step groups 562 target-specific histogram equalities 18
+D U suffixes even_groups_in_sample 7 25 20 6
+D U suffixes even_groups_in_sample 9 47 12 6
+D U suffixes even_groups_in_sample 10 382 96 36
+D U suffixes even_groups_in_sample 12 600 96 48
+D U suffixes even_groups_in_sample 14 1240 80 28
+additional big-integer replays 997

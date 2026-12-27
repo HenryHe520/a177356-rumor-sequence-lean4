@@ -1,0 +1,16 @@
+restricted minimum 239743962078533742267398843021/79228162514264337593543950336 half 1.5129971115723524
+direct enumerations 60
+short continuations 27652
+depth 0 start 0 true 0.71310924 main term 0.71755513
+depth 0 start 1 true 0.71512607 main term 0.71755513
+depth 0 start 369 true 0.71613545 main term 0.71755513
+depth 0 start 510 true 0.71603009 main term 0.71755513
+depth 2 start 0 true 0.5075084 main term 0.51488537
+depth 2 start 1 true 0.51014981 main term 0.51488537
+depth 2 start 369 true 0.51167371 main term 0.51565847
+depth 2 start 510 true 0.51174972 main term 0.51565847
+depth 5 start 0 true 0.3038063 main term 0.31263896
+depth 5 start 1 true 0.31347493 main term 0.31973379
+depth 5 start 369 true 0.30649461 main term 0.31238134
+depth 5 start 510 true 0.30133028 main term 0.30731341
+OK

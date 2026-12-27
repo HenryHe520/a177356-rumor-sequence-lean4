@@ -1,0 +1,3 @@
+reflections {'adjacent': 524800, 'even': 522242, 'odd': 260100, 'even_finite_drop_2': 2859, 'even_finite_drop_1': 54, 'odd_finite_drop_2': 1405, 'odd_finite_drop_1': 21}
+complementary pairs {'interior': 831774, 'repeats': 452283}
+greedy initial values 20097 single digit doubles 196

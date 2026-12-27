@@ -1,0 +1,45 @@
+seeds 5.. 2048 horizon 8192 peak 66
+independent check of 1022 seeds PASS
+seeds 5.. 1048576 horizon 2097152 peak 1497
+total 524286 completed 296083 strict live merges 522718 distinct terminal layers 1562
+N 128 suffix >= 3 observation 259 starts 64 {'merge': 52, 'still_live_at_observation': 51, 'early_exception': 1, 'live_exception': 11}
+N 256 suffix >= 4 observation 516 starts 128 {'early_exception': 7, 'merge': 101, 'still_live_at_observation': 86, 'live_exception': 20}
+N 512 suffix >= 4 observation 1028 starts 256 {'merge': 210, 'still_live_at_observation': 203, 'early_exception': 5, 'live_exception': 41}
+N 1024 suffix >= 5 observation 2053 starts 512 {'merge': 462, 'still_live_at_observation': 433, 'early_exception': 11, 'live_exception': 39}
+N 2048 suffix >= 5 observation 4101 starts 1024 {'merge': 926, 'still_live_at_observation': 880, 'early_exception': 28, 'live_exception': 70}
+N 4096 suffix >= 6 observation 8198 starts 2048 {'merge': 1897, 'still_live_at_observation': 1554, 'early_exception': 45, 'live_exception': 106}
+N 8192 suffix >= 6 observation 16390 starts 4096 {'merge': 3871, 'still_live_at_observation': 2781, 'early_exception': 55, 'live_exception': 170}
+N 16384 suffix >= 7 observation 32775 starts 8192 {'merge': 7890, 'still_live_at_observation': 5960, 'early_exception': 62, 'live_exception': 240}
+N 32768 suffix >= 7 observation 65543 starts 16384 {'merge': 15927, 'still_live_at_observation': 13259, 'early_exception': 110, 'live_exception': 347}
+N 65536 suffix >= 8 observation 131080 starts 32768 {'merge': 32123, 'still_live_at_observation': 28443, 'early_exception': 138, 'live_exception': 507}
+N 131072 suffix >= 8 observation 262152 starts 65536 {'merge': 64647, 'still_live_at_observation': 58052, 'early_exception': 223, 'live_exception': 666}
+N 262144 suffix >= 9 observation 524297 starts 131072 {'merge': 129811, 'still_live_at_observation': 103092, 'early_exception': 317, 'live_exception': 944}
+N 524288 suffix >= 9 observation 1048585 starts 262144 {'merge': 260281, 'still_live_at_observation': 179419, 'early_exception': 471, 'live_exception': 1392}
+live example U T A z M 25 23 64 10 392
+full two-template library h 2 latest endpoint 70
+h 2 one 2 two 2 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 3 latest endpoint 142
+h 3 one 4 two 4 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 4 latest endpoint 726
+h 4 one 8 two 8 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 5 latest endpoint 2894
+h=5 templates [(1, [(32, 17), (32, 27)]), (3, [(726, 561), (2422, 2339)]), (5, [(104, 95), (392, 23)]), (7, [(294, 283), (1830, 1711)]), (9, [(88, 57), (88, 63)]), (11, [(14, 7), (142, 47)]), (13, [(32, 9), (32, 13)]), (15, [(606, 363), (1758, 1655)]), (17, [(96, 71), (96, 81)]), (19, [(278, 257), (790, 655)]), (21, [(680, 541), (1096, 1073)]), (23, [(70, 33), (70, 55)]), (25, [(24, 11), (24, 15)]), (27, [(686, 551), (2894, 2259)]), (29, [(1280, 921), (1280, 1213)]), (31, [(350, 335), (510, 457)])]
+h 5 one 16 two 16 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 6 latest endpoint 19910
+h 6 one 32 two 32 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 7 latest endpoint 113606
+h 7 one 64 two 64 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+full two-template library h 8 latest endpoint 501696
+h 8 one 128 two 128 upper half with h bits 115175 positive shift, earlier completed and different prefix 115175
+h 9 one 254 two 249 upper half with h bits 115175 positive shift, earlier completed and different prefix 114733
+h 10 one 483 two 418 upper half with h bits 115175 positive shift, earlier completed and different prefix 110671
+h 11 one 803 two 489 upper half with h bits 115175 positive shift, earlier completed and different prefix 108708
+h 12 one 1107 two 386 upper half with h bits 115175 positive shift, earlier completed and different prefix 32663
+h 13 one 1328 two 246 upper half with h bits 115175 positive shift, earlier completed and different prefix 17671
+h 14 one 1448 two 145 upper half with h bits 115175 positive shift, earlier completed and different prefix 2522
+h 16 one 1544 two 54 upper half with h bits 115175 positive shift, earlier completed and different prefix 107
+h 18 one 1562 two 34 upper half with h bits 115175 positive shift, earlier completed and different prefix 12
+h 20 one 1564 two 28 upper half with h bits 115175 positive shift, earlier completed and different prefix 0
+h 24 one 1558 two 22 upper half with h bits 115174 positive shift, earlier completed and different prefix 0
+h 28 one 1563 two 11 upper half with h bits 115174 positive shift, earlier completed and different prefix 0
+h 32 one 1564 two 0 upper half with h bits 115173 positive shift, earlier completed and different prefix 0

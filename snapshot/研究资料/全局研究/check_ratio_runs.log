@@ -1,0 +1,13 @@
+increment tests 10000 one-sided slope tests 3000
+exact moment comparisons 70
+g 64 binary ceiling on extra cost 11
+g 65 binary ceiling on extra cost 11
+g 100 binary ceiling on extra cost 10
+g 120 binary ceiling on extra cost 11
+g 128 binary ceiling on extra cost 11
+g 256 binary ceiling on extra cost 12
+g 384 binary ceiling on extra cost 14
+g 1000 binary ceiling on extra cost 12
+g 2026 binary ceiling on extra cost 12
+g 4096 binary ceiling on extra cost 12
+equal projection pairs with actual splitting 200
