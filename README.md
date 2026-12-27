@@ -4,19 +4,24 @@
 
 For integers $1\leq r\leq t$, set $z_t=r$ and take $z_m=2z_{m-1}\bmod m$ for $m>t$. Does every such orbit reach zero? **The general conjecture H1 remains open.** The unit starts give the waiting times of [OEIS A177356](https://oeis.org/A177356).
 
-## Four companion preprints
+## Preprints and citations
 
-| Manuscript | Pages | Files | Archive notes |
-|---|---:|---|---|
-| Boundary returns and dyadic expansions for the binary rumor sequence | 7 | [PDF](preprints/01-boundary/01-boundary-v1.pdf) / [TeX](preprints/01-boundary/main.tex) | G552, G557 |
-| Reverse multiplicity and one-sided prediction for the binary rumor sequence | 7 | [PDF](preprints/02-history/02-history-v1.pdf) / [TeX](preprints/02-history/main.tex) | G558 |
-| Fast first zeros on rational lines in the binary rumor sequence | 7 | [PDF](preprints/03-rays/03-rays-v1.pdf) / [TeX](preprints/03-rays/main.tex) | G035, G025 |
-| First zeros of binary rumor sequences through initial layer 274,877,906,925 | 6 | [PDF](preprints/04-finite/04-finite-v1.pdf) / [TeX](preprints/04-finite/main.tex) / [checker](preprints/04-finite/check_finite.py) | G043, G041, G066, G032 |
+Cite each paper using its own DOI. [BibTeX entries for all five papers](preprints/references.bib) are available together.
+
+| Preprint | Zenodo DOI | Files | Archive notes |
+|---|---|---|---|
+| Strict half-entropy and sparse reachability for the binary rumor sequence (OEIS A177356) | [10.5281/zenodo.25295580](https://doi.org/10.5281/zenodo.25295580) | [PDF, 18 pp.](paper/A177356_H1_preprint.pdf) · [TeX](paper/A177356_H1_preprint.tex) | [Original release](https://github.com/HenryHe520/a177356-rumor-sequence-lean4/releases/tag/v1.0.0) |
+| **01** · Boundary returns and dyadic expansions for the binary rumor sequence | [10.5281/zenodo.25673766](https://doi.org/10.5281/zenodo.25673766) | [PDF, 7 pp.](preprints/01-boundary/01-boundary-v1.pdf) · [TeX](preprints/01-boundary/main.tex) | G552, G557 |
+| **02** · Reverse multiplicity and one-sided prediction for the binary rumor sequence | [10.5281/zenodo.25674066](https://doi.org/10.5281/zenodo.25674066) | [PDF, 7 pp.](preprints/02-history/02-history-v1.pdf) · [TeX](preprints/02-history/main.tex) | G558 |
+| **03** · Fast first zeros on rational lines in the binary rumor sequence | [10.5281/zenodo.25674064](https://doi.org/10.5281/zenodo.25674064) | [PDF, 7 pp.](preprints/03-rays/03-rays-v1.pdf) · [TeX](preprints/03-rays/main.tex) | G035, G025 |
+| **04** · First zeros of binary rumor sequences through initial layer 274,877,906,925 | [10.5281/zenodo.25674062](https://doi.org/10.5281/zenodo.25674062) | [PDF, 6 pp.](preprints/04-finite/04-finite-v1.pdf) · [TeX](preprints/04-finite/main.tex) · [checker](preprints/04-finite/check_finite.py) | G043, G041, G066, G032 |
+
+For the Lean proofs, code and research archive, cite [release v2.0.0](https://github.com/HenryHe520/a177356-rumor-sequence-lean4/releases/tag/v2.0.0) using **Cite this repository** or [CITATION.cff](CITATION.cff).
 
 [Reproduction guide](preprints/README.md) · [Research archive / 中文总目录](snapshot/总整理_20261227/README.md) · [Lean catalogue](snapshot/总整理_20261227/04_Lean总目.md) · [File manifest](snapshot/总整理_20261227/资料表/全部文件.tsv)
 
-* **Boundary and prediction.** The first paper isolates two requirements for termination. The second proves that, in a logarithmic number of steps, a full cohort still has nearly as many distinct endpoints on a logarithmic scale. A bound on multiplicity alone cannot certify that the last positive state disappears.
-* **Short words and full cohorts.** The third paper classifies fast first zeros on non-dyadic rational lines. Its Corollary 5.3 turns any verified interval of starting layers into families of terminating examples. The fourth reports the finite maximum over all starts through layer 274,877,906,925. The maximum absolute first-zero layer is 2,071,605,984,630, attained at $(274877906891,1)$. Additional isolated starts have separate records.
+* **Boundary and prediction.** Paper 01 isolates two requirements for termination. Paper 02 proves that, in a logarithmic number of steps, a full cohort still has nearly as many distinct endpoints on a logarithmic scale. A bound on multiplicity alone cannot certify that the last positive state disappears.
+* **Short words and full cohorts.** Paper 03 classifies fast first zeros on non-dyadic rational lines. Its Corollary 5.3 turns any verified interval of starting layers into families of terminating examples. Paper 04 reports the finite maximum over all starts through layer 274,877,906,925. The maximum absolute first-zero layer is 2,071,605,984,630, attained at $(274877906891,1)$. Additional isolated starts have separate records.
 
 ## The research snapshot
 
@@ -30,9 +35,9 @@ The active proof inventory contains 121 Lean sources with 926 public and 296 pri
 
 ## Original preprint and verification bundle
 
-The following original release notes, DOI and [citation metadata](CITATION.cff) describe only the first paper. The four later manuscripts have separate titles and version numbers.
+The following notes describe the first preprint and the Lean verification bundle released with it.
 
-### Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)
+### Strict half-entropy and sparse reachability for the binary rumor sequence (OEIS A177356)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25295580.svg)](https://doi.org/10.5281/zenodo.25295580)
 [![Lean 4.33.1](https://img.shields.io/badge/Lean-4.33.1%20(Std%20only)-blue.svg)](verify/rebuild.log)
@@ -88,7 +93,7 @@ The table below summarizes the Lean-verified cores of the five theorem groups. A
 
 ### Integrity, licensing, and citation
 
-`SHA256SUMS.txt` records SHA-256 checksums for all files in `lean/`, `verify/rebuild.py`, `experiments/`, and `paper/`. The original software is released under the MIT License (`LICENSE`); citation metadata is provided in `CITATION.cff`.
+`SHA256SUMS.txt` records SHA-256 checksums for all files in `lean/`, `verify/rebuild.py`, `experiments/`, and `paper/`. The original software is released under the [MIT License](LICENSE). [CITATION.cff](CITATION.cff) covers the full repository and lists all five preprints.
 
 ### AI-assisted research provenance
 

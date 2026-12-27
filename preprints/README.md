@@ -56,6 +56,6 @@ python -B preprints/04-finite/check_finite.py snapshot
 
 ## Citing this material
 
-Cite the manuscript you used by its own title and version. The DOI of the 2026 first preprint identifies only that preprint. The BibTeX entries here point to the repository copies of the four companion manuscripts. Use the record-specific DOI when available.
+Use the DOI of the specific preprint you cite. The [publication list](../README.md#preprints-and-citations) and [BibTeX file](references.bib) cover the original paper and all four companion papers. For the Lean proofs, code and research archive, use the [repository citation](../CITATION.cff).
 
-[BibTeX](references.bib) · [SHA-256 checksums](SHA256SUMS.txt)
+[SHA-256 checksums](SHA256SUMS.txt)

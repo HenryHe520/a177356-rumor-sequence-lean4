@@ -1,16 +1,92 @@
 cff-version: 1.2.0
-message: "If you use this repository or preprint, please cite it as below."
+message: "Cite this release for the Lean proofs, code and research archive. For a mathematical result, cite the corresponding preprint listed below."
 type: software
-title: "Strict Half-Entropy and Sparse Reachability for the Binary Rumor Sequence (OEIS A177356)"
-version: "1.0.0"
-doi: "10.5281/zenodo.25295580"
-date-released: "2026-12-16"
+title: "The Binary Rumor Sequence (OEIS A177356): Lean 4 Formalizations and Research Archive"
+version: "2.0.0"
+date-released: "2026-12-27"
+commit: "5ee4b47cc3d356f1834f0f0a1c76063d2221f17f"
 license: MIT
 repository-code: "https://github.com/HenryHe520/a177356-rumor-sequence-lean4"
-url: "https://zenodo.org/records/25295580"
+url: "https://github.com/HenryHe520/a177356-rumor-sequence-lean4/releases/tag/v2.0.0"
 authors:
   - family-names: He
     given-names: Henry
     affiliation: "Beijing Institute of Technology"
     orcid: "https://orcid.org/0009-0002-4021-070X"
     email: "1120242239@bit.edu.cn"
+references:
+  - type: unpublished
+    status: preprint
+    title: "Strict half-entropy and sparse reachability for the binary rumor sequence (OEIS A177356)"
+    authors:
+      - family-names: He
+        given-names: Henry
+        orcid: "https://orcid.org/0009-0002-4021-070X"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-released: "2026-12-16"
+    version: "1.0"
+    doi: "10.5281/zenodo.25295580"
+    url: "https://zenodo.org/records/25295580"
+    license: CC-BY-4.0
+  - type: unpublished
+    status: preprint
+    title: "Boundary returns and dyadic expansions for the binary rumor sequence"
+    authors:
+      - family-names: He
+        given-names: Henry
+        orcid: "https://orcid.org/0009-0002-4021-070X"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-released: "2026-12-27"
+    version: "v1"
+    doi: "10.5281/zenodo.25673766"
+    url: "https://zenodo.org/records/25673766"
+    license: CC-BY-4.0
+  - type: unpublished
+    status: preprint
+    title: "Reverse multiplicity and one-sided prediction for the binary rumor sequence"
+    authors:
+      - family-names: He
+        given-names: Henry
+        orcid: "https://orcid.org/0009-0002-4021-070X"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-released: "2026-12-27"
+    version: "v1"
+    doi: "10.5281/zenodo.25674066"
+    url: "https://zenodo.org/records/25674066"
+    license: CC-BY-4.0
+  - type: unpublished
+    status: preprint
+    title: "Fast first zeros on rational lines in the binary rumor sequence"
+    authors:
+      - family-names: He
+        given-names: Henry
+        orcid: "https://orcid.org/0009-0002-4021-070X"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-released: "2026-12-27"
+    version: "v1"
+    doi: "10.5281/zenodo.25674064"
+    url: "https://zenodo.org/records/25674064"
+    license: CC-BY-4.0
+  - type: unpublished
+    status: preprint
+    title: "First zeros of binary rumor sequences through initial layer 274,877,906,925"
+    authors:
+      - family-names: He
+        given-names: Henry
+        orcid: "https://orcid.org/0009-0002-4021-070X"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-released: "2026-12-27"
+    version: "v1"
+    doi: "10.5281/zenodo.25674062"
+    url: "https://zenodo.org/records/25674062"
+    license: CC-BY-4.0
